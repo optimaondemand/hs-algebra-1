@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2.02b Solving Simple Interest Problems</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 2</div>
+        <div style="font-size: 13px; color: #666;">One-Variable Equations &amp; Inequalities</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">2.02b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">One-Variable Equations &amp; Inequalities</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">2.02b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Simple Interest Problems</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Account Balance:<span>&nbsp;</span></strong>The total amount of money in an account at a given point in time. It takes into account the initial principal, any deposits made, and any withdrawals or accrued interest.</p>
+<p><strong>Accrued Interest:<span>&nbsp;</span></strong>The amount of interest that has accumulated on a principal amount over a specific period of time.</p>
+<p><strong>Financial context:<span>&nbsp;</span></strong>The specific financial situation or scenario in which concepts, calculations, or decisions related to money and finance are applied.</p>
+<p><strong>Formula:<span>&nbsp;</span></strong>A mathematical rule or relationship expressed using symbols, used to solve specific types of problems.</p>
+<p><strong>Interest rate:<span>&nbsp;</span></strong>The percentage or decimal value that represents the cost of borrowing money or the return on an investment, per unit of time.</p>
+<p><strong>Principal:<span>&nbsp;</span></strong>The initial amount of money on which simple interest is calculated or the original amount borrowed or invested.</p>
+<p><strong>Simple interest:<span>&nbsp;</span></strong>The amount of money earned or paid on a loan or investment that is calculated based on the initial amount (principal), the interest rate, and the time period.</p>
+<p><strong>Solving:<span>&nbsp;</span></strong>Finding the solution or answer to a problem or equation.</p>
+<p><strong>Time period:<span>&nbsp;</span></strong>The length of time for which interest is calculated or the duration of a loan or investment, usually measured in years.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore <strong data-start="159" data-end="178">simple interest</strong>, which is a way of calculating how money grows or how much extra is owed when borrowing. Banks, loans, and investments often use interest to figure out how much money changes over time. We will start by looking at the simple interest formula, learn how to use it to solve for different variables, and then connect it to the formula for finding the total amount. By the end of this lesson, you will be able to calculate interest, solve for missing values, and use the total amount formula to answer more complex problems.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>The Simple Interest Formula - Finding the Interest</strong></h4>
+<p>The simple interest formula is:</p>
+<p><img class="equation_image" title="I=P\cdot r\cdot t" src="https://optimadomi.instructure.com/equation_images/I%253DP%255Ccdot%2520r%255Ccdot%2520t?scale=1" alt="LaTeX: I=P\cdot r\cdot t" data-equation-content="I=P\cdot r\cdot t" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Where:</p>
+<ul data-start="761" data-end="977">
+<li data-start="761" data-end="814">
+<p data-start="763" data-end="814"><strong data-start="763" data-end="768">I</strong> = interest (the extra money earned or owed)</p>
+</li>
+<li data-start="815" data-end="889">
+<p data-start="817" data-end="889"><strong data-start="817" data-end="822">P</strong> = principal (the original amount of money deposited or borrowed)</p>
+</li>
+<li data-start="890" data-end="941">
+<p data-start="892" data-end="941"><strong data-start="892" data-end="897">r</strong> = rate of interest (written as a decimal)</p>
+</li>
+<li data-start="942" data-end="977">
+<p data-start="944" data-end="977"><strong data-start="944" data-end="949">t</strong> = time (usually in years)</p>
+</li>
+</ul>
+<p data-start="979" data-end="1163">This formula tells us how much interest is gained or owed over a certain amount of time. The interest depends directly on the size of the principal, the rate, and the length of time.</p>
+<p data-start="1041" data-end="1149"><br>This formula is very flexible. If you know three of the values, you can solve for the fourth. For example:</p>
+<ul data-start="1150" data-end="1394">
+<li data-start="1150" data-end="1228">
+<p data-start="1152" data-end="1228">If you know the interest, principal, and rate, you can solve for <strong data-start="1217" data-end="1225">time</strong>.</p>
+</li>
+<li data-start="1229" data-end="1311">
+<p data-start="1231" data-end="1311">If you know the interest, principal, and time, you can solve for the <strong data-start="1300" data-end="1308">rate</strong>.</p>
+</li>
+<li data-start="1312" data-end="1394">
+<p data-start="1314" data-end="1394">If you know the interest, rate, and time, you can solve for the <strong data-start="1378" data-end="1391">principal</strong>.</p>
+</li>
+</ul>
+<p data-start="1396" data-end="1524">This makes the formula useful not only for finding interest, but also for finding missing information in real-life situations.</p>
+<p data-start="1396" data-end="1524"><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M02L02bTimeGivenInterest" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-2-videos/MAT09M02L02bTimeGivenInterest.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><span style="color: #e59b10;">Example 1</span></h4>
+<p>Carla earned <strong data-start="1579" data-end="1599">$900 in interest</strong> from investing money into a savings bond. The bond had a <strong data-start="1657" data-end="1680">principal of $3,000</strong> and an annual interest rate of <strong data-start="1712" data-end="1718">5%</strong>.</p>
+<p>How long did Carla invest her money in the savings bond?</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Identify the values.</p>
+<ul>
+<li><img class="equation_image" title="I=900" src="https://optimadomi.instructure.com/equation_images/I%253D900?scale=1" alt="LaTeX: I=900" data-equation-content="I=900" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="P=3000" src="https://optimadomi.instructure.com/equation_images/P%253D3000?scale=1" alt="LaTeX: P=3000" data-equation-content="P=3000" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="r=5\%=0.05" src="https://optimadomi.instructure.com/equation_images/r%253D5%255C%2525%253D0.05?scale=1" alt="LaTeX: r=5\%=0.05" data-equation-content="r=5\%=0.05" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="t=?" src="https://optimadomi.instructure.com/equation_images/t%253D%253F?scale=1" alt="LaTeX: t=?" data-equation-content="t=?" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>Step 2: Use the formula and substitute in what you know.</p>
+<ul>
+<li><img class="equation_image" title="900 = 3000(0.05)(t)" src="https://optimadomi.instructure.com/equation_images/900%2520%253D%25203000(0.05)(t)?scale=1" alt="LaTeX: 900 = 3000(0.05)(t)" data-equation-content="900 = 3000(0.05)(t)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>Step 3: Simplify what you can.</p>
+<ul>
+<li><img class="equation_image" title="900 = 3000(0.05)(t) \\
+900=150t" src="https://optimadomi.instructure.com/equation_images/900%2520%253D%25203000(0.05)(t)%2520%255C%255C%250A900%253D150t?scale=1" alt="LaTeX: 900 = 3000(0.05)(t) \\
+900=150t" data-equation-content="900 = 3000(0.05)(t) \\
+900=150t" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>Step 4: Solve for the variable.</p>
+<ul>
+<li><img class="equation_image" title="\underline{900}=\underline{150t} \\
+150\quad\; 150 \\
+6=t" src="https://optimadomi.instructure.com/equation_images/%255Cunderline%257B900%257D%253D%255Cunderline%257B150t%257D%2520%255C%255C%250A150%255Cquad%255C%253B%2520150%2520%255C%255C%250A6%253Dt?scale=1" alt="LaTeX: \underline{900}=\underline{150t} \\
+150\quad\; 150 \\
+6=t" data-equation-content="\underline{900}=\underline{150t} \\
+150\quad\; 150 \\
+6=t" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p><strong><span style="color: #e62429;">Answer:</span></strong> Carla invested her money for 6 years.</p>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Simple Interest - Finding the Total Amount</strong></h4>
+<p>Sometimes, we want to know the <strong data-start="2165" data-end="2181">total amount</strong> of money after interest has been added.</p>
+<p>That formula is:</p>
+<p><img class="equation_image" title="A(t)=P+Prt" src="https://optimadomi.instructure.com/equation_images/A(t)%253DP%252BPrt?scale=1" alt="LaTeX: A(t)=P+Prt" data-equation-content="A(t)=P+Prt" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Where:</p>
+<ul>
+<li><img class="equation_image" title="A(t)" src="https://optimadomi.instructure.com/equation_images/A(t)?scale=1" alt="LaTeX: A(t)" data-equation-content="A(t)" data-ignore-a11y-check="" loading="lazy"> = total amount after \(t\) time</li>
+<li>\(P\) = principal amount</li>
+<li>\(r\) = interest rate</li>
+<li>\(t\) = time</li>
+</ul>
+<p>This means the total amount <img class="equation_image" title="A(t)" src="https://optimadomi.instructure.com/equation_images/A(t)?scale=1" alt="LaTeX: A(t)" data-equation-content="A(t)" data-ignore-a11y-check="" loading="lazy">&nbsp;equals the original amount of money (<strong data-start="1959" data-end="1964">P</strong>) plus the interest (<strong data-start="1985" data-end="1992">Prt</strong>).</p>
+<p>Just like with the interest formula, we can use this version to solve for a missing value. For example, if we know the total amount, the principal, and the time, we can solve for the <strong data-start="2622" data-end="2630">rate</strong>. Or, if we know the total amount, the principal, and the rate, we can solve for the <strong data-start="2715" data-end="2723">time</strong>.</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M02L02bVIDTimeGivenAmount" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-2-videos/MAT09M02L02bVIDTimeGivenAmount.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><span style="color: #e59b10;">Example 2</span></h4>
+<p>Diego invests <strong data-start="2782" data-end="2792">$4,000</strong> in a short-term loan program. After <strong data-start="2829" data-end="2840">3 years</strong>, the total amount he receives back is <strong data-start="2879" data-end="2889">$4,600</strong>.</p>
+<p>What was the interest rate of Diego's loan?</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Identify the values.</p>
+<ul>
+<li><img class="equation_image" title="A(t)=4600" src="https://optimadomi.instructure.com/equation_images/A(t)%253D4600?scale=1" alt="LaTeX: A(t)=4600" data-equation-content="A(t)=4600" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="P=4000" src="https://optimadomi.instructure.com/equation_images/P%253D4000?scale=1" alt="LaTeX: P=4000" data-equation-content="P=4000" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="r=?" src="https://optimadomi.instructure.com/equation_images/r%253D%253F?scale=1" alt="LaTeX: r=?" data-equation-content="r=?" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="t=3" src="https://optimadomi.instructure.com/equation_images/t%253D3?scale=1" alt="LaTeX: t=3" data-equation-content="t=3" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>Step 2: Use the formula and substitute in what you know. Since we have the total amount of the loan, we will use <img class="equation_image" title="A(t)=P+Prt" src="https://optimadomi.instructure.com/equation_images/A(t)%253DP%252BPrt?scale=1" alt="LaTeX: A(t)=P+Prt" data-equation-content="A(t)=P+Prt" data-ignore-a11y-check="" loading="lazy">.</p>
+<ul>
+<li><img class="equation_image" title="A(t)=P+Prt \\
+4600=4000+4000(3)(r)" src="https://optimadomi.instructure.com/equation_images/A(t)%253DP%252BPrt%2520%255C%255C%250A4600%253D4000%252B4000(3)(r)?scale=1" alt="LaTeX: A(t)=P+Prt \\
+4600=4000+4000(3)(r)" data-equation-content="A(t)=P+Prt \\
+4600=4000+4000(3)(r)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>Step 3: Simplify what you can.</p>
+<ul>
+<li><img class="equation_image" title="4600=4000+4000(3)(r) \\
+4600-4000=4000(3)(r) \\
+600=12000(r)" src="https://optimadomi.instructure.com/equation_images/4600%253D4000%252B4000(3)(r)%2520%255C%255C%250A4600-4000%253D4000(3)(r)%2520%255C%255C%250A600%253D12000(r)?scale=1" alt="LaTeX: 4600=4000+4000(3)(r) \\
+4600-4000=4000(3)(r) \\
+600=12000(r)" data-equation-content="4600=4000+4000(3)(r) \\
+4600-4000=4000(3)(r) \\
+600=12000(r)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>Step 4: Solve for the variable.</p>
+<ul>
+<li><img class="equation_image" title="\underline{600}=\underline{12000r} \\
+12000\;\; 12000\\
+0.05=r" src="https://optimadomi.instructure.com/equation_images/%255Cunderline%257B600%257D%253D%255Cunderline%257B12000r%257D%2520%255C%255C%250A12000%255C%253B%255C%253B%252012000%255C%255C%250A0.05%253Dr?scale=1" alt="LaTeX: \underline{600}=\underline{12000r} \\
+12000\;\; 12000\\
+0.05=r" data-equation-content="\underline{600}=\underline{12000r} \\
+12000\;\; 12000\\
+0.05=r" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>Step 5: Multiply by 100 to find the percentage.</p>
+<p><img class="equation_image" title="r=0.05\cdot 100 = 5\%" src="https://optimadomi.instructure.com/equation_images/r%253D0.05%255Ccdot%2520100%2520%253D%25205%255C%2525?scale=1" alt="LaTeX: r=0.05\cdot 100 = 5\%" data-equation-content="r=0.05\cdot 100 = 5\%" data-ignore-a11y-check="" loading="lazy"></p>
+<p><strong><span style="color: #e62429;">Answer:</span></strong> Diego's loan had an interest rate of 5%.</p>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>Simple interest problems can be solved using two related formulas \(I=Prt\) for finding interest and \(A(t)=P+Prt\) for finding the total amount. Both formulas can be rearranged to solve for different variables depending on what information is given. By practicing these steps, you will become comfortable with solving for interest, principal, rate, or time in real-world financial situations.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How can the concept of simple interest be applied to real-world situations, such as loans or investments?</p>
+<p><span style="font-size: 1rem;">2. How do changes in principal, interest rate, or time affect the amount of interest? </span></p>
+<p><span style="font-size: 1rem;">3. How can simple interest calculations help in making informed financial decisions?&nbsp;</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">2.02b &middot; Solving Simple Interest Problems</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

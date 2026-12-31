@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.02a Writing Equations from a Graph</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Linear Equations &amp; Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.02a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Linear Equations &amp; Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.02a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Writing Equations from a Graph</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Constraints:</strong><span>&nbsp;</span>In mathematics, constraints are conditions or restrictions placed on the variables in an equation or a function. Constraints limit the possible values that the variables can take on. For example, in a real-world problem about the number of tickets sold for a concert, a constraint might be that the number of tickets cannot exceed the number of seats in the venue.</p>
+<p><strong>Coordinate Plane:</strong><span>&nbsp;</span>A two-dimensional plane formed by the intersection of a vertical line (y-axis) and a horizontal line (x-axis). Points in the plane are described by ordered pairs of numbers \( (x, y) \) corresponding to the distances along the x and y axes respectively.</p>
+<p><strong>Domain:</strong><span>&nbsp;</span>The set of all possible x-values (input values) of a function.</p>
+<p><strong>Function Notation:</strong><span>&nbsp;</span>A way to name a function that is often used in mathematics. This notation defines the relationship between the input of a function (usually denoted as \( x \)) and the output of a function (often denoted as \( f(x) \)).</p>
+<p><strong>Inequality Notation:</strong><span>&nbsp;</span>A way to represent a range of values that are greater than, less than, or between other values. For example, if a function is defined for all real numbers greater than or equal to 3, the domain in inequality notation would be \( x \geq 3 \).</p>
+<p><strong>Initial Value:</strong><span>&nbsp;</span>A term used in mathematics to represent the starting point or the original value of a function, sequence, or equation at the beginning of its consideration. In the context of a function, especially in a real-world application, the initial value is the output value of the function when the input (often time) is at its starting value, typically zero.</p>
+<p><strong>Key Features:</strong><span>&nbsp;</span>Important attributes or characteristics of a function or a graph, such as intercepts, rates of change, domain, and range.</p>
+<p><strong>Linear Equation:</strong><span>&nbsp;</span>An equation describing a line in various forms that when graphed creates a straight line.</p>
+<p><strong>Linear Function:</strong><span>&nbsp;</span>A linear function is a function that can be graphically represented as a straight line. Mathematically, it's an equation of the form \( y = mx + b \), where \( m \) is the slope (rate of change) and \( b \) is the y-intercept (the value of \( y \) when \( x \) equals zero). Linear functions have a constant rate of change and are characterized by the fact that for each unit change in the \( x \) variable, there's a constant change in the \( y \) variable. Some linear functions may be represented in function notation instead of \( y \).</p>
+<p><strong>Modeling:</strong><span>&nbsp;</span>In mathematics, modeling is the process of representing a real-world situation with mathematical equations or functions to understand, analyze, or predict behavior. For example, you might use a linear function to model the growth of a plant over time or use a system of equations to model the cost and revenue for a business. Modeling is a crucial skill in applied mathematics as it allows you to translate real-world problems into a mathematical context where they can be solved and interpreted.</p>
+<p><strong>Point-Slope Form:</strong><span>&nbsp;</span>The equation of a line in the form \( y - y_1 = m(x - x_1) \), where \( m \) is the slope and \( (x_1, y_1) \) is a specific point on the line.</p>
+<p><strong>Range:</strong><span>&nbsp;</span>The set of all possible y-values (output values) of a function.</p>
+<p><strong>Rate of Change:</strong><span>&nbsp;</span>A ratio that compares the amount of change in a dependent variable, x values, to the amount of change in an independent variable, y values. In a linear relationship, the rate of change is constant and is also the slope of the line.</p>
+<p><strong>Set-Builder Notation:</strong><span>&nbsp;</span>A more formal way to describe the domain of a function by specifying a set of properties that its members must satisfy. For example, if a function is defined for all real numbers greater than or equal to 3, the domain would be written as \( \{x \mid x \geq 3\} \), which is read as "the set of all \( x \) such that \( x \) is greater than or equal to 3."</p>
+<p><strong>Slope:</strong><span>&nbsp;</span>A measure of the steepness of a line, usually represented by the letter \( m \). For a non-vertical line, the slope is the ratio of the vertical change (rise) to the horizontal change (run) between any two points on the line.</p>
+<p><strong>Slope-Intercept Form:</strong><span>&nbsp;</span>The equation of a line in the form \( y = mx + b \), where \( m \) is the slope and \( b \) is the y-intercept.</p>
+<p><strong>Standard Form:</strong><span>&nbsp;</span>In the context of linear equations, standard form usually refers to \( Ax + By = C \), where \( A \), \( B \), and \( C \) are integers, and \( A \) and \( B \) are not both zero.</p>
+<p><strong>X-intercept:</strong><span>&nbsp;</span>The point(s) where a graph intersects the x-axis. At these points, the y-value is zero.</p>
+<p><strong>Y-intercept:</strong><span>&nbsp;</span>The point(s) where a graph intersects the y-axis. At these points, the x-value is zero.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p><span>In today's lesson, we will be exploring how to write linear equations for linear relationships represented on a graph. In previous lessons, we learned how to graph a linear relationship given an equation — using features like slope, a point, or a \( y \)-intercept from the equation to generate the graph. In this lesson, we will be pulling that same information&nbsp;</span><em>from</em><span>&nbsp;the graph and using it to generate the equation in various forms. By the end of this lesson, you will be able to write a linear equation in slope-intercept form, point-slope form, and standard form when given a graph of a linear relationship.</span></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc;  margin-top: 0;"><strong>The Three Forms of a Linear Equation</strong></h4>
+<p><strong>Point-Slope Form:</strong><span>&nbsp;</span>The point-slope form of a linear equation is \( y - y_{1} = m(x - x_{1}) \), where \( m \) is the slope and \( (x_{1}, y_{1}) \) is a point on the line. This form is useful when you know the slope and one point on the line.</p>
+<p><strong>Slope-Intercept Form:</strong><span>&nbsp;</span>The slope-intercept form of a linear equation is \( y = mx + b \), where \( m \) is the slope and \( b \) is the \( y \)-intercept. This form allows you to quickly graph a linear function using the slope \( m \) and \( y \)-intercept \( b \). It is useful when you know the slope and the \( y \)-intercept.</p>
+<p><strong>Standard Form:</strong><span>&nbsp;</span>The standard form of a linear equation is \( Ax + By = C \), where \( A \), \( B \), and \( C \) are real numbers or integers, and \( A \) and \( B \) are not both zero. This form is often used when you want to find the \( x \)- and \( y \)-intercepts for graphing.</p>
+<p>The forms we use to write an equation representing a linear relationship from a graph are point-slope and slope-intercept forms. We will explore writing a linear equation given a graph using those two forms to start.</p>
+<h4><strong><br><br></strong></h4>
+<h4 style="color: #007acc;  margin-top: 0;">Writing Equations in Slope-Intercept Form</h4>
+<p>Let's begin with looking at how to write a linear equation in slope-intercept form given a graph of a linear relationship. To write a linear equation in slope-intercept form when given a graph, we will want to identify the \( y \)-intercept \( b \) and the slope \( m \) to fill into slope-intercept form, \( y = mx + b \).</p>
+<div class="callout yellow">
+<p><strong>Strategy — Slope-Intercept Form from a Graph</strong></p>
+<ol>
+<li>Identify where the line crosses the \( y \)-axis. That \( y \)-value is \( b \).</li>
+<li>Identify a second clear point on the line with integer coordinates.</li>
+<li>Use the slope formula \( m = \dfrac{y_{2} - y_{1}}{x_{2} - x_{1}} \) to calculate the slope, or count rise over run between the two points.</li>
+<li>Substitute \( m \) and \( b \) into \( y = mx + b \).</li>
+</ol>
+</div>
+</div>
+<h4><span style="color: #f48b08;">Example 1</span></h4>
+<p><span>Write an equation to represent the linear relationship shown in the graph.</span></p>
+<p><span><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/pnnncwm2on?embed" width="500" height="500" loading="lazy"></iframe></span></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p><strong>Step 1 — Identify the \( y \)-intercept:</strong></p>
+<p class="indent">In this graph, we see that the line crosses the \( y \)-axis at the \( y \)-value \( -2 \). From this information, we find that \( b = -2 \).</p>
+<p><strong>Step 2 — Identify two points and calculate the slope:</strong></p>
+<p class="indent">We can start at the point \( (0, -2) \). If we look for another point on the graph, we notice that the graph passes directly through the point \( (4, 1) \).</p>
+<p class="indent">We can use the slope formula: \( m = \dfrac{y_{2} - y_{1}}{x_{2} - x_{1}} \)</p>
+<p class="indent">Label the points: \( (0, -2) \to (x_{1}, y_{1}) \) and \( (4, 1) \to (x_{2}, y_{2}) \).</p>
+<p class="indent">Substitute into the formula: \( m = \dfrac{1 - (-2)}{4 - 0} = \dfrac{1 + 2}{4} = \dfrac{3}{4} \)</p>
+<p><strong>Step 3 — Write the equation:</strong></p>
+<p class="indent">We now substitute the values of \( m \) and \( b \) into \( y = mx + b \):</p>
+<ul>
+<li>\( b = -2 \)</li>
+<li>\( m = \dfrac{3}{4} \)</li>
+</ul>
+<p><strong>We substitute the values of \( m \) and \( b \) into the form and generate the equation:</strong></p>
+<p class="sol"><span style="color: #e62429;"><strong>Answer:</strong></span> \( y = \dfrac{3}{4}x - 2 \)</p>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc;  margin-top: 0;"><strong>Writing Equations in Point-Slope Form</strong></h4>
+<p>Now we will review writing a linear equation representing a linear relationship using point-slope form when given a graph. For point-slope form, we will need to identify a point \( (x_{1}, y_{1}) \) on the line and the slope \( m \) of the line to substitute into the equation \( y - y_{1} = m(x - x_{1}) \).</p>
+<div class="callout yellow">
+<p><strong>Strategy — Point-Slope Form from a Graph</strong></p>
+<ol>
+<li>Identify any point on the line that has exact integer coordinates. Label it \( (x_{1}, y_{1}) \).</li>
+<li>Identify a second clear integer point. Label it \( (x_{2}, y_{2}) \).</li>
+<li>Use the slope formula \( m = \dfrac{y_{2} - y_{1}}{x_{2} - x_{1}} \) to find the slope.</li>
+<li>Substitute \( m \), \( x_{1} \), and \( y_{1} \) into \( y - y_{1} = m(x - x_{1}) \).</li>
+</ol>
+</div>
+<p>Point-slope form is especially helpful when the line does not cross the \( y \)-axis at an integer value, making it difficult to identify the exact value of the \( y \)-intercept from the graph. In that case, it may be easier to identify a point \( (x_{1}, y_{1}) \) with exact integer coordinates and use that instead.</p>
+</div>
+<h4><span style="color: #f48b08;">Example 2</span></h4>
+<p>Write an equation to represent the linear relationship shown in the graph.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/xbykzmhii1?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p><strong>Step 1 — Identify a point on the line:</strong></p>
+<p class="indent">In this graph, the line does not cross the \( y \)-axis at an integer value, so we will use point-slope form. Starting on the left and working down the line, the first point we may notice is \( (-5, 3) \). We can label this point \( (-5, 3) \to (x_{1}, y_{1}) \).</p>
+<p><strong>Step 2 — Identify a second point and calculate the slope:</strong></p>
+<p class="indent">Continuing down the line, the next point we can identify exactly is \( (-1, -2) \). We label this point \( (-1, -2) \to (x_{2}, y_{2}) \).</p>
+<p class="indent">Now we use the slope formula:</p>
+<p class="indent">\( m = \dfrac{-2 - 3}{-1 - (-5)} = \dfrac{-2 + (-3)}{-1 + 5} = \dfrac{-5}{4} \)</p>
+<p><strong>Step 3 — Write the equation using point-slope form:</strong></p>
+<p class="indent">We use the information we identified:</p>
+<ul>
+<li>\( (-5, 3) \to (x_{1}, y_{1}) \)</li>
+<li>\( m = -\dfrac{5}{4} \)</li>
+</ul>
+<p class="indent">Substituting into \( y - y_{1} = m(x - x_{1}) \), we find:</p>
+<p class="indent">\( y - 3 = -\dfrac{5}{4}(x - (-5)) \) &nbsp; or &nbsp; \( y - 3 = -\dfrac{5}{4}(x + 5) \)</p>
+<p class="indent"><em>Notice that the equation has \( y - y_{1} \). When we substitute the \( y_{1} \) value of 3, we get \( y - 3 \). The second half of the equation has \( x - x_{1} \). When we substitute the value of \( -5 \), we get \( x - (-5) \), which simplifies to \( x + 5 \).</em></p>
+<p><strong>We substitute the values into the correct places of the equation and find:</strong></p>
+<p class="sol"><span style="color: #e62429;"><strong>Answer:</strong></span> \( y - 3 = -\dfrac{5}{4}(x + 5) \)</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Note</strong></h4>
+<p>You can also use the slope-intercept form to generate an equation for the line as well. Using the point \( (-5, 3) \) and the slope \( -\dfrac{5}{4} \), you can substitute the values into \( y = mx + b \) and solve for \( b \). In doing so, you will end up with a fractional or decimal value for \( b \). Either form — point-slope or slope-intercept — is an acceptable equation to represent the linear relationship. The two forms are equivalent equations.</p>
+<p>You could also use a different point for point-slope form. Using the second point we found would give the equation \( y + 2 = -\dfrac{5}{4}(x + 1) \). This is also an acceptable and equivalent equation.</p>
+</div>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc;  margin-top: 0;"><strong>Writing Equations in Standard Form</strong></h4>
+<p>Last, we will look at how we can take the equations we wrote in slope-intercept or point-slope form and rearrange them to represent the same line in standard form, \( Ax + By = C \). To convert to standard form, we need to have the \( x \) and \( y \) terms on one side of the equals sign and the constant on the other side.</p>
+<div class="callout orange">
+<p><strong>Key Rule — Standard Form</strong></p>
+<p>Standard form is written as \( Ax + By = C \), where \( A \), \( B \), and \( C \) are real numbers, and \( A \) and \( B \) are not both zero. If you prefer integer values for \( A \), \( B \), and \( C \), multiply the entire equation by the common denominator to eliminate any fractions.</p>
+</div>
+</div>
+<h4><span style="color: #f48b08;">Example 3</span></h4>
+<p><span>Rearrange the equation \( y = \dfrac{3}{4}x - 2 \) into standard form, \( Ax + By = C \).</span></p>
+<table style="border-collapse: collapse; width: 87.0144%;" border="0">
+<tbody>
+<tr>
+<td style="width: 22.1585%;"><img style="display: block; margin-left: auto; margin-right: auto;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L04aIMGSItoStandard.jpg" alt="MAT09M02L04aIMGSItoStandard.jpg" width="307" height="348" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/136093" data-api-returntype="File" loading="lazy"></td>
+<td style="width: 77.8415%;">
+<p><strong>Step 1 — Move the \( x \) term to the left side:</strong></p>
+<p class="indent">We need the \( x \) and \( y \) terms on one side. The term \( \dfrac{3}{4}x \) is positive, so we subtract it from both sides:</p>
+<p class="indent">\( y - \dfrac{3}{4}x = -2 \) &nbsp; or equivalently &nbsp; \( -\dfrac{3}{4}x + y = -2 \)</p>
+<p class="indent"><em>Since \( x \) and \( y \) are not like terms, we write the expression as \( -\dfrac{3}{4}x + y \) on the left side. This gives us the equation \( -\dfrac{3}{4}x + y = 2 \).</em></p>
+<p class="indent">The definition of standard form states that \( A \), \( B \), and \( C \) are real numbers. Therefore, that equation is an acceptable version of standard form.</p>
+<p><strong>Step 2 — Eliminate fractions to get integer coefficients (optional but preferred):</strong></p>
+<p class="indent">If you prefer integer values for \( A \), \( B \), and \( C \), multiply the whole equation by the common denominator of any fractions. Since there is only one fraction with a denominator of 4, we multiply the whole equation by 4:</p>
+<p class="indent">\( 4\!\left(-\dfrac{3}{4}x + y\right) = 4(-2) \)</p>
+<p class="indent">Using distribution: \( -3x + 4y = -8 \)</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Standard form with integer coefficients:</strong></p>
+<p class="sol"><span style="color: #e62429;"><strong>Answer:</strong></span> \( -3x + 4y = -8 \)</p>
+<h4><span style="color: #f48b08;"><br><br>Example 4</span></h4>
+<p><span>Rearrange the equation \( y - 3 = -\dfrac{5}{4}(x + 5) \) into standard form, \( Ax + By = C \).</span></p>
+<table style="border-collapse: collapse; width: 98.5631%; height: 10px;" border="0">
+<tbody>
+<tr>
+<td style="width: 19.233%;"><img style="display: block; margin-left: auto; margin-right: auto;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L04aIMGPStoStandard.jpg" alt="MAT09M02L04aIMGPStoStandard.jpg" width="338" height="357" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/136094" data-api-returntype="File" loading="lazy"></td>
+<td style="width: 80.767%;">
+<p><strong>Step 1 — Distribute the slope on the right side:</strong></p>
+<p class="indent">Begin by distributing \( -\dfrac{5}{4} \) to \( (x + 5) \):</p>
+<p class="indent">\( y - 3 = -\dfrac{5}{4}x - \dfrac{25}{4} \)</p>
+<p><strong>Step 2 — Eliminate fractions by multiplying by the common denominator:</strong></p>
+<p class="indent">To make it easier to rearrange the equation, we can eliminate the fractions by multiplying the whole equation by the common denominator. Since both denominators are 4, we multiply the entire equation by 4:</p>
+<p class="indent">\( 4(y - 3) = 4\!\left(-\dfrac{5}{4}x - \dfrac{25}{4}\right) \)</p>
+<p class="indent">On the left side, distribute the 4 to the expression \( y - 3 \), giving us \( 4y - 12 \) on the left side of the equals sign.</p>
+<p class="indent">On the right side, distribute the 4 to \( -\dfrac{5}{4}x - \dfrac{25}{4} \). This cancels out the denominators, leaving the expression \( -5x - 25 \) on the right side:</p>
+<p class="indent">\( 4y - 12 = -5x - 25 \)</p>
+<p><strong>Step 3 — Move the \( x \) term to the left side:</strong></p>
+<p class="indent">Add \( 5x \) to both sides to move the \( x \) term over:</p>
+<p class="indent">\( 5x + 4y - 12 = -25 \)</p>
+<p><strong>Step 4 — Move the constant to the right side:</strong></p>
+<p class="indent">Add 12 to both sides to move the constant \( -12 \) to the right side with \( -25 \):</p>
+<p class="indent">\( 5x + 4y = -25 + 12 \)</p>
+<p class="indent">\( 5x + 4y = -13 \)</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Standard form with integer coefficients:</strong></p>
+<p class="sol"><span style="color: #e62429;"><strong>Answer:</strong></span> \( 5x + 4y = -13 \)</p>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>In this lesson, you learned how to write linear equations from a graph using slope-intercept form, point-slope form, and standard form. When the \( y \)-intercept is clearly visible as an integer on the graph, slope-intercept form \( y = mx + b \) is often the most direct approach — you identify \( b \) from the graph and calculate \( m \) using the slope formula or rise over run. When the \( y \)-intercept is not an integer or is hard to read precisely, point-slope form \( y - y_{1} = m(x - x_{1}) \) gives you a reliable path by using any identifiable point on the line. Both forms produce equivalent equations for the same line, and either is acceptable. Finally, you practiced rearranging both forms into standard form \( Ax + By = C \) by moving terms across the equals sign and eliminating fractions by multiplying through by a common denominator. These three forms are tools you can move between fluidly — knowing all three gives you flexibility when working with linear relationships in any context.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How can we write a two-variable equation that represents the relationship between quantities in a graph?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How can a linear equation be used to describe the relationship between two quantities in a real-world context?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. Why is it important to understand how to create equations that model real-world situations?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How can real-world problems be modeled using linear functions in various forms including point-slope, slope-intercept, and standard form?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">5. How can we determine the constraints of a real-world problem modeled by a linear function and interpret them in terms of the context?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.02a &middot; Writing Equations from a Graph</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

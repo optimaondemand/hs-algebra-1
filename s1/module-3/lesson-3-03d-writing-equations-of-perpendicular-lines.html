@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.03d Writing Equations of Perpendicular Lines</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Linear Equations &amp; Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.03d</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Linear Equations &amp; Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.03d</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Writing Equations of Perpendicular Lines</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p class="vocab-entry"><strong>Coordinate Plane:</strong><span>&nbsp;</span>A two-dimensional plane formed by the intersection of a vertical line (y-axis) and a horizontal line (x-axis). Points in the plane are described by ordered pairs of numbers \( (x, y) \) corresponding to the distances along the x and y axes respectively.</p>
+<p class="vocab-entry"><strong>Key Features:</strong><span>&nbsp;</span>Important attributes or characteristics of a function or a graph, such as intercepts, rates of change, domain, and range.</p>
+<p class="vocab-entry"><strong>Linear Equation:</strong><span>&nbsp;</span>An equation describing a line in various forms that when graphed creates a straight line.</p>
+<p class="vocab-entry"><strong>Opposite:</strong><span>&nbsp;</span>In mathematics, the opposite of a number is the value that is exactly the same distance from zero on the number line, but on the opposite side. The opposite of a number \( x \) is denoted as \( -x \). For example, the opposite of \( 7 \) is \( -7 \).</p>
+<p class="vocab-entry"><strong>Opposite Reciprocal:</strong><span>&nbsp;</span>The opposite reciprocal of a number is the reciprocal of the number, but with the opposite sign. For example, the opposite reciprocal of \( 2 \) is \( -\dfrac{1}{2} \), and the opposite reciprocal of \( -\dfrac{3}{4} \) is \( \dfrac{4}{3} \).</p>
+<p class="vocab-entry"><strong>Parallel Lines:</strong><span>&nbsp;</span>Parallel lines are lines in a plane that never meet. They stay the same distance apart over their entire length. Two lines are parallel if they have the same slope.</p>
+<p class="vocab-entry"><strong>Perpendicular Lines:</strong><span>&nbsp;</span>Perpendicular lines are lines that intersect at right angles (90 degrees). In a coordinate plane, two linear lines are perpendicular if the product of their slopes is \( -1 \), meaning that they are opposite reciprocals of each other.</p>
+<p class="vocab-entry"><strong>Point-Slope Form:</strong><span>&nbsp;</span>The equation of a line in the form \( y - y_{1} = m(x - x_{1}) \), where \( m \) is the slope and \( (x_{1}, y_{1}) \) is a specific point on the line.</p>
+<p class="vocab-entry"><strong>Reciprocal:</strong><span>&nbsp;</span>The reciprocal of a number \( x \) is \( \dfrac{1}{x} \). Every number has a reciprocal except for \( 0 \), as you can't divide by zero. The reciprocal of a fraction is obtained by switching the numerator and the denominator.</p>
+<p class="vocab-entry"><strong>Slope:</strong><span>&nbsp;</span>The slope of a line is a measure of the vertical change (the "rise") for each unit of horizontal change (the "run"). It's usually represented by the letter \( m \). If \( (x_{1}, y_{1}) \) and \( (x_{2}, y_{2}) \) are points on the line, the slope of the line can be calculated as \( \dfrac{y_{2} - y_{1}}{x_{2} - x_{1}} \). In the context of linear equations, the slope is the rate of change of the dependent variable \( (y) \) with respect to the independent variable \( (x) \).</p>
+<p class="vocab-entry"><strong>Slope-Intercept Form:</strong><span>&nbsp;</span>The equation of a line in the form \( y = mx + b \), where \( m \) is the slope and \( b \) is the y-intercept.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p><span>In the previous lesson, you explored what makes two lines perpendicular and discovered that perpendicular lines always have opposite reciprocal slopes. In this lesson, you will use that knowledge to do something new:&nbsp;</span><em>write</em><span>&nbsp;the equation of a line that is perpendicular to a given line and passes through a specific point. The given relationship may come to you as an equation or as a graph — and you will practice both. You already know how to write linear equations in point-slope form and slope-intercept form, and you already know how to find an opposite reciprocal slope. This lesson brings both of those skills together into one process.</span></p>
+<div style="border: 3px solid #6B3FA0; background-color: #e8daf6; padding: 20px; border-radius: 8px;">
+<h4 style="color: #6b3fa0; margin-top: 0;"><strong>Reviewing the Two Equation Forms You Will Use</strong></h4>
+<p>When writing the equation of the perpendicular line, you will have a slope and a point. That combination fits perfectly into<span>&nbsp;</span><strong>point-slope form</strong>. If the problem asks for the final equation in slope-intercept form, you can convert by distributing and solving for \( y \). Both forms are acceptable and equivalent answers unless the problem specifies one.</p>
+<p><strong>Two Forms for Writing a Linear Equation</strong></p>
+<p><strong>Point-Slope Form:</strong><span>&nbsp;</span>&nbsp; \( y - y_{1} = m(x - x_{1}) \)</p>
+<p class="indent">Use when you know the slope \( m \) and a point \( (x_{1}, y_{1}) \) on the line.</p>
+<p><strong>Slope-Intercept Form:</strong><span>&nbsp;</span>&nbsp; \( y = mx + b \)</p>
+<p class="indent">Use when you know the slope \( m \) and the y-intercept \( b \), or after converting from point-slope form.</p>
+</div>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc;  margin-top: 0;"><strong>The Process - Writing the Equation</strong></h4>
+<p>Whether the given line comes from an equation or a graph, the process for writing the equation of the perpendicular line is always the same three stages: find the slope of the given line, find its opposite reciprocal, then use point-slope form with the given point.</p>
+<p><strong>How to Write the Equation of a Perpendicular Line</strong></p>
+<ol>
+<li><strong>Find the slope of the given line.</strong><span>&nbsp;</span>If you have an equation, read \( m \) directly from slope-intercept or point-slope form. If you have a graph, identify two clear points and calculate \( m = \dfrac{y_{2} - y_{1}}{x_{2} - x_{1}} \).</li>
+<li><strong>Find the opposite reciprocal.</strong><span>&nbsp;</span>Change the sign and flip the fraction. This is the slope \( m_{\perp} \) of your perpendicular line.</li>
+<li><strong>Substitute into point-slope form.</strong><span>&nbsp;</span>Use the given point \( (x_{1}, y_{1}) \) and the perpendicular slope \( m_{\perp} \): write \( y - y_{1} = m_{\perp}(x - x_{1}) \).</li>
+<li><strong>Simplify if needed.</strong><span>&nbsp;</span>Leave the answer in point-slope form, or distribute and solve for \( y \) to convert to slope-intercept form.</li>
+</ol>
+<h4><br><strong>Given an Equation</strong></h4>
+<p>When the given line is provided as an equation, your first job is to identify which form it is written in and read the slope directly from it.</p>
+<p><strong>Example:</strong><span>&nbsp;</span>&nbsp; Write an equation of a line that is perpendicular to \( y + 3 = -\dfrac{3}{5}(x + 8) \) and passes through the point \( (-3.7,\ 0) \).</p>
+<p><strong>Step 1 — Identify the slope of the given line.</strong></p>
+<p class="indent">The given equation is in point-slope form \( y - y_{1} = m(x - x_{1}) \). The slope \( m \) is the coefficient in front of the parentheses.</p>
+<p class="indent">Slope of the given line: &nbsp; \( m = -\dfrac{3}{5} \)</p>
+<p><strong>Step 2 — Find the opposite reciprocal.</strong></p>
+<p class="indent">Change the sign: &nbsp; \( -\dfrac{3}{5} \rightarrow \dfrac{3}{5} \)</p>
+<p class="indent">Flip the fraction: &nbsp; \( \dfrac{3}{5} \rightarrow \dfrac{5}{3} \)</p>
+<p class="indent">Perpendicular slope: &nbsp; \( m_{\perp} = \dfrac{5}{3} \)</p>
+<p><strong>Step 3 — Substitute into point-slope form.</strong></p>
+<p class="indent">Given point: \( (x_{1}, y_{1}) = (-3.7,\ 0) \) &nbsp;&nbsp; Slope: \( \dfrac{5}{3} \)</p>
+<p class="indent">\( y - 0 = \dfrac{5}{3}(x - (-3.7)) \)</p>
+<p class="indent">\( y - 0 = \dfrac{5}{3}(x + 3.7) \)</p>
+<p><strong>Step 4 — Simplify.</strong></p>
+<p class="indent">\( y = \dfrac{5}{3}(x + 3.7) \)</p>
+<p><strong>Answer in point-slope form:</strong><span>&nbsp;</span>&nbsp; \( y = \dfrac{5}{3}(x + 3.7) \)</p>
+<p>This can also be converted to slope-intercept form by distributing: &nbsp; \( y = \dfrac{5}{3}x + \dfrac{37}{6} \). Both are correct and equivalent.</p>
+<h4><strong><br>Given a Graph</strong></h4>
+<p>When the given line is shown on a graph instead of as an equation, you need one extra step at the beginning: reading two points from the graph and using the slope formula to calculate the slope. After that, the process is identical.</p>
+<p><strong>Example:</strong><span>&nbsp;</span>&nbsp; The graph below represents a linear relationship. Write an equation of a line perpendicular to the graphed line that passes through the point \( (4,\ 1) \).</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/vfxudgqwn5?embed" width="600" height="600" loading="lazy"></iframe></p>
+<p><strong>Step 1 — Read two points from the graph and find the slope.</strong></p>
+<p class="indent">Two clear points on the line: &nbsp; \( (-3,\ 13) \) and \( (0,\ 5) \)</p>
+<p class="indent">\( m = \dfrac{13 - 5}{-3 - 0} = \dfrac{8}{-3} = -\dfrac{8}{3} \)</p>
+<p><strong>Step 2 — Find the opposite reciprocal.</strong></p>
+<p class="indent">Change the sign: &nbsp; \( -\dfrac{8}{3} \rightarrow \dfrac{8}{3} \)</p>
+<p class="indent">Flip the fraction: &nbsp; \( \dfrac{8}{3} \rightarrow \dfrac{3}{8} \)</p>
+<p class="indent">Perpendicular slope: &nbsp; \( m_{\perp} = \dfrac{3}{8} \)</p>
+<p><strong>Step 3 — Substitute into point-slope form.</strong></p>
+<p class="indent">Given point: \( (x_{1}, y_{1}) = (4,\ 1) \) &nbsp;&nbsp; Slope: \( \dfrac{3}{8} \)</p>
+<p class="indent">\( y - 1 = \dfrac{3}{8}(x - 4) \)</p>
+<p><strong>Step 4 — Convert to slope-intercept form.</strong></p>
+<p class="indent">\( y - 1 = \dfrac{3}{8}x - \dfrac{3}{2} \)</p>
+<p class="indent">\( y = \dfrac{3}{8}x - \dfrac{3}{2} + 1 \)</p>
+<p class="indent">\( y = \dfrac{3}{8}x - \dfrac{1}{2} \)</p>
+<p><strong>Answer in point-slope form:</strong><span>&nbsp;</span>&nbsp; \( y - 1 = \dfrac{3}{8}(x - 4) \)</p>
+<p><strong>Equivalent in slope-intercept form:</strong><span>&nbsp;</span>&nbsp; \( y = \dfrac{3}{8}x - \dfrac{1}{2} \)</p>
+<p>&nbsp;</p>
+<div style="border: 3px solid #3C8C4C; background-color: #eaf8ec; padding: 15px; margin: 10px 0; border-radius: 8px;">
+<p><strong>Checking Your Answer</strong></p>
+<p>You can always verify your equation by confirming two things: (1) the slope of your new equation is the opposite reciprocal of the given line's slope, and (2) the given point satisfies your equation when you substitute its coordinates in for \( x \) and \( y \).</p>
+</div>
+</div>
+<h4><span style="color: #f48b08;">Example 1</span></h4>
+<p>Write an equation of a line that is perpendicular to \( y = 2x - 5 \) and passes through the point \( (4,\ 3) \). Give your answer in both point-slope form and slope-intercept form.</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Step 1 — Identify the slope of the given line.</strong></p>
+<p class="indent">The equation is in slope-intercept form. The slope is \( m = 2 \).</p>
+<p><strong>Step 2 — Find the opposite reciprocal.</strong></p>
+<p class="indent">Change the sign: \( 2 \rightarrow -2 \). &nbsp; Flip: \( -2 = -\dfrac{2}{1} \rightarrow -\dfrac{1}{2} \).</p>
+<p class="indent">Perpendicular slope: &nbsp; \( m_{\perp} = -\dfrac{1}{2} \)</p>
+<p><strong>Step 3 — Substitute into point-slope form.</strong></p>
+<p class="indent">Point \( (4,\ 3) \), slope \( -\dfrac{1}{2} \):</p>
+<p class="indent">\( y - 3 = -\dfrac{1}{2}(x - 4) \)</p>
+<p><strong>Step 4 — Convert to slope-intercept form.</strong></p>
+<p class="indent">\( y - 3 = -\dfrac{1}{2}x + 2 \)</p>
+<p class="indent">\( y = -\dfrac{1}{2}x + 5 \)</p>
+<p><strong><span style="color: #e62429;">Answer:</span></strong></p>
+<p><strong>Point-slope form:</strong> &nbsp; \( y - 3 = -\dfrac{1}{2}(x - 4) \)</p>
+<p><strong>Slope-intercept form:</strong> &nbsp; \( y = -\dfrac{1}{2}x + 5 \)</p>
+</details>
+<h4><br><br><span style="color: #f48b08;">Example 2</span></h4>
+<p>Write an equation of a line that is perpendicular to \( y - 6 = \dfrac{4}{3}(x + 2) \) and passes through the point \( (-1,\ -5) \). Give your answer in slope-intercept form.</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Step 1 — Identify the slope of the given line.</strong></p>
+<p class="indent">The equation is in point-slope form. The slope is the coefficient in front of the parentheses: \( m = \dfrac{4}{3} \).</p>
+<p><strong>Step 2 — Find the opposite reciprocal.</strong></p>
+<p class="indent">Change the sign: \( \dfrac{4}{3} \rightarrow -\dfrac{4}{3} \). &nbsp; Flip: \( -\dfrac{4}{3} \rightarrow -\dfrac{3}{4} \).</p>
+<p class="indent">Perpendicular slope: &nbsp; \( m_{\perp} = -\dfrac{3}{4} \)</p>
+<p><strong>Step 3 — Substitute into point-slope form.</strong></p>
+<p class="indent">Point \( (-1,\ -5) \), slope \( -\dfrac{3}{4} \):</p>
+<p class="indent">\( y - (-5) = -\dfrac{3}{4}(x - (-1)) \)</p>
+<p class="indent">\( y + 5 = -\dfrac{3}{4}(x + 1) \)</p>
+<p><strong>Step 4 — Convert to slope-intercept form.</strong></p>
+<p class="indent">\( y + 5 = -\dfrac{3}{4}x - \dfrac{3}{4} \)</p>
+<p class="indent">\( y = -\dfrac{3}{4}x - \dfrac{3}{4} - 5 \)</p>
+<p class="indent">\( y = -\dfrac{3}{4}x - \dfrac{23}{4} \)</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<p><strong>Slope-intercept form:</strong> &nbsp; \( y = -\dfrac{3}{4}x - \dfrac{23}{4} \)</p>
+</details>
+<h4><br><br><span style="color: #f48b08;">Example 3</span></h4>
+<p>The graph below represents a linear relationship. Write an equation of a line that is perpendicular to the graphed line and passes through the point \( (6,\ -2) \). Give your answer in point-slope form and slope-intercept form.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/dunwrufpy9?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p><em>Hint: Identify two clear points on the graphed line, calculate the slope, then find the opposite reciprocal before writing your equation.</em></p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Step 1 — Read two points from the graph and find the slope.</strong></p>
+<p class="indent">Two clear points: \( (0,\ -4) \) and \( (3,\ 2) \)</p>
+<p class="indent">\( m = \dfrac{2 - (-4)}{3 - 0} = \dfrac{6}{3} = 2 \)</p>
+<p><strong>Step 2 — Find the opposite reciprocal.</strong></p>
+<p class="indent">Change the sign: \( 2 \rightarrow -2 \). &nbsp; Flip: \( -2 \rightarrow -\dfrac{1}{2} \).</p>
+<p class="indent">Perpendicular slope: &nbsp; \( m_{\perp} = -\dfrac{1}{2} \)</p>
+<p><strong>Step 3 — Substitute into point-slope form.</strong></p>
+<p class="indent">Point \( (6,\ -2) \), slope \( -\dfrac{1}{2} \):</p>
+<p class="indent">\( y - (-2) = -\dfrac{1}{2}(x - 6) \)</p>
+<p class="indent">\( y + 2 = -\dfrac{1}{2}(x - 6) \)</p>
+<p><strong>Step 4 — Convert to slope-intercept form.</strong></p>
+<p class="indent">\( y + 2 = -\dfrac{1}{2}x + 3 \)</p>
+<p class="indent">\( y = -\dfrac{1}{2}x + 1 \)</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<p><strong>Point-slope form:</strong> &nbsp; \( y + 2 = -\dfrac{1}{2}(x - 6) \)</p>
+<p><strong>Slope-intercept form:</strong> &nbsp; \( y = -\dfrac{1}{2}x + 1 \)</p>
+</details>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>In this lesson, you brought together everything you have learned about linear equations and perpendicular lines to write the equation of a perpendicular line from scratch. The process is always the same three stages regardless of how the given line is presented: identify the slope of the given line, find its opposite reciprocal, and substitute that new slope together with the given point into point-slope form. When the given line is an equation, you read the slope directly. When the given line is a graph, you read two points, apply the slope formula, and then continue in the same way. Either form of your answer — point-slope or slope-intercept — is valid, and you can always verify your work by confirming that your equation passes through the given point and that the two slopes are opposite reciprocals of each other.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How does the slope of a perpendicular line relate to the slope of the given line?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How can you derive the equation of a line that is perpendicular to a given line and passes through a certain point?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How do the equations of parallel and perpendicular lines help us solve real-world problems?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.03d &middot; Writing Equations of Perpendicular Lines</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

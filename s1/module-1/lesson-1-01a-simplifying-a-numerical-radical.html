@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.01a Simplifying a Numerical Radical</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Laws of Exponents &amp; Radicals</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.01a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Laws of Exponents &amp; Radicals</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.01a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Simplifying a Numerical Radical</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;" data-darkreader-inline-color="">Coefficient:</span></strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;" data-darkreader-inline-color=""> In an algebraic expression, the coefficient is the numerical factor that is multiplied by a variable or term. For example, in the expression 8x, 8 is the coe<span style="font-family: 'Balsamiq Sans', 'Lato Extended', 'Helvetica Neue', Helvetica, Arial, sans-serif;">fficient multiplied by the variable x. The coefficient in numerical radicals is the rational number outside and in front of the radical <img class="equation_image" title="\sqrt{\space\space\space}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B%255Cspace%255Cspace%255Cspace%257D?scale=1" alt="LaTeX: \sqrt{\space\space\space}" data-equation-content="\sqrt{\space\space\space}" data-ignore-a11y-check="" loading="lazy">. For example, in the expression <img class="equation_image" title="-9\sqrt[3]{8}" src="https://optimadomi.instructure.com/equation_images/-9%255Csqrt%255B3%255D%257B8%257D?scale=1" alt="LaTeX: -9\sqrt[3]{8}" data-equation-content="-9\sqrt[3]{8}" data-ignore-a11y-check="" loading="lazy">,</span></span><span style="font-family: 'Balsamiq Sans', 'Lato Extended', 'Helvetica Neue', Helvetica, Arial, sans-serif;"><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;" data-darkreader-inline-color="">&nbsp;−9</span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;" data-darkreader-inline-color=""> is the coefficient of the numerical radical and should not be confused with the index of the radical, which is 3. The index is a small number in the check part of the radical whereas the coefficient is a large number at the beginning. If there is no small number in the check part of the radical, then the index is understood to be 2. In the expression <img class="equation_image" title="18\sqrt{7}" src="https://optimadomi.instructure.com/equation_images/18%255Csqrt%257B7%257D?scale=1" alt="LaTeX: 18\sqrt{7}" data-equation-content="18\sqrt{7}" data-ignore-a11y-check="" loading="lazy">,</span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;" data-darkreader-inline-color="">&nbsp;18 is the coefficient, 7 is the radicand, and the index is 2 for a square root.</span></span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem; font-family: 'Balsamiq Sans', 'Lato Extended', 'Helvetica Neue', Helvetica, Arial, sans-serif;" data-darkreader-inline-color=""><strong>Exponent:</strong> An exponent is a mathematical notation that indicates the number of times a number or expression is multiplied by itself. The exponent is written as a superscript to the right of the base number or expression. For example in the expression 5², 2 is the exponent of the base 5 and means 5 multiplied by itself twice or <img class="equation_image" title="5 \cdot 5" src="https://optimadomi.instructure.com/equation_images/5%2520%255Ccdot%25205?scale=1" alt="LaTeX: 5 \cdot 5" data-equation-content="5 \cdot 5" data-ignore-a11y-check="" loading="lazy">.</span></p>
+<p><span style="font-family: 'Balsamiq Sans', 'Lato Extended', 'Helvetica Neue', Helvetica, Arial, sans-serif;"><strong>Index:</strong> In a radical expression, the index refers to the number or variable written outside the radical symbol that indicates which root is being taken. For example, in the expression <img class="equation_image" title="\sqrt[3]{21}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%255B3%255D%257B21%257D?scale=1" alt="LaTeX: \sqrt[3]{21}" data-equation-content="\sqrt[3]{21}" data-ignore-a11y-check="" loading="lazy">, 3 is the index and is read as "the 3rd root of 21" or "the cube root of 21." If an expression does not have a number or variable written as an index, then it is a square root. For example, the expression <img class="equation_image" title="\sqrt{86}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B86%257D?scale=1" alt="LaTeX: \sqrt{86}" data-equation-content="\sqrt{86}" data-ignore-a11y-check="" loading="lazy"> has an index of 2 and is the square root of 86.</span></p>
+<p><span style="font-family: 'Balsamiq Sans', 'Lato Extended', 'Helvetica Neue', Helvetica, Arial, sans-serif;"><strong>Like Terms:</strong>&nbsp;Like terms are terms in an algebraic expression that have the same variabl</span>e-exponent sets. For example, <img class="equation_image" title="2x^3" src="https://optimadomi.instructure.com/equation_images/2x%255E3?scale=1" alt="LaTeX: 2x^3" data-equation-content="2x^3" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="3x^3" src="https://optimadomi.instructure.com/equation_images/3x%255E3?scale=1" alt="LaTeX: 3x^3" data-equation-content="3x^3" data-ignore-a11y-check="" loading="lazy"> are like terms because they have the same set of variable (x) and exponent (³). However, 2x³ and 5x² are NOT like terms even though they seemingly have the same variable of x—but the exponents on the variable are not alike (³ in one case and ² in the other).</p>
+<p><strong>Prime Factorization:</strong> This is the process of breaking down a composite number into its prime factors, that is the prime numbers that can be multiplied together to equal the original composite number. The prime factorization of 24 is <img class="equation_image" title="2 \cdot 2 \cdot 2 \cdot 3" src="https://optimadomi.instructure.com/equation_images/2%2520%255Ccdot%25202%2520%255Ccdot%25202%2520%255Ccdot%25203?scale=1" alt="LaTeX: 2 \cdot 2 \cdot 2 \cdot 3" data-equation-content="2 \cdot 2 \cdot 2 \cdot 3" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong>Principal Root:</strong> The unique value obtained when taking the root of a number, representing the principal or preferred solution. For example, both <img class="equation_image" title="6" src="https://optimadomi.instructure.com/equation_images/6?scale=1" alt="LaTeX: 6" data-equation-content="6" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="-6" src="https://optimadomi.instructure.com/equation_images/-6?scale=1" alt="LaTeX: -6" data-equation-content="-6" data-ignore-a11y-check="" loading="lazy"> are the square root of 36, however positive 6 is the most commonly preferred solution and so is the principal root in this case. Throughout this module, our focus will simply be on principal roots when relevant.</p>
+<p><strong>Radical:</strong> A radical is a symbol <img class="equation_image" title="\sqrt{\space\space\space}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B%255Cspace%255Cspace%255Cspace%257D?scale=1" alt="LaTeX: \sqrt{\space\space\space}" data-equation-content="\sqrt{\space\space\space}" data-ignore-a11y-check="" loading="lazy"> used to indicate the root of a number or expression. It is usually accompanied by a number or variable called the index, which is in the check part of the symbol (√).</p>
+<p><strong>Radicand:</strong> In a radical expression, the radicand is the number or expression under the radical symbol. For example in the expression <img class="equation_image" title="\sqrt{17}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B17%257D?scale=1" alt="LaTeX: \sqrt{17}" data-equation-content="\sqrt{17}" data-ignore-a11y-check="" loading="lazy">, the radicand is 17.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will be learning how to simplify numerical radicals by removing groupings that match—or are a factor of—the index of the root. In a previous grade, you learned how to raise rational numbers to a power and evaluate them. You also learned how to factor whole numbers and write their prime factorization using exponents. In Pre-Algebra, you learned how to find the square root and cube root of whole numbers and integers.</p>
+<div style="border: 2px solid #9c27b0; border-radius: 10px; padding: 20px; background-color: #fce4ec;">
+<h4 style="color: #6a1b9a;">Perfect Squares</h4>
+We know that <img class="equation_image" title="7^2" src="https://optimadomi.instructure.com/equation_images/7%255E2?scale=1" alt="LaTeX: 7^2" data-equation-content="7^2" data-ignore-a11y-check="" loading="lazy"> means <img class="equation_image" title="7 \cdot 7" src="https://optimadomi.instructure.com/equation_images/7%2520%255Ccdot%25207?scale=1" alt="LaTeX: 7 \cdot 7" data-equation-content="7 \cdot 7" data-ignore-a11y-check="" loading="lazy">. We also know that <img class="equation_image" title="\sqrt{49} = 7" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B49%257D%2520%253D%25207?scale=1" alt="LaTeX: \sqrt{49} = 7" data-equation-content="\sqrt{49} = 7" data-ignore-a11y-check="" loading="lazy">, read as "the square root of 49 equals 7" (it also equals –7, but as noted above, our focus is on <strong>principal</strong>—in this case <em>positive</em>—<strong>roots</strong>). The exponent in an expression represents the number of times we multiply a number by itself. A root represents the inverse operation of exponentiation. So, a square root is the inverse of squaring a number, and a cube root is the inverse of cubing a number. Therefore, if the index of a root is the same or a factor of the exponent of an expression, they cancel each other out.
+<p>For example, <img class="equation_image" title="\sqrt{3^4} = 3^2 = 9" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B3%255E4%257D%2520%253D%25203%255E2%2520%253D%25209?scale=1" alt="LaTeX: \sqrt{3^4} = 3^2 = 9" data-equation-content="\sqrt{3^4} = 3^2 = 9" data-ignore-a11y-check="" loading="lazy"> because <img class="equation_image" title="3^4 = 3^2 \cdot 3^2" src="https://optimadomi.instructure.com/equation_images/3%255E4%2520%253D%25203%255E2%2520%255Ccdot%25203%255E2?scale=1" alt="LaTeX: 3^4 = 3^2 \cdot 3^2" data-equation-content="3^4 = 3^2 \cdot 3^2" data-ignore-a11y-check="" loading="lazy"> or <img class="equation_image" title="(3^2)^2" src="https://optimadomi.instructure.com/equation_images/(3%255E2)%255E2?scale=1" alt="LaTeX: (3^2)^2" data-equation-content="(3^2)^2" data-ignore-a11y-check="" loading="lazy">. Since there are two <img class="equation_image" title="3^2" src="https://optimadomi.instructure.com/equation_images/3%255E2?scale=1" alt="LaTeX: 3^2" data-equation-content="3^2" data-ignore-a11y-check="" loading="lazy">'s under the square-root radical, we can pull a single <img class="equation_image" title="3^2" src="https://optimadomi.instructure.com/equation_images/3%255E2?scale=1" alt="LaTeX: 3^2" data-equation-content="3^2" data-ignore-a11y-check="" loading="lazy"> out of it, just like when we pull one 7 out from under the radical when the radicand is <img class="equation_image" title="\sqrt{49} = \sqrt{7 \cdot 7} = 7" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B49%257D%2520%253D%2520%255Csqrt%257B7%2520%255Ccdot%25207%257D%2520%253D%25207?scale=1" alt="LaTeX: \sqrt{49} = \sqrt{7 \cdot 7} = 7" data-equation-content="\sqrt{49} = \sqrt{7 \cdot 7} = 7" data-ignore-a11y-check="" loading="lazy">. We can use this knowledge to simplify numerical radicals that are not perfect squares using prime factorization with exponents.</p>
+<p>Here is a visual of a radical and the important parts that will be referenced throughout the lesson.</p>
+<p><img id="694565" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M01L01aIMGRadical.png" alt="MAT09M01L01aIMGRadical.png" width="294" height="148" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/694565" data-api-returntype="File" loading="lazy"></p>
+</div>
+<p>&nbsp;</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4 style="color: #1565c0;"><strong>Simplifying a Square Root</strong></h4>
+<ul>
+<li>To simplify a square root, you look for factors of the number that are perfect squares (like 4, 9, 16, 25, etc.).</li>
+<li>A perfect square is a number made by multiplying a number by itself. For example, 4 is a perfect square because 2 × 2 = 4.</li>
+<li>When you find a perfect square factor, take the square root of it and move that number outside the radical.</li>
+<li>Leave any numbers that are not perfect squares inside the square root.</li>
+</ul>
+<p>This process helps rewrite the square root in its simplest form.</p>
+<p>Let's watch this video for a deeper understanding.</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09 M01 L1 P2" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-1-videos/MAT09-M01-L1-P2.mp4">Your browser cannot play this video.</video></p>
+</div>
+<p style="text-align: left;"><br>Let's take a look at an example. We will use a factor tree to factor the <strong>radicand</strong>. Then write the <strong>radicand</strong> as a <strong>prime factorization</strong> to see what groupings we could remove from the <strong>radical</strong>. There can be different ways to begin factoring some numbers if they contain several factors.</p>
+<h4 style="text-align: left;"><span style="color: #e67e23;" data-darkreader-inline-color=""><br>Example 1</span></h4>
+<p><span style="color: #34495e;" data-darkreader-inline-color="">Simplify <img class="equation_image" title="\sqrt{168}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B168%257D?scale=1" alt="LaTeX: \sqrt{168}" data-equation-content="\sqrt{168}" data-ignore-a11y-check="" loading="lazy">.</span></p>
+<p><strong><span style="color: #e03e2d;" data-darkreader-inline-color="">Solution:</span></strong></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;" data-darkreader-inline-color="">We begin by fac</span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">toring the radicand to generate the prime factorization.</span></p>
+<table style="border-collapse: collapse; width: 97.5839%; height: 299.125px;" border="0">
+<tbody>
+<tr style="height: 299.125px;">
+<td style="width: 32.69%; height: 299.125px;">
+<p><img id="694578" style="display: block; margin-left: auto; margin-right: auto;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M01L01aIMGEx1Work.png" alt="MAT09M01L01aIMGEx1Work.png" width="462" height="279" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/694578" data-api-returntype="File" loading="lazy"></p>
+</td>
+<td style="width: 67.31%; height: 299.125px;">
+<ul>
+<li>If you did not see that 7 could go into 168, you could have begun your factoring with 2 or 4 or something else that divides evenly into 168.</li>
+<li>We completely factor the number 168 until there are only prime numbers. This helps us generate the prime factorization for 168 as <img class="equation_image" title="2 \cdot 2 \cdot 2 \cdot 3 \cdot 7" src="https://optimadomi.instructure.com/equation_images/2%2520%255Ccdot%25202%2520%255Ccdot%25202%2520%255Ccdot%25203%2520%255Ccdot%25207?scale=1" alt="LaTeX: 2 \cdot 2 \cdot 2 \cdot 3 \cdot 7" data-equation-content="2 \cdot 2 \cdot 2 \cdot 3 \cdot 7" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>To find what numbers can be removed from the square root, we look for pairs of the same number. (Pairs—groups of <strong>two</strong>—since a square root is the inverse of squaring a number—multiplying together <strong>two</strong> instances of a number.) In the factorization, we see a pair of 2s which is equivalent to <img class="equation_image" title="2^2" src="https://optimadomi.instructure.com/equation_images/2%255E2?scale=1" alt="LaTeX: 2^2" data-equation-content="2^2" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>We know that <img class="equation_image" title="\sqrt{2^2}=2" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B2%255E2%257D%253D2?scale=1" alt="LaTeX: \sqrt{2^2}=2" data-equation-content="\sqrt{2^2}=2" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Therefore, the number 2 can be removed from the square root and, since, as we will see, the radical does not go away in this case, placed in front as the coefficient.</li>
+<li>Since the other 2 does not have a fourth 2 to form a pair with, and the 3 or 7 do not make a pair either, those prime factors must remain in the root. For the final answer, we multiply the factors back together to form the number 42 and leave that under the radical.</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong><span style="color: #e03e2d;" data-darkreader-inline-color="">Answer:</span></strong></p>
+<p>Simplify the numerical radical: <img class="equation_image" title="\sqrt{168}=2\sqrt{42}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B168%257D%253D2%255Csqrt%257B42%257D?scale=1" alt="LaTeX: \sqrt{168}=2\sqrt{42}" data-equation-content="\sqrt{168}=2\sqrt{42}" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><br>You can also use perfect squares to simplify a square-root radical. You need to make sure you get all the perfect squares or the greatest perfect square when using that method. Here is an example of another problem. Let's look at simplifying using perfect squares and the factor method side by side.</p>
+<h4><span style="color: #e67e23;" data-darkreader-inline-color=""><br><br>Example 2</span></h4>
+<p>Simplify <img class="equation_image" title="\sqrt{320}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B320%257D?scale=1" alt="LaTeX: \sqrt{320}" data-equation-content="\sqrt{320}" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong><span style="color: #e03e2d;" data-darkreader-inline-color="">Solution:</span></strong></p>
+<p>In this example, the first method we used was factoring using perfect squares.</p>
+<table style="border-collapse: collapse; width: 95.906%; height: 437.969px;" border="0">
+<tbody>
+<tr style="height: 166.125px;">
+<td style="width: 30.603%; height: 166.125px;"><img id="694603" style="display: block; margin-left: auto; margin-right: auto;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M01L01aIMGEx2PerfSqu.png" alt="MAT09M01L01aIMGEx2PerfSqu.png" width="339" height="128" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/694603" data-api-returntype="File" loading="lazy"></td>
+<td style="width: 69.3981%; height: 166.125px;">
+<ul>
+<li>If you saw that 320 was divisible by 5, then it factors into 5 and 64. 5 is prime and 64 is a perfect square, <img class="equation_image" title="8^2 = 64" src="https://optimadomi.instructure.com/equation_images/8%255E2%2520%253D%252064?scale=1" alt="LaTeX: 8^2 = 64" data-equation-content="8^2 = 64" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>We can rewrite <img class="equation_image" title="\sqrt{320}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B320%257D?scale=1" alt="LaTeX: \sqrt{320}" data-equation-content="\sqrt{320}" data-ignore-a11y-check="" loading="lazy"> as <img class="equation_image" title="\sqrt{5 \cdot 64}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B5%2520%255Ccdot%252064%257D?scale=1" alt="LaTeX: \sqrt{5 \cdot 64}" data-equation-content="\sqrt{5 \cdot 64}" data-ignore-a11y-check="" loading="lazy"> or <img class="equation_image" title="\sqrt{5} \cdot \sqrt{64}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B5%257D%2520%255Ccdot%2520%255Csqrt%257B64%257D?scale=1" alt="LaTeX: \sqrt{5} \cdot \sqrt{64}" data-equation-content="\sqrt{5} \cdot \sqrt{64}" data-ignore-a11y-check="" loading="lazy">. Using the associative property allows you to write it as <img class="equation_image" title="\sqrt{64} \cdot \sqrt{5}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B64%257D%2520%255Ccdot%2520%255Csqrt%257B5%257D?scale=1" alt="LaTeX: \sqrt{64} \cdot \sqrt{5}" data-equation-content="\sqrt{64} \cdot \sqrt{5}" data-ignore-a11y-check="" loading="lazy"> and you take the square root of 64 to achieve the final answer of <img class="equation_image" title="8\sqrt{5}" src="https://optimadomi.instructure.com/equation_images/8%255Csqrt%257B5%257D?scale=1" alt="LaTeX: 8\sqrt{5}" data-equation-content="8\sqrt{5}" data-ignore-a11y-check="" loading="lazy">.</li>
+</ul>
+</td>
+</tr>
+<tr style="height: 271.844px;">
+<td style="width: 30.603%; height: 271.844px;"><img id="694602" style="display: block; margin-left: auto; margin-right: auto;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M01L01aIMGEx2PrimeFact.png" alt="MAT09M01L01aIMGEx2PrimeFact.png" width="423" height="242" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/694602" data-api-returntype="File" loading="lazy"></td>
+<td style="width: 69.3981%; height: 271.844px;">
+<ul>
+<li>In the second method using prime factorization, we started with factoring 320 using 4 and 80. In the prime factorization, we find there are 3 pairs of 2s we can remove from the square root.</li>
+<li>We then multiply together each 2 we removed, with one 2 representing each pair removed: <img class="equation_image" title="2 \cdot 2 \cdot 2 =8" src="https://optimadomi.instructure.com/equation_images/2%2520%255Ccdot%25202%2520%255Ccdot%25202%2520%253D8?scale=1" alt="LaTeX: 2 \cdot 2 \cdot 2 =8" data-equation-content="2 \cdot 2 \cdot 2 =8" data-ignore-a11y-check="" loading="lazy">. Again, 5 is a prime number with no pair and so stays under the radical.</li>
+<li>This also leads to a final answer of <img class="equation_image" title="8\sqrt{5}" src="https://optimadomi.instructure.com/equation_images/8%255Csqrt%257B5%257D?scale=1" alt="LaTeX: 8\sqrt{5}" data-equation-content="8\sqrt{5}" data-ignore-a11y-check="" loading="lazy">. Either method works to arrive at the correct answer.</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong><span style="color: #e03e2d;" data-darkreader-inline-color="">Answer:</span></strong></p>
+<p>Simplify the numerical radical: <img class="equation_image" title="\sqrt{320}=8\sqrt{5}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B320%257D%253D8%255Csqrt%257B5%257D?scale=1" alt="LaTeX: \sqrt{320}=8\sqrt{5}" data-equation-content="\sqrt{320}=8\sqrt{5}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><br><br></p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4 style="color: #1565c0;"><strong>Simplifying a Cube Root</strong></h4>
+<p>Now let's look at simplifying a cube root as our last example. When we simplified cube roots, we were looking for pairs of numbers that led to perfect squares. When simplifying cube roots, we will be looking for groups of&nbsp;<strong>3</strong>&nbsp;of the same number since a cube of a number is multiplying together&nbsp;<strong>3</strong>&nbsp;instances of that number.</p>
+<p><span style="font-size: 1rem;">In previous grades, we learned that</span><span style="font-size: 1rem;">&nbsp;</span><img class="equation_image" style="font-size: 1rem;" title="3^3 = 3 \cdot 3 \cdot 3 = 27" src="https://optimadomi.instructure.com/equation_images/3%255E3%2520%253D%25203%2520%255Ccdot%25203%2520%255Ccdot%25203%2520%253D%252027?scale=1" alt="LaTeX: 3^3 = 3 \cdot 3 \cdot 3 = 27" data-equation-content="3^3 = 3 \cdot 3 \cdot 3 = 27" data-ignore-a11y-check="" loading="lazy"><span style="font-size: 1rem;">. We also learned that</span><span style="font-size: 1rem;">&nbsp;</span><img class="equation_image" style="font-size: 1rem;" title="\sqrt[3]{8} = \sqrt[3]{2^3} = 2" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%255B3%255D%257B8%257D%2520%253D%2520%255Csqrt%255B3%255D%257B2%255E3%257D%2520%253D%25202?scale=1" alt="LaTeX: \sqrt[3]{8} = \sqrt[3]{2^3} = 2" data-equation-content="\sqrt[3]{8} = \sqrt[3]{2^3} = 2" data-ignore-a11y-check="" loading="lazy"><span style="font-size: 1rem;">. We will use this knowledge to simplify cube roots by looking for 3 of the same number to form perfect cubes.</span></p>
+<ul>
+<li>To simplify a cube root, you look for factors of the number that are perfect cubes (like 8, 27, 64, 125, etc.).</li>
+<li>A perfect cube is a number made by multiplying a number by itself three times. For example, 8 is a perfect cube because 2 × 2 × 2 = 8.</li>
+<li>When you find a perfect cube factor, take the cube root of it and move that number outside the radical.</li>
+<li>Any factors that are not perfect cubes stay inside the cube root.</li>
+</ul>
+<p>This process makes the cube root expression simpler to work with.</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09 M01 L1 P3" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-1-videos/MAT09-M01-L1-P3.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><span style="color: #e67e23;" data-darkreader-inline-color=""><br>Example 3</span></h4>
+<p>Simplify the expression <img class="equation_image" title="\sqrt[3]{576}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%255B3%255D%257B576%257D?scale=1" alt="LaTeX: \sqrt[3]{576}" data-equation-content="\sqrt[3]{576}" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong><span style="color: #e03e2d;" data-darkreader-inline-color="">Solution:</span></strong></p>
+<p>In this example, we started by factoring 576 using 4 and 144. We started with 4 instead of 2 since this is a larger number, and factoring using 2 could lead to a very large factor tree, though ultimately do what you need to do.</p>
+<table style="border-collapse: collapse; width: 97.5168%; height: 30px;" border="0">
+<tbody>
+<tr>
+<td style="width: 34.3772%;"><img id="694625" style="display: block; margin-left: auto; margin-right: auto;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M01L01aIMGEx3CubeRoot.png" alt="MAT09M01L01aIMGEx3CubeRoot.png" width="483" height="198" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/694625" data-api-returntype="File" loading="lazy"></td>
+<td style="width: 65.6228%;">
+<ul>
+<li>Remember that we are looking for three of the same number or perfect cubes.</li>
+<li>144 is a perfect square, not a perfect cube.</li>
+<li>So we continue to factor 144 into 12 and 12.</li>
+<li>Then each 12 is divided into 3 and 4.</li>
+<li>We did not factor the 4s into the prime factor 2 since there are three 4s.</li>
+<li>Looking at that factor tree, we can rewrite the problem as follows <img class="equation_image" title="\sqrt[3]{576} = \sqrt[3]{4^3 \cdot 3^2} = 4\sqrt[3]{9}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%255B3%255D%257B576%257D%2520%253D%2520%255Csqrt%255B3%255D%257B4%255E3%2520%255Ccdot%25203%255E2%257D%2520%253D%25204%255Csqrt%255B3%255D%257B9%257D?scale=1" alt="LaTeX: \sqrt[3]{576} = \sqrt[3]{4^3 \cdot 3^2} = 4\sqrt[3]{9}" data-equation-content="\sqrt[3]{576} = \sqrt[3]{4^3 \cdot 3^2} = 4\sqrt[3]{9}" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>The 4 cubed can be removed from the cube root. However, the 3 squared cannot since it is not cubed. Thus, we square the 3 back to get the 9 that will stay under the radical (<img class="equation_image" title="\sqrt[3]{9}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%255B3%255D%257B9%257D?scale=1" alt="LaTeX: \sqrt[3]{9}" data-equation-content="\sqrt[3]{9}" data-ignore-a11y-check="" loading="lazy">).</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong><span style="color: #e03e2d;" data-darkreader-inline-color="">Answer:</span></strong></p>
+<p>Simplify the numerical radical: <img class="equation_image" title="\sqrt[3]{576}=4\sqrt[3]{9}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%255B3%255D%257B576%257D%253D4%255Csqrt%255B3%255D%257B9%257D?scale=1" alt="LaTeX: \sqrt[3]{576}=4\sqrt[3]{9}" data-equation-content="\sqrt[3]{576}=4\sqrt[3]{9}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><br><br></p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4 style="color: #1565c0;"><strong>Simplifying a Fourth Root</strong></h4>
+<p>To simplify a fourth root, look for factors of the number that are perfect fourth powers (like 16, 81, 256, etc.).</p>
+<p>A perfect fourth power is a number made by multiplying a number by itself four times. For example, 16 is a perfect fourth power because 2 × 2 × 2 × 2 = 16.</p>
+<p>When you find a perfect fourth power factor, take the fourth root of it and move that number outside the radical.</p>
+<p>Any parts that are not perfect fourth powers stay inside the radical.</p>
+<p>This gives you a simpler version of the original fourth root expression.</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09 M01 L1 P4" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-1-videos/MAT09-M01-L1-P4.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>To simplify radicals, we factor out the radicand to look for perfect squares or perfect cubes. You can also create a factor tree, write the prime factorization, and bring out factors that have a power matching the index. Sometimes the radical could have a coefficient or number already on the outside. Also, cube roots can have negative values inside since a negative times itself three times is still negative.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <ol style="list-style-type: decimal;">
+<li>What are the steps for simplifying a numerical radical, and why are these steps important?</li>
+<li>How can you determine if a radical expression is in its simplest form, and what are some common mistakes to avoid when simplifying radicals?</li>
+<li>What is the relationship between radicals and exponents, and how can we use this relationship to simplify radical expressions?</li>
+<li>How can you simplify expressions that involve both radicals and exponents, such as expressions with fractional exponents or expressions raised to a power?</li>
+</ol>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.01a &middot; Simplifying a Numerical Radical</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

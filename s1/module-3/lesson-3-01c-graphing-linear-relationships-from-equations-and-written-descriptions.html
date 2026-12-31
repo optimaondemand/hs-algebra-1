@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.01c Graphing Linear Relationships from Equations and Written Descriptions</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Linear Equations &amp; Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.01c</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Linear Equations &amp; Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.01c</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Graphing Linear Relationships from Equations and Written Descriptions</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Constraints: </strong>In mathematics, constraints are conditions or restrictions placed on the variables in an equation or a function. Constraints limit the possible values that the variables can take on. For example, in a real-world problem about the number of tickets sold for a concert, a constraint might be that the number of tickets cannot exceed the number of seats in the venue.</p>
+<p><strong>Coordinate Plane:</strong> A two-dimensional plane formed by the intersection of a vertical line (y-axis) and a horizontal line (x-axis). Points in the plane are described by ordered pairs of numbers (x, y) corresponding to the distances along the x and y axes respectively.</p>
+<p><strong>Domain:</strong> The set of all possible x-values (input values) of a function.</p>
+<p><strong>Function Notation:</strong> A way to name a function that is often used in mathematics. This notation defines the relationship between the input of a function (usually denoted as 'x') and the output of a function (often denoted as 'f(x)').</p>
+<p><strong>Inequality Notation:</strong> A way to represent a range of values that are greater than, less than, or between other values. For example, if a function is defined for all real numbers greater than or equal to 3, the domain in inequality notation would be \(x\geq 3\).</p>
+<p><strong>Initial Value:</strong> A term used in mathematics to represent the starting point or the original value of a function, sequence, or equation at the beginning of its consideration. In the context of a function, especially in a real-world application, the initial value is the output value of the function when the input (often time) is at its starting value, typically zero.</p>
+<p><strong>Key Features:</strong> Important attributes or characteristics of a function or a graph, such as intercepts, rates of change, domain, and range.</p>
+<p><strong>Linear Equation:</strong> An equation describing a line in various forms that when graphed creates a straight line.</p>
+<p><strong>Linear Function:</strong><span> A linear function is a function that can be graphically represented as a straight line. Mathematically, it's an equation of the form y = mx + b, where 'm' is the slope (rate of change) and 'b' is the y-intercept (the value of 'y' when 'x' equals zero). Linear functions have a constant rate of change and are characterized by the fact that for each unit change in the 'x' variable, there's a constant change in the 'y' variable. Some linear functions may be represented in function notation instead of 'y'.</span></p>
+<p><span><strong>Modeling:</strong> In mathematics, modeling is the process of representing a real-world situation with mathematical equations or functions to understand, analyze, or predict behavior. For example, you might use a linear function to model the growth of a plant over time or use a system of equations to model the cost and revenue for a business. Modeling is a crucial skill in applied mathematics as it allows you to translate real-world problems into a mathematical context where they can be solved and interpreted.</span></p>
+<p><strong>Point-Slope Form:</strong> The equation of a line in the form y - y₁ = m(x - x₁), where m is the slope and (x₁, y₁) is a specific point on the line.</p>
+<p><strong>Range:</strong> The set of all possible y-values (output values) of a function.</p>
+<p><strong>Rate of Change:</strong> A ratio that compares the amount of change in a dependent variable, x values, to the amount of change in an independent variable, y values. In a linear relationship, the rate of change is constant and is also the slope of the line.</p>
+<p><strong>Set-Builder Notation:</strong> A more formal way to describe the domain of a function by specifying a set of properties that its members must satisfy. For example, if a function is defined for all real numbers greater than or equal to 3, the domain would be written as \(\{x|x\geq 3\}\), which is read as "the set of all x such that x is greater than or equal to 3."</p>
+<p><strong>Slope:</strong> A measure of the steepness of a line, usually represented by the letter m. For a non-vertical line, the slope is the ratio of the vertical change (rise) to the horizontal change (run) between any two points on the line.</p>
+<p><strong>Slope-Intercept Form:</strong> The equation of a line in the form y = mx + b, where m is the slope and b is the y-intercept.</p>
+<p><strong>Standard Form:</strong> In the context of linear equations, standard form usually refers to Ax + By = C, where A, B, and C are integers, and A and B are not both zero.</p>
+<p><strong>X-intercept:</strong> The point(s) where a graph intersects the x-axis. At these points, the y-value is zero.</p>
+<p><strong>Y-intercept:</strong> The point(s) where a graph intersects the y-axis. At these points, the x-value is zero.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will be exploring how to graph linear relationships given equations in various forms or a written description. A linear equation is an equation describing a line in various forms that, when graphed, creates a straight line. A table of values can be generated using a linear equation, where we select the inputs or x values, and substitute them into the equation to calculate the outputs or y values. We will be exploring linear relationships represented by equations in the forms slope-intercept, point-slope, and standard form.</p>
+<p>A <strong data-start="331" data-end="354">linear relationship</strong> is a straight line on a graph. There are several ways it can be written: slope-intercept form, point-slope form, and standard form. You can also describe a line in words by giving its slope and a point or an intercept. In this lesson, you’ll learn how to graph from each type.</p>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Exploring Equations in Slope-Intercept and Point-Slope Form</strong></h4>
+<p>To graph a linear relationship from an equation, we can use the key features defined in the equation to create the graph. We can also use the equation to generate a table of values, and we can plot the pairs of input-output values (x,y) as points on a coordinate plane. Then draw a straight line through the points and extend beyond the points in both directions. This line will represent the given linear equation. It is important to note that the line extends beyond the points in both directions and has arrows on either end of the line. The line representing the given linear equation represents the set of ALL possible solutions.</p>
+<p data-start="677" data-end="723"><br><strong>Slope-Intercept Form \(y=mx+b\)</strong></p>
+<ul data-start="724" data-end="814">
+<li data-start="724" data-end="753">
+<p data-start="726" data-end="753"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">m</span></span></span></span> = slope (rise/run).</p>
+</li>
+<li data-start="754" data-end="814">
+<p data-start="756" data-end="814"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">b</span></span></span></span> = y-intercept (where the line crosses the y-axis).</p>
+</li>
+</ul>
+<p data-start="816" data-end="828"><strong data-start="816" data-end="826">Steps:</strong></p>
+<ol data-start="829" data-end="968">
+<li data-start="829" data-end="869">
+<p data-start="832" data-end="869">Plot the y-intercept at \((0,b)\).</p>
+</li>
+<li data-start="870" data-end="922">
+<p data-start="873" data-end="922">Use the slope to find another point (rise/run).</p>
+</li>
+<li data-start="923" data-end="968">
+<p data-start="926" data-end="968">Connect the points with a straight line.</p>
+</li>
+</ol>
+<p data-start="1138" data-end="1190"><br><strong>Point-Slope Form \(y-y_1=m(x-x_1)\)</strong></p>
+<ul>
+<li data-start="1138" data-end="1190"><span class="katex" style="font-size: 1rem;"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">m</span></span></span></span><span style="font-size: 1rem;"> = slope</span></li>
+<li data-start="1209" data-end="1249">
+<p data-start="1211" data-end="1249">\((x_1,y_1)\) = a point on the line</p>
+</li>
+</ul>
+<p data-start="1251" data-end="1263"><strong data-start="1251" data-end="1261">Steps:</strong></p>
+<ol data-start="1264" data-end="1387">
+<li data-start="1264" data-end="1299">
+<p data-start="1267" data-end="1299">Plot the point \((x_1,y_1)\).</p>
+</li>
+<li data-start="1300" data-end="1341">
+<p data-start="1303" data-end="1341">Use the slope to find another point.</p>
+</li>
+<li data-start="1342" data-end="1387">
+<p data-start="1345" data-end="1387">Connect the points with a straight line.</p>
+</li>
+</ol>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M03L01cVIDGraphingFunctionsfromEquations" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-3-videos/MAT09M03L01cVIDGraphingFunctionsfromEquations.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><span style="color: #e59b10;">Example 1</span></h4>
+<p>Graph the linear relationship represented by the equation \(y-7=-\frac{3}{2}(x+4)\).</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>To graph this equation, we can use the features given in the equation. This equation is presented in point-slope form, thus giving a point on the line of the equation and the slope of the line.</p>
+<ul>
+<li>The slope of this linear equation is \(-\frac{3}{2}\).</li>
+<li>The point from the equation is \((-4,7)\).</li>
+<li>We learned that we use x+4=0 to find the x value of the point and y-7=0 to find the y value of the point. Solving these two equations is how we found the point \((-4,7)\).</li>
+<li>To graph the line that represents the given linear equation, we will begin by plotting the point \((-4,7)\)<span style="font-size: 1rem;">. </span></li>
+<li><span style="font-size: 1rem;">From that point, we will use the slope \(-\frac{3}{2}\)</span><span style="font-size: 1rem;">&nbsp;to rise and run to create other points on the graph. </span></li>
+<li><span style="font-size: 1rem;">We can use the slope \(\frac{-3}{2}\)</span><span style="font-size: 1rem;"> to go in one direction from the point \((-4,7)\)</span><span style="font-size: 1rem;">. </span></li>
+<li><span style="font-size: 1rem;">Then we can use the slope \(\frac{3}{-2}\)</span><span style="font-size: 1rem;"> to go the other direction from the point \((-4,7)\)</span><span style="font-size: 1rem;">. </span></li>
+<li><span style="font-size: 1rem;">This will give us 3 points on the graph that we can then draw a line through to create the graph that represents the linear equation \(y-7=-\frac{3}{2}(x+4)\)</span><span style="font-size: 1rem;">.</span></li>
+</ul>
+<p><span style="color: #e62429;"><strong><span style="font-size: 1rem;">Graph:</span></strong></span></p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/102xqhgfva?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Exploring Equations in Standard Form</strong></h4>
+<p>Linear equations presented in standard form can allow us to easily find the x- and y-intercepts.</p>
+<p>We know that when we substitute in a 0 for y to find the x-intercept, we are left with the equation \(Ax=C\). When we solve for x, we find that \(x=\frac{C}{A}\)&nbsp;for the x value of the x-intercept.</p>
+<p>When we substitute 0 for x to find the y-intercept, we are left with the equation \(By=C\). When we solve for y, we find that \(y=\frac{C}{B}\) for the y value of the y-intercept.</p>
+<p data-start="1569" data-end="1609"><br><strong>Standard Form \(Ax+By=C\)</strong></p>
+<p data-start="1569" data-end="1609">This form does not immediately show slope or intercepts, but you can find them.</p>
+<p data-start="1693" data-end="1705"><strong data-start="1693" data-end="1703">Steps:</strong></p>
+<ol data-start="1706" data-end="1845">
+<li data-start="1706" data-end="1753">
+<p data-start="1709" data-end="1753">Find the x-intercept by setting \(y=0\).</p>
+</li>
+<li data-start="1754" data-end="1801">
+<p data-start="1757" data-end="1801">Find the y-intercept by setting \(x=0\).</p>
+</li>
+<li data-start="1802" data-end="1845">
+<p data-start="1805" data-end="1845">Plot both intercepts and connect them.</p>
+</li>
+</ol>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M03L01cVIDGraphingStandardForm" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-3-videos/MAT09M03L01cVIDGraphingStandardForm.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><span style="color: #e59b10;">Example 2</span></h4>
+<p>Graph the equation \(4x-6y=36\).</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>To graph the linear equation using this equation, we will begin by finding the x- and y-intercepts.</li>
+<li>The x-intercept can be found by substituting 0 in for y, which will leave us with the equation \(4x = 36\). We divide both sides by 4 and find that \(x = 9\).</li>
+<li>The x-intercept is \((9, 0)\).</li>
+<li>The y-intercept can be found by substituting 0 in for x, which will leave us with the equation \(-6y = 36\). When there is a minus sign in front of the coefficient on y, we must keep that minus sign as a negative on the coefficient after the x term goes away. We divide both sides by \(-6\) and we find that \(y =-6\). The y-intercept is \((0, -6)\).</li>
+<li>Now we will plot these two points on the coordinate plane and draw a line through the points to create the graph of the linear equation \(4x-6y=36\)<span style="font-size: 1rem;">.</span></li>
+</ul>
+<p><span style="color: #e62429;"><strong><span style="font-size: 1rem;">Graph:</span></strong></span></p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/w0tsmwfj8l?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Exploring Relationships Represented by Written Descriptions</strong></h4>
+<p>For the last part of this lesson, we will explore graphing linear relationships from written descriptions. In the previous lesson, we looked at written descriptions where we were given two points or the x- and y-intercepts to graph a linear relationship. In these written descriptions, we will be given information like the slope and an intercept, or the slope and a point on the graph. So, they will work similarly to how we graph a linear equation in the forms slope-intercept or point-slope form, as those provide the same information.</p>
+<p data-start="2106" data-end="2176">Sometimes the equation is not given directly, but instead described.</p>
+<h4 data-start="2178" data-end="2209"><br>Case 1: Slope and a Point</h4>
+<p data-start="2210" data-end="2272"><strong data-start="2210" data-end="2222">Example:</strong> A line with slope 3 passing through \((1,2)\).</p>
+<ul data-start="2273" data-end="2383">
+<li data-start="2273" data-end="2293">
+<p data-start="2275" data-end="2293">Plot \((1,2)\).</p>
+</li>
+<li data-start="2294" data-end="2359">
+<p data-start="2296" data-end="2359">Use slope 3 (rise 3, run 1) to plot another point \((2,5)\).</p>
+</li>
+<li data-start="2360" data-end="2383">
+<p data-start="2362" data-end="2383">Connect the points.</p>
+</li>
+</ul>
+<h4 data-start="2385" data-end="2422"><br>Case 2: Slope and a Y-Intercept</h4>
+<p data-start="2423" data-end="2493"><strong data-start="2423" data-end="2435">Example:</strong> A line with slope \(-2\) and y-intercept at \((0,4)\).</p>
+<ul data-start="2494" data-end="2611">
+<li data-start="2494" data-end="2514">
+<p data-start="2496" data-end="2514">Plot \((0,4)\).</p>
+</li>
+<li data-start="2515" data-end="2587">
+<p data-start="2517" data-end="2587">Use slope \(-2\) (down 2, right 1) to find another point \((1,2)\).</p>
+</li>
+<li data-start="2588" data-end="2611">
+<p data-start="2590" data-end="2611">Connect the points.</p>
+</li>
+</ul>
+<h4 data-start="2613" data-end="2651"><br>Case 3: Slope and an X-Intercept</h4>
+<p data-start="2652" data-end="2732"><strong data-start="2652" data-end="2664">Example:</strong> A line with slope \(\frac{1}{2}\)&nbsp;and x-intercept at \((6,0)\).</p>
+<ul data-start="2733" data-end="2844">
+<li data-start="2733" data-end="2753">
+<p data-start="2735" data-end="2753">Plot \((6,0)\).</p>
+</li>
+<li data-start="2754" data-end="2820">
+<p data-start="2756" data-end="2820">Use slope \(\frac{1}{2}\) (up 1, right 2) to plot \((8,1)\)</p>
+</li>
+<li data-start="2821" data-end="2844">
+<p data-start="2823" data-end="2844">Connect the points.</p>
+</li>
+</ul>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M03L01cVIDGraphingWrittenDescription" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-3-videos/MAT09M03L01cVIDGraphingWrittenDescription.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><span style="color: #e59b10;">Example 3</span></h4>
+<p>Graph the linear relationship that has a slope of \(\frac{2}{5}\) and an x-intercept of \((-5,0)\).</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>To begin graphing, we will first plot the point \((-5,0)\)&nbsp;on the x-axis to represent the x-intercept.</li>
+<li>Make sure you are plotting this on the x-axis and not the y, as this is an x-intercept, not a y-intercept.</li>
+<li>Next, from this point, we will rise up 2 units and run to the right 5 units to obtain a second point at \((0, 2)\).</li>
+<li>Then we can go back to the first point we plotted and go down 2 units and left 5 units for a third point at \((-10, -2)\).</li>
+<li>The graph of this linear relationship will look like the graph below once you draw a line through the three points you have plotted.</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span></p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/rlbdifjaaq?embed" width="500" height="500" loading="lazy"></iframe></p>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>In conclusion, we explored linear relationships represented by an equation and a graph to understand their key features in the previous lesson. In this lesson, we explored how to create a graph of a linear relationship given an equation in the forms slope-intercept, point-slope, and standard, or given a written description. In a linear relationship, the change in one variable, namely the input or x-value, is related to a constant change in another variable, namely the output or y-value. <span>The graph of a linear relationship is a simple yet powerful tool for understanding and interpreting the linear equations that represent these relationships and their applications in various real-world situations.</span></p>
+<p><span>No matter the form—slope-intercept, point-slope, standard, or even a written description—you always graph a line by finding <strong data-start="2992" data-end="3015">at least two points</strong> and drawing a straight line through them. The slope, intercepts, or a known point tell you exactly where the line should go.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How can we graph a linear function from an equation or written description?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How can we graphically represent a linear function and interpret its key features, such as slope and intercepts given a real-world situation?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. What are the key features of a linear function's graph, and how can we determine them?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How can we determine the constraints of a real-world problem modeled by a linear function and interpret them in terms of the context?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">5. How do the coefficients and constants in a linear equation influence the graph of the function?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">6. What is the significance of the slope and y-intercept in the context of the problem described by a linear function?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.01c &middot; Graphing Linear Relationships from Equations and Written Descriptions</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

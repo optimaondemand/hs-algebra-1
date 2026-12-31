@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.01c Solving Systems by Elimination</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Systems of Linear Equations &amp; Inequalities</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.01c</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Systems of Linear Equations &amp; Inequalities</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.01c</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Systems by Elimination</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Coefficient: </strong>The numerical factor multiplying a variable in a term of an equation or expression.Consistent system: A system of equations that has solution(s). The equations are satisfied simultaneously, that is, they share point(s). There are two types of consistent systems, independent and dependent. See "Dependent system" and "Independent system" below.</p>
+<p><strong>Dependent system: </strong>A system of equations that has infinitely many solutions. The equations are equivalent or represent the same line(s).</p>
+<p><strong>Elimination: </strong>A method of <strong>solving</strong> a system of equations by manipulating the equations to eliminate one of the variables, resulting in a simpler equation that can be solved for the remaining variable(s).</p>
+<p><strong>Equivalent equations: </strong>Equations that have the same solution(s).</p>
+<p><strong>Extraneous solution: </strong>A solution obtained during the solving process that does not satisfy the original equation(s) or system.</p>
+<p><strong>Graph: </strong>A visual representation of data or mathematical equations on a coordinate plane, where each point represents a solution or data point.</p>
+<p><strong>Inconsistent system: </strong>A system of equations that has no solution. The equations are not satisfied simultaneously. A system composed of parallel lines is inconsistent since the lines never intersect.</p>
+<p><strong>Independent system: </strong>A system of equations that has a unique solution. The equations represent distinct lines that intersect at a single point.</p>
+<p><strong>Intercept: </strong>The point(s) at which a line intersects the <strong>x-axis</strong> (x-intercept) or <strong>y-axis</strong> (y-intercept) on a coordinate plane.</p>
+<p><strong>Linear equation: </strong>An equation in which the variables are only raised to the power of 1.</p>
+<p><strong>Modeling: </strong>The process of representing real-world situations using mathematical equations or systems of equations to analyze and solve problems.</p>
+<p><strong>Point of intersection:</strong> The coordinates of the point where two or more graphs or lines intersect on a coordinate plane. It represents the common solution to the equations or systems involved.</p>
+<p><strong>Slope: </strong>The measure of the steepness or inclination of a line on a coordinate plane. It represents the rate of change between two points on the line.</p>
+<p><strong>Solution: </strong>The values of the variables that satisfy all the equations in a system, making the equations true when the variables are substituted into them.</p>
+<p><strong>Solution method: </strong>The systematic approach used to solve equations or systems of equations, such as graphing, substitution, elimination, or matrix methods.</p>
+<p><strong>Solution set: </strong>The set of all possible solutions to a system of equations, typically represented by ordered pairs or triples.</p>
+<p><strong>Substitution: </strong>A method of solving a system of equations by replacing one variable with an expression involving the other variable(s) in one of the equations.</p>
+<p><strong>System of equations: </strong>A set of two or more equations that are considered together. The variables in the equations represent the same quantities, and the solutions satisfy all the equations simultaneously.</p>
+<p><strong>Variable: </strong>A symbol that represents an unknown quantity or a quantity that can vary in a mathematical equation or expression.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In the last lesson we learned about solving systems of linear equations by substitution. In this lesson we will explore solving systems of linear equations using the elimination method. Before we dive into solving systems of linear equations by elimination, let's quickly recap the concept of eliminating terms using opposite expressions.</p>
+<p>In algebra, we can eliminate a term by adding its negation to the expression or to both sides of an equation or inequality, depending on the context. This helps us simplify equations and solve for unknown variables. See the preknowledge check assignment for a more in-depth review.</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4 style="color: #1565c0;"><strong>Elimination Method</strong></h4>
+<p>Recall that a system of linear equations involves two or more linear equations with multiple variables. In the context of algebra, we often deal with systems of two equations with two variables (x and y). The goal is to find the values of some ordered pair (x, y) that satisfy both equations simultaneously. The possibilities here are either we find exactly one such ordered pair—aka "one solution"—infinitely many solutions, or no solutions, depending on what sort of system it is.</p>
+<p>Elimination is one of the methods used to solve systems of linear equations. The idea is that no determinate answer can be discovered for one unknown while there are other unknowns—other variables—in the mix. The method then is to eliminate one variable by adding or subtracting the equations in a way that cancels out the corresponding terms. Once eliminated, we can solve for a determinate value for the remaining variable, then use that value to go back and discover the original, eliminated variable.</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M05L01cVIDLesson" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-5-videos/MAT09M05L01cVIDLesson.mp4">Your browser cannot play this video.</video></p>
+</div>
+<p>Now, let's delve into solving systems of linear equations by elimination in detail.</p>
+<h4><span style="color: #e67e23;">Example 1</span></h4>
+<p>Solve the following system of equations.</p>
+<p><img class="equation_image" title="\displaystyle \begin{cases}
+2x+3y=10\\
+4x-5y=8
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cdisplaystyle%2520%255Cbegin%257Bcases%257D%250A2x%252B3y%253D10%255C%255C%250A4x-5y%253D8%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \displaystyle \begin{cases}
+2x+3y=10\\
+4x-5y=8
+\end{cases}" data-equation-content="\displaystyle \begin{cases}
+2x+3y=10\\
+4x-5y=8
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Step 1: Choose a variable to eliminate.
+<ul>
+<li>In this example, we'll eliminate <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">, so we need to eliminate the <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> terms from both equations.</li>
+</ul>
+</li>
+<li>Step 2: Multiply the equation(s) so that the coefficients of the variable to eliminate are opposites.
+<ul>
+<li>Since we are eliminating the&nbsp;<img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> terms, we need to multiply both equations so that the coefficients of&nbsp;<img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> in each equation are negations of each other. The coefficient of the second&nbsp;<img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> is 4, and that of the first <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> is 2. So, to get them to be of equal value, we multiply the entire first equation—each term on both sides—by 2.</li>
+<li>Multiplying each term on both sides of the equation ensures we do not lose the equivalence of the sides of the equation.</li>
+<li><img class="equation_image" title="\begin{array}{r}
+2\cdot (2x+3y)=10 \\
+4x+6y=20 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Br%257D%250A2%255Ccdot%2520(2x%252B3y)%253D10%2520%255C%255C%250A4x%252B6y%253D20%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{r}
+2\cdot (2x+3y)=10 \\
+4x+6y=20 \\
+\end{array}" data-equation-content="\begin{array}{r}
+2\cdot (2x+3y)=10 \\
+4x+6y=20 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Now that the coefficients of the variable to be eliminated match, we can subtract one equation from the other.</li>
+<li>Here is what our system of linear equations looks like after these changes:
+<ul>
+<li><img class="equation_image" title="\left\{
+\begin{aligned}
+4x+6y=20 \\
+-4x+5y=-8
+\end{aligned}
+\right." src="https://optimadomi.instructure.com/equation_images/%255Cleft%255C%257B%250A%255Cbegin%257Baligned%257D%250A4x%252B6y%253D20%2520%255C%255C%250A-4x%252B5y%253D-8%250A%255Cend%257Baligned%257D%250A%255Cright.?scale=1" alt="LaTeX: \left\{
+\begin{aligned}
+4x+6y=20 \\
+-4x+5y=-8
+\end{aligned}
+\right." data-equation-content="\left\{
+\begin{aligned}
+4x+6y=20 \\
+-4x+5y=-8
+\end{aligned}
+\right." data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Step 3: Add the equations to eliminate the chosen variable. Now we can add these versions of our original equations together to eliminate the x terms:<br>Resulting in:<br>
+<ul>
+<li><img class="equation_image" title="\begin{array}{r}
+\;4x+6y=20\\
+\underline{-4x+5y=-8}\\
+\quad0+11y=12\\
+\qquad11y=12
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Br%257D%250A%255C%253B4x%252B6y%253D20%255C%255C%250A%255Cunderline%257B-4x%252B5y%253D-8%257D%255C%255C%250A%255Cquad0%252B11y%253D12%255C%255C%250A%255Cqquad11y%253D12%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{r}
+\;4x+6y=20\\
+\underline{-4x+5y=-8}\\
+\quad0+11y=12\\
+\qquad11y=12
+\end{array}" data-equation-content="\begin{array}{r}
+\;4x+6y=20\\
+\underline{-4x+5y=-8}\\
+\quad0+11y=12\\
+\qquad11y=12
+\end{array}" data-ignore-a11y-check="" loading="lazy"><br><br></li>
+</ul>
+</li>
+<li>Step 4: Solve for the remaining variable. Isolate 'y' by performing inverse operations:
+<ul>
+<li><img class="equation_image" title="11y=12\\ \frac{11y}{11}=\frac{12}{11}\\ y=\frac{12}{11}" src="https://optimadomi.instructure.com/equation_images/11y%253D12%255C%255C%2520%255Cfrac%257B11y%257D%257B11%257D%253D%255Cfrac%257B12%257D%257B11%257D%255C%255C%2520y%253D%255Cfrac%257B12%257D%257B11%257D?scale=1" alt="LaTeX: 11y=12\\ \frac{11y}{11}=\frac{12}{11}\\ y=\frac{12}{11}" data-equation-content="11y=12\\ \frac{11y}{11}=\frac{12}{11}\\ y=\frac{12}{11}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Step 5: Use the known value to solve for the eliminated variable. Now that we have a determinate value for y, we can substitute that value in for y into one of the equations—any one of them—and solve for x:
+<ul>
+<li><img class="equation_image" title="2x+3(\frac{12}{11})=10\\
+2x+\frac{36}{11}=10\\
+2x=10-\frac{36}{11}\\
+2x=\frac{110}{11}-\frac{36}{11}\\
+2x=\frac{74}{11}\\
+\frac{1}{2}\cdot 2x=\frac{1}{2}\cdot \frac{74}{11}\\
+x=\frac{74}{22}\\
+x=\frac{37}{11}" src="https://optimadomi.instructure.com/equation_images/2x%252B3(%255Cfrac%257B12%257D%257B11%257D)%253D10%255C%255C%250A2x%252B%255Cfrac%257B36%257D%257B11%257D%253D10%255C%255C%250A2x%253D10-%255Cfrac%257B36%257D%257B11%257D%255C%255C%250A2x%253D%255Cfrac%257B110%257D%257B11%257D-%255Cfrac%257B36%257D%257B11%257D%255C%255C%250A2x%253D%255Cfrac%257B74%257D%257B11%257D%255C%255C%250A%255Cfrac%257B1%257D%257B2%257D%255Ccdot%25202x%253D%255Cfrac%257B1%257D%257B2%257D%255Ccdot%2520%255Cfrac%257B74%257D%257B11%257D%255C%255C%250Ax%253D%255Cfrac%257B74%257D%257B22%257D%255C%255C%250Ax%253D%255Cfrac%257B37%257D%257B11%257D?scale=1" alt="LaTeX: 2x+3(\frac{12}{11})=10\\
+2x+\frac{36}{11}=10\\
+2x=10-\frac{36}{11}\\
+2x=\frac{110}{11}-\frac{36}{11}\\
+2x=\frac{74}{11}\\
+\frac{1}{2}\cdot 2x=\frac{1}{2}\cdot \frac{74}{11}\\
+x=\frac{74}{22}\\
+x=\frac{37}{11}" data-equation-content="2x+3(\frac{12}{11})=10\\
+2x+\frac{36}{11}=10\\
+2x=10-\frac{36}{11}\\
+2x=\frac{110}{11}-\frac{36}{11}\\
+2x=\frac{74}{11}\\
+\frac{1}{2}\cdot 2x=\frac{1}{2}\cdot \frac{74}{11}\\
+x=\frac{74}{22}\\
+x=\frac{37}{11}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> T<span style="font-size: 1rem;">he solution to the system is <img class="equation_image" title="x=\frac{37}{11}\;and\;y=\frac{12}{11}" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B37%257D%257B11%257D%255C%253Band%255C%253By%253D%255Cfrac%257B12%257D%257B11%257D?scale=1" alt="LaTeX: x=\frac{37}{11}\;and\;y=\frac{12}{11}" data-equation-content="x=\frac{37}{11}\;and\;y=\frac{12}{11}" data-ignore-a11y-check="" loading="lazy"> written as</span><span style="font-size: 1rem;"> <img class="equation_image" title="\{\frac{37}{11}, \frac{12}{11}\}" src="https://optimadomi.instructure.com/equation_images/%255C%257B%255Cfrac%257B37%257D%257B11%257D%252C%2520%255Cfrac%257B12%257D%257B11%257D%255C%257D?scale=1" alt="LaTeX: \{\frac{37}{11}, \frac{12}{11}\}" data-equation-content="\{\frac{37}{11}, \frac{12}{11}\}" data-ignore-a11y-check="" loading="lazy">.</span></p>
+<p><br>We can confirm this either by using the substitution method or by graphing the system.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/jacj2octbg?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p>&nbsp;</p>
+<h4><span style="color: #e67e23;">Try it Now!</span></h4>
+<p>Let's apply the concept to a real–world problem.</p>
+<p>A fruit vendor sells apples and oranges. The total cost of 2 apples and 3 oranges is $4. The total cost of 4 apples and 1 orange is $5. Find the cost of each apple and each orange.</p>
+<p>The first thing to do is to convert the written description into a system of linear equations. That requires that we assign variables to represent the unknowns. Let 'a' be the cost of one apple (in dollars) and 'o' be the cost of one orange (in dollars).</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>So the system of linear equations is:</p>
+<p><img class="equation_image" title="\begin{cases}
+2a+3o=4\\
+4a+o=5
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Bcases%257D%250A2a%252B3o%253D4%255C%255C%250A4a%252Bo%253D5%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \begin{cases}
+2a+3o=4\\
+4a+o=5
+\end{cases}" data-equation-content="\begin{cases}
+2a+3o=4\\
+4a+o=5
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Next determine which variable to eliminate and manipulate the equations accordingly.</p>
+<p>Let us eliminate the o term. To do this, we will simply multiply the second equation by –3 so that the o terms for each equation are opposites.</p>
+<p><img class="equation_image" title="-3\cdot (4a+o)=5\cdot -3\\
+-12a-3a=-15" src="https://optimadomi.instructure.com/equation_images/-3%255Ccdot%2520(4a%252Bo)%253D5%255Ccdot%2520-3%255C%255C%250A-12a-3a%253D-15?scale=1" alt="LaTeX: -3\cdot (4a+o)=5\cdot -3\\
+-12a-3a=-15" data-equation-content="-3\cdot (4a+o)=5\cdot -3\\
+-12a-3a=-15" data-ignore-a11y-check="" loading="lazy"></p>
+<p><br>Then we add the two equations to eliminate 'o', leaving us with just the a term:<br><img class="equation_image" title="\quad2a+3o=4\\
+\underline{-12a-3o=-15}\\
+-10a+0=-11\\
+\qquad-10a=-11" src="https://optimadomi.instructure.com/equation_images/%255Cquad2a%252B3o%253D4%255C%255C%250A%255Cunderline%257B-12a-3o%253D-15%257D%255C%255C%250A-10a%252B0%253D-11%255C%255C%250A%255Cqquad-10a%253D-11?scale=1" alt="LaTeX: \quad2a+3o=4\\
+\underline{-12a-3o=-15}\\
+-10a+0=-11\\
+\qquad-10a=-11" data-equation-content="\quad2a+3o=4\\
+\underline{-12a-3o=-15}\\
+-10a+0=-11\\
+\qquad-10a=-11" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Next, solve for 'a':<br><img class="equation_image" title="\frac{-10a}{-10}=\frac{-11}{-10}\\
+a=\frac{11}{10}=1.1" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B-10a%257D%257B-10%257D%253D%255Cfrac%257B-11%257D%257B-10%257D%255C%255C%250Aa%253D%255Cfrac%257B11%257D%257B10%257D%253D1.1?scale=1" alt="LaTeX: \frac{-10a}{-10}=\frac{-11}{-10}\\
+a=\frac{11}{10}=1.1" data-equation-content="\frac{-10a}{-10}=\frac{-11}{-10}\\
+a=\frac{11}{10}=1.1" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Finally, substitute the value of 'a' back into one of the original equations to solve for the o-value:<br><img class="equation_image" title="4(1.1)+o=5\\
+4.4+o=5\\
+4.4-4.4+o=5-4.4\\
+o=0.6" src="https://optimadomi.instructure.com/equation_images/4(1.1)%252Bo%253D5%255C%255C%250A4.4%252Bo%253D5%255C%255C%250A4.4-4.4%252Bo%253D5-4.4%255C%255C%250Ao%253D0.6?scale=1" alt="LaTeX: 4(1.1)+o=5\\
+4.4+o=5\\
+4.4-4.4+o=5-4.4\\
+o=0.6" data-equation-content="4(1.1)+o=5\\
+4.4+o=5\\
+4.4-4.4+o=5-4.4\\
+o=0.6" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> So, the cost of one apple is <img class="equation_image" title="$1.10" src="https://optimadomi.instructure.com/equation_images/%25241.10?scale=1" alt="LaTeX: $1.10" data-equation-content="$1.10" data-ignore-a11y-check="" loading="lazy"> dollars, and the cost of one orange is <img class="equation_image" title="$0.60" src="https://optimadomi.instructure.com/equation_images/%25240.60?scale=1" alt="LaTeX: $0.60" data-equation-content="$0.60" data-ignore-a11y-check="" loading="lazy"> dollars.<br><br><br></p>
+<div style="border: 2px solid #9c27b0; border-radius: 8px; padding: 18px; background-color: #f3e5f5;">
+<h4><span style="color: #843fa1;"><strong>Infinitely Many Solutions</strong></span></h4>
+<p>Just like with the substitution method, there is an easy way to determine if the given linear solution has infinitely many solutions or none whatsoever. In each of these cases, just as with the substitution method, you will derive either a necessarily true statement (e.g., 4 = 4) or a necessarily false one (e.g., 4 = 7).</p>
+</div>
+<h4><span style="color: #e67e23;">Example 2</span></h4>
+<p>Solve the system.</p>
+<p><img class="equation_image" title="\begin{cases}
+2x+y=5\\
+4x+2y=10
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Bcases%257D%250A2x%252By%253D5%255C%255C%250A4x%252B2y%253D10%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \begin{cases}
+2x+y=5\\
+4x+2y=10
+\end{cases}" data-equation-content="\begin{cases}
+2x+y=5\\
+4x+2y=10
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>Let's eliminate the x term. To do so, we will first multiply each term on both sides of the first equals sign by –2 yielding: <img class="equation_image" title="-4x-2y=-10" src="https://optimadomi.instructure.com/equation_images/-4x-2y%253D-10?scale=1" alt="LaTeX: -4x-2y=-10" data-equation-content="-4x-2y=-10" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>Now, let's add these equations together:</p>
+<p><img class="equation_image" title="\begin{aligned}
+-4x-2y=-10 \\
+4x+2y=10 \\
+\hline
+0+0=0 \\
+0=0
+\end{aligned}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Baligned%257D%250A-4x-2y%253D-10%2520%255C%255C%250A4x%252B2y%253D10%2520%255C%255C%250A%255Chline%250A0%252B0%253D0%2520%255C%255C%250A0%253D0%250A%255Cend%257Baligned%257D?scale=1" alt="LaTeX: \begin{aligned}
+-4x-2y=-10 \\
+4x+2y=10 \\
+\hline
+0+0=0 \\
+0=0
+\end{aligned}" data-equation-content="\begin{aligned}
+-4x-2y=-10 \\
+4x+2y=10 \\
+\hline
+0+0=0 \\
+0=0
+\end{aligned}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy"></p>
+<p>We have derived a necessarily true statement. Recall that a necessarily true statement is true in every context.</p>
+<p>This means that for any real value we substitute for x in one equation, its corresponding y value will be identical to the y-value derived when we substitute that same x value into the other equation of the system.</p>
+<p>So, there are infinitely many solutions, as proven by our use of the elimination method.<br><br><br></p>
+<div style="border: 2px solid #9c27b0; border-radius: 8px; padding: 18px; background-color: #f3e5f5;">
+<h4><span style="color: #843fa1;"><strong>No Solution</strong></span></h4>
+<p>Similarly, if we derive an absurd statement (i.e. a necessarily false one) we know the system is constituted by parallel, non-overlapping lines. That is, deriving an absurd statement entails that there is no shared ordered pair, hence that there are no solutions. The following example is just such a case:</p>
+</div>
+<h4><span style="color: #e67e23;">Example 3</span></h4>
+<p>Solve the system.</p>
+<p><img class="equation_image" title="\begin{cases}
+3x+5y=4\\
+6x+10y=7
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Bcases%257D%250A3x%252B5y%253D4%255C%255C%250A6x%252B10y%253D7%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \begin{cases}
+3x+5y=4\\
+6x+10y=7
+\end{cases}" data-equation-content="\begin{cases}
+3x+5y=4\\
+6x+10y=7
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>We can multiply the top equation by <img class="equation_image" title="-2" src="https://optimadomi.instructure.com/equation_images/-2?scale=1" alt="LaTeX: -2" data-equation-content="-2" data-ignore-a11y-check="" loading="lazy"> to be able to subtract the second equation from the first:</p>
+<p><img class="equation_image" title="-2(3x+5y)=-2(4)\\
+-6x-10y=-8" src="https://optimadomi.instructure.com/equation_images/-2(3x%252B5y)%253D-2(4)%255C%255C%250A-6x-10y%253D-8?scale=1" alt="LaTeX: -2(3x+5y)=-2(4)\\
+-6x-10y=-8" data-equation-content="-2(3x+5y)=-2(4)\\
+-6x-10y=-8" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Now, we will line them up and subtract the two equations:</p>
+<p><img class="equation_image" title="-6x+10y=-8\\
+\underline{\quad6x+10y=7}\\
+\qquad0=-1" src="https://optimadomi.instructure.com/equation_images/-6x%252B10y%253D-8%255C%255C%250A%255Cunderline%257B%255Cquad6x%252B10y%253D7%257D%255C%255C%250A%255Cqquad0%253D-1?scale=1" alt="LaTeX: -6x+10y=-8\\
+\underline{\quad6x+10y=7}\\
+\qquad0=-1" data-equation-content="-6x+10y=-8\\
+\underline{\quad6x+10y=7}\\
+\qquad0=-1" data-ignore-a11y-check="" loading="lazy"></p>
+<p><strong><span style="color: #e03e2d;">Answer:</span></strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRgam1jb6QA6QAErZAQBr36jTSQAAAA%3D%3D" alt="empty set" loading="lazy"></p>
+<h4><br><strong>Conclusion</strong></h4>
+<p>Solving systems of linear equations by elimination is a powerful method that helps us find the values of multiple variables. By carefully choosing variables to eliminate and performing appropriate operations, we can determine the unique solutions to a system of equations ... or not. This skill is valuable in various real–world applications, from solving efficiency problems to understanding how multiple variables interact in mathematical models. Keep practicing and exploring more problems to strengthen your understanding of this algebraic technique!</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is the process of solving a system of equations by elimination?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How does eliminating a variable help simplify the system and find the solution?&nbsp;</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.01c &middot; Solving Systems by Elimination</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

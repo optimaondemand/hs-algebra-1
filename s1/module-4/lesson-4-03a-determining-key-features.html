@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.03a Determining Key Features</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Linear Inequalities &amp; Absolute Value Equations</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.03a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Linear Inequalities &amp; Absolute Value Equations</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.03a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Determining Key Features</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Absolute Value Function:</strong> An absolute value function is a function written in the form <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHiyVCxdJS85JTUxTyC1LzbJVqlBSSc%2FKLU0EsoFxRfjlYbQVcvy5cfwZETB%2BiSB9qDliRNlxRNkwR0DF2AEJFkE27AAAA" alt="y equals a open vertical bar x minus h close vertical bar plus k" loading="lazy">, where a, h, and k are constants. The graph of this function forms a 'V' shape.</p>
+<p><strong>Axis of Symmetry:</strong> In the graph of an absolute value function, the axis of symmetry is a vertical line that passes through the vertex and divides the graph into two mirror-image halves.</p>
+<p><strong>Domain:</strong> The domain of a function is the the complete set of possible values of the input (independent) variable, x.</p>
+<p><strong>End Behavior:</strong> The end behavior of a function describes what happens to the values of the function as x approaches infinity (<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy">) or negative infinity (<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy">).</p>
+<p><strong>Maximum Value:</strong> The maximum value of a function is the highest point on its graph. This is the highest y-value that the function attains. In an absolute value function, it is the of the vertex.</p>
+<p><strong>Minimum Value:</strong> The minimum value of the function is the lowest point on its graph. This is the lowest y-value that the function attains. In an absolute value function, it is the of the vertex.</p>
+<p><strong>Range:</strong> The range of a function is the complete set of all possible output (dependent) variable, y.</p>
+<p><strong>Vertex:</strong> The vertex of an absolute value function is the point where the graph changes direction. For the parent function, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHstJS85JTUxTyC1LzbJVqlBSSc%2FKLU0EssPoKiHp9qDIQC2iaHQAiLW12fAAAAA%3D%3D" alt="y equals open vertical bar x close vertical bar" loading="lazy">, the vertex is at <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLMzsNEHkja5%2BXY6QFY%2BmKWmXOFoYA3lwpXoQ%2FTow83QB1lvBwALPpMShQAAAA%3D%3D" alt="open parentheses 0 comma space 0 close parentheses" loading="lazy">. The coordinates of the vertex for a general absolute value function <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHiyVCxdJS85JTUxTyC1LzbJVqlBSSc%2FKLU0EsoFxRfjlYbQVcvy5cfwZETB%2BiSB9qDliRNlxRNkwR0DF2AEJFkE27AAAA" alt="y equals a open vertical bar x minus h close vertical bar plus k" loading="lazy"> is the point <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLTLsNEHkja5%2BXY6QFY%2BmKWmXOFoYA3lZtplQ5ToQ%2FTow83QB1lvBwByefYyhQAAAA%3D%3D" alt="open parentheses h comma space k close parentheses" loading="lazy">.</p>
+<p><strong>x-intercept:</strong> The x-intercept(s) of a graph is the point(s) where the graph crosses the x-axis. The y-coordinate of this point is zero.</p>
+<p><strong>y-intercept:</strong> The y-intercept of a graph is the point where the graph crosses the y-axis. The x-coordinate of this point is zero.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we are going to explore two-variable absolute value functions and their graphs' to determine their key features. We will compare graphs of different absolute value functions to understand how the values in the function affect the key features of the function and its graph. We will use prior knowledge of solving absolute value functions to help find key features like the x- and y-intercepts. As we get ready to explore writing the equations and creating the graphs of absolute value functions, it will be useful to understand how the function and its graph are connected.</p>
+<h4><br><strong>Absolute Value Function</strong></h4>
+<p>An absolute value function is a function written in the form <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZpNvpA0iY3304DyMoHi1XAxTShYvl2tnDZRKhsWmpecmqKQn5Bap6tUo2SQnJOfnEqiAWUK8ovRzNJF64%2FAyKmD1GkDzUHrEgbrigbpgjoVDsAMHR7q9kAAAA%3D" alt="f left parenthesis x right parenthesis equals a open vertical bar x minus h close vertical bar plus k" loading="lazy"> and its graph forms a 'V' shape.</p>
+<p><br>Key Features of an Absolute Value Function</p>
+<ul>
+<li>Vertex - (h, k)</li>
+<li>Axis of Symmetry - x=h</li>
+<li>x-intercepts - when y=0
+<ul>
+<li>Will have 0 if the V is above the x-axis and opens up or below the x-axis and opens down</li>
+<li>Will have 1 when the vertex is on the x-axis</li>
+<li>Will have 2 when the vertex is below the x-axis and opens up or the vertex is above the x-axis and opens down</li>
+</ul>
+</li>
+<li>y-intercepts - when x=0</li>
+<li>Domain</li>
+<li>Range</li>
+<li>End Behavior - what happens when x approaches infinity (<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy">) and negative infinity (<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy">)</li>
+</ul>
+<p><br>We will begin by watching a video to understand the graph of an absolute value function and its key features.</p>
+<p>(myrec)</p>
+<h4><br><strong>Example 1</strong></h4>
+<p>Determine the key features of the absolute value function <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAD2O0QqDMAxFf6X0dcwwZKCjzRfoRwzXzYFNRAtR8OOXFfXlciDnXuLiM%2FVmiQPN3vYpjQ8AESmkLHj6wK2uK2hVydE2Fl384upA00VGr8RK70BdeBkeA3m7WdMNPIc%2F6W1iya3lbF32FmGpRKiRJdh3snQ9pfsh6Qv4A8RlK9ixAAAA" alt="y equals open vertical bar x plus 3 close vertical bar minus 5" loading="lazy"> represented by the graph shown.</p>
+<p><img id="471785" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L03aIMGAbsValueEx1.png" alt="MAT09M04L03aIMGAbsValueEx1.png" width="608" height="425" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471785" data-api-returntype="File" loading="lazy"></p>
+<p style="padding-left: 40px;">Let's explore the graph and the function to determine the key features.</p>
+<p><img id="471786" style="float: left;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L03aIMGAbsValueEx1Labeled.png" alt="MAT09M04L03aIMGAbsValueEx1Labeled.png" width="677" height="463" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471786" data-api-returntype="File" loading="lazy">Let's begin by determining what the <span style="color: #ba372a;"><strong>vertex</strong></span><span style="color: #000000;"> is.</span></p>
+<p style="padding-left: 40px;"><strong><span style="text-decoration: underline;"><span style="color: #000000; text-decoration: underline;">Vertex</span></span></strong><span style="color: #000000;"> - In this graph, it is the lowest point. It is the tip of the 'V' shape where the graph changes from decreasing to increasing. Remember, we always read a graph from left to right.</span></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGWO0Q6CMAxFf4WUxGiibIYYRdkSX3ySj0AkYrKtZlQHf%2B8GqA%2B%2BNL23p%2B3NdUlN1GllWgEN0WPPmHMucWmC9sbWWbZjhUeGUpxB5rqlXtVR2HuV9l4aEnBBdYXBqlChFRBzvj1xHnCMWrI1VU0vgOyzBjnPmUY%2FsejCXK4mbWTqOzN4y8lDOYu7Iz985Q%2FejDD73Pn7sxhRNiYOjQ8o36LTaJTyAAAA" alt="begin bold style stretchy left parenthesis negative 3 comma space minus 5 stretchy right parenthesis end style" loading="lazy"></p>
+<p><strong><span style="text-decoration: underline;"><span style="color: #000000; text-decoration: underline;">Axis of</span></span></strong><span style="color: #000000;"><strong><span style="text-decoration: underline;"> Symmetry</span></strong> - The "imaginary" line that runs vertically through the vertex creating two mirror-image sides of the graph. The axis of symmetry is always expressed as a line using the x-value since it is a vertical line.</span></p>
+<p><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAJXLMQ7CMAyF4atUZm4d1AGKkoxM9BChSNRSEqNgkR4fU7HBAMtb%2FvfZFGRulhTz3cEscjsg1lq72ndcrrgdhj2OellnPIG3iZqXeYRCIYuDM8dLSxIiTbCWiSMXBxtjdkdjwC8WE6njT%2FcdOAX8D2jfIP8KegXZ62jzTzfQaoUDAQAA" alt="bold italic x bold equals bold minus bold 3" loading="lazy"></span></p>
+<p><span style="color: #000000;"><span style="text-decoration: underline;"><strong>x-intercepts</strong></span> - The points where the graph crosses the x-axis. The value of the y-coordinate is always 0. If they cannot be determined by the graph, you can substitute 0 for y and solve for x using prior knowledge.</span></p>
+<p><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAN3SvQ6CMBAH8FchJTGaCK06CAgkLk6w%2BAYFKzT2g0BjeXyBsOlA68ZyyeX6y12Tf8yxqp2eM9EloFaqiSDUWvv65Mu2gocwDGA%2BPJlKnoE05tQZzRu3FAuVgEKyh0cVZrQE06SUTLYJcBE63xACaRZDTi0csXRPS6dmJ7%2FdbxANQJqAjdtf0cVUbU2BNwOxFAQDECYb9n%2F9fPFdyPSu3byha3BJHEYFKVqCXwkQRI8dgBa5uFvmiVq6ytLVK8394rgcVxZjOM7SD61fLxGiBQAA" alt="bold italic L bold italic e bold italic f bold italic t bold colon bold space bold left parenthesis bold minus bold 8 bold comma bold space bold 0 bold right parenthesis
+bold italic R bold italic i bold italic g bold italic h bold italic t bold colon bold space bold left parenthesis bold 2 bold comma bold space bold 0 bold right parenthesis" loading="lazy"></span></p>
+<p><span style="text-decoration: underline;"><strong><span style="color: #000000; text-decoration: underline;">y-intercept</span></strong></span><strong><span style="color: #000000;">&nbsp;</span></strong><span style="color: #000000;">- The point where the graph crosses the y-axis. The value of the x-coordinate is always 0. If it cannot be determined from the graph, you can substitute 0 for x and evaluate the absolute value.</span><strong></strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGWOwQ6CMBBEf4XUxGiibNWDonQTL57kIxCJmLRdU1YLf28LxIuXzczum83kpuQm6Yy2rRIN8%2BsI4L1P%2FS4l94BNlh2gCMgwiqvA3LTc6zqJuU%2FpnqVlJW6k72JYVaTJKTGTcn%2BRMuKUtOxqrppeCXbvWuAiB0Ph4siHaVEGbyOJq%2BlCOJ91Z3n62fWkLG5HGKb0%2F%2FfliMLYM4pQC78eWreT6AAAAA%3D%3D" alt="begin bold style stretchy left parenthesis 0 comma space minus 2 stretchy right parenthesis end style" loading="lazy"></p>
+<p><span style="text-decoration: underline;"><strong>Domain</strong></span><strong>&nbsp;</strong>- The domain of an absolute value function, in a mathematical context, is always all real numbers. Any value of x can be substituted into the function and will produce a y-value.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAJWPQQ6CMBBFr0JK4g5acKEINDFRV3IIRCJNWmrKaCHq3S0ElIgL3UxmpvP6%2F49ECoVVC15WMSoAziuMtdaunrtSnbAXBEucmJOuJHtEI8GslrmmiqUlxOgg%2BdFhkHKWoe4lk1yqGNmELHaEILqJsGCGk1PuO7AygPwHmNn1moQ9VUHD81%2FJVqQClUNWNDECdckRvfUfKanbtLQe%2FNP7YIw6r85o%2B763Dd8LDsMwZkfrTwj3UlMrj%2BGgC9U2JgN9AoLAU0u0AQAA" alt="bold italic D bold colon bold space begin bold style stretchy left curly bracket x vertical line minus infinity less than x less than infinity stretchy right curly bracket end style" loading="lazy"></p>
+<p><span style="text-decoration: underline;"><strong>Range</strong></span> - The range of an absolute value function is the possible y-values that can be obtained when an x-value is substituted. The y-value of the vertex is either the lowest value of the range or the highest value. If the graph opens up, then the range is the vertex, and all y-values are greater than it. If the graph opens down, the range is the vertex and all y-values are less than it.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGVOQQ6CMBD8CimJN2nFoKJ0j57kEahESNquKauFqH%2B3BQ4mXiazM7O7U%2BiKmqjXynSSNUT3PefOucStE7Q3vsrzHS99ZITyxKDQHQ2qjsLes7JtZUiyM6orG6ULKrSSxUJsj0KEOEYd2ZouzSAZ2UfN4FVwjd6x6Dy2MPi5DUl4z86vtoj7NN1kh9lCWM7MQOaZAQ%2FTpf9PnynKp86B%2BIrwBeVa4nT0AAAA" alt="begin bold style stretchy left curly bracket y vertical line y greater or equal than negative 5 stretchy right curly bracket end style" loading="lazy"></p>
+<p><span style="text-decoration: underline;"><strong>End Behavior</strong></span> - The end behavior of the graph describes what the y-values are doing when x approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy">. If the V-shape is opening up, then the y-values are approaching <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy"> on both sides of the graph. If the V-shape opens down, then the y-values are approaching <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy"> on both sides. Since the axis of symmetry creates a mirror image of the two halves, the end behavior will always be the same for both sides.</p>
+<ul>
+<li>As x approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy">, y approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAB2LSw5AMBQAryJPYukVC7%2B2O1YcokiQtJ5Uo46vbGYxmeFGuS16jD4uAZtzZ4PovU99kZJdMavrCseQ%2FBgHkNxQ9D23srs6nICJ9AK%2FmkmTFRAzVvaMgUziJ8%2BzruVoSAaERL7BhPYOcAAAAA%3D%3D" alt="bold infinity" loading="lazy">.</li>
+<li>As x approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy">, y approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAB2LSw5AMBQAryJPYukVC7%2B2O1YcokiQtJ5Uo46vbGYxmeFGuS16jD4uAZtzZ4PovU99kZJdMavrCseQ%2FBgHkNxQ9D23srs6nICJ9AK%2FmkmTFRAzVvaMgUziJ8%2BzruVoSAaERL7BhPYOcAAAAA%3D%3D" alt="bold infinity" loading="lazy">.</li>
+</ul>
+<h4><br><strong>Example 2</strong></h4>
+<p>Determine the key features of the absolute value function <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEWO0QqDMAxFf6X0fYZtMHS0%2BYL5EcPVObCJaCEO9vGLVfTlciD3HuLiM3Vmjj1N3nYpDXcAESnkWvD4hnNVlVBrJUf9sOjiB78ONF1k9Eqc6bQR4UWJlNpATXgZHgJ5%2B7Om6XkKC%2BltZMmmeTcd%2B9u6h7UEm2chfQH%2FnDLsS7EAAAA%3D" alt="y equals negative 2 open vertical bar x minus 6 close vertical bar" loading="lazy">&nbsp;that is represented by the graph.</p>
+<p><img id="471784" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L03aIMGAbsValueEx2.png" alt="MAT09M04L03aIMGAbsValueEx2.png" width="638" height="405" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471784" data-api-returntype="File" loading="lazy"></p>
+<p><strong><span style="text-decoration: underline;"><span style="color: #000000; text-decoration: underline;">Vertex</span></span></strong><span style="color: #000000;"> - In this graph, it is the highest point. It is the tip of the 'V' shape where the graph changes from increasing to decreasing. Remember, we always read a graph from left to right.</span></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGWOwQrCMBBEf6VsQRSkiQhqtQl48WQ%2FotZghSQryWravzdp1YuXZZh9s7OVaajLeqOtF9ARPfaMhRCKsC7Q3diqLHesjsg46jPIyngatMpS7tW4e2NJwAX1FUarRY1OQM759sR5wjHz5BS13SCA3FOBnFfMYNxYuYnKJkYuPx7KWd4f%2BeGH8C%2Fyd2YxMWx6KInYL990qZpw0QAAAA%3D%3D" alt="begin bold style stretchy left parenthesis 6 comma space 0 stretchy right parenthesis end style" loading="lazy"></p>
+<p><strong><span style="text-decoration: underline;"><span style="color: #000000; text-decoration: underline;">Axis of</span></span></strong><span style="color: #000000;"><strong><span style="text-decoration: underline;"> Symmetry</span></strong> - The "imaginary" line that runs vertically through the vertex creating two mirror-image sides of the graph. The axis of symmetry is always expressed as a line using the x-value since it is a vertical line.</span></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAI3LMQ7CMAyF4atUZqYOQgKKkoxM7SFCkailJK6CRXr8mq4wsLzlf59NQaZmSTG%2FHEwi8xWx1trWY8vliYeuu%2BCgl22GHrxN1HzMOxQKWRzcOT72JCHSCFsZOXJxsDPmfDMG%2FGIxkTr%2Bdr%2BBU8AK8r%2FgpCB7HW1%2BBZUXeKPSAAAA" alt="bold italic x bold equals bold 6" loading="lazy"></p>
+<p><span style="color: #000000;"><span style="text-decoration: underline;"><strong>x-intercepts</strong></span> - The points where the graph crosses the x-axis. The value of the y-coordinate is always 0. If they cannot be determined by the graph, you can substitute 0 for y and solve for x using prior knowledge. Since the vertex is one<a target="_blank"></a> the x-axis, it only has 1 x-intercept.</span></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKYKHk%2FJz8IlslZQMDczcDAyU7DRv93HyghjxiNZgBNeSRYoMO1AaiNagpVzgaWJPqLgNS3aUJsUEfJGcHAD2ry3FjAQAA" alt="bold left parenthesis bold 6 bold comma bold space bold 0 bold right parenthesis" loading="lazy"></p>
+<p><span style="text-decoration: underline;"><strong><span style="color: #000000; text-decoration: underline;">y-intercept</span></strong></span><strong><span style="color: #000000;">&nbsp;</span></strong><span style="color: #000000;">- The point where the graph crosses the y-axis. The value of the x-coordinate is always 0. If it cannot be determined from the graph, you can substitute 0 for x and evaluate the absolute value.</span><strong></strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGWOwQ6CMBBEf4UsidFEadGDorSJF0%2FyEYgETNquKauFv7cF5eJlMzv7djK5LqmNeq1MJ6Aleh4Zc84lbpegbViaZQdWeGQcxRVkrjsaVB2Fv3dpH6UhATdUdxitChVaATHn%2BwvnAceoI1tT1Q4CyL5qkMucafQXI7lXJjBy%2FfVQLuL%2BzE%2FzupnhdPuj%2FxJXE8SmbkH4KvIDB4UaLNwAAAA%3D" alt="begin bold style stretchy left parenthesis 0 comma space minus 12 stretchy right parenthesis end style" loading="lazy"></p>
+<p><span style="text-decoration: underline;"><strong>Domain</strong></span><strong>&nbsp;</strong>- The domain of an absolute value function, in a mathematical context, is always all real numbers. Any value of x can be substituted into the function and will produce a y-value.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAJWPQQ6CMBBFr0JK4g5acKEINDFRV3IIRCJNWmrKaCHq3S0ElIgL3UxmpvP6%2F49ECoVVC15WMSoAziuMtdaunrtSnbAXBEucmJOuJHtEI8GslrmmiqUlxOgg%2BdFhkHKWoe4lk1yqGNmELHaEILqJsGCGk1PuO7AygPwHmNn1moQ9VUHD81%2FJVqQClUNWNDECdckRvfUfKanbtLQe%2FNP7YIw6r85o%2B763Dd8LDsMwZkfrTwj3UlMrj%2BGgC9U2JgN9AoLAU0u0AQAA" alt="bold italic D bold colon bold space begin bold style stretchy left curly bracket x vertical line minus infinity less than x less than infinity stretchy right curly bracket end style" loading="lazy"></p>
+<p><span style="text-decoration: underline;"><strong>Range</strong></span> - The range of an absolute value function is the possible y-values that can be obtained when an x-value is substituted. The y-value of the vertex is either the lowest value of the range or the highest value. If the graph opens up, then the range is the vertex, and all y-values are greater than it. If the graph opens down, the range is the vertex, and all y-values are less than it.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGVOyw6CMBD8FbIkHmlFo4K0R0%2FyEYhESNquKauFqP9uCxxMvExm57GZQlfURoNWphfQEt1zxpxzidskaG9snWUHVvrIBOUZZKF7GlUThd6zsl1lSMAF1RUmqUaFVkDM%2Bf7EeYhj1JNtqG5HAWQfDchXwTR6x6Lz2MnR311Iyvfi%2FGqreEjT3fa4WEZyz4z0MPf%2F%2F3%2FmKJuXBuKHyS%2FiOroE6gAAAA%3D%3D" alt="begin bold style stretchy left curly bracket y vertical line y less or equal than 0 stretchy right curly bracket end style" loading="lazy"></p>
+<p><span style="text-decoration: underline;"><strong>End Behavior</strong></span> - The end behavior of the graph describes what the y-values are doing when x approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy">. If the V-shape is opening up, then the y-values are approaching <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy"> on both sides of the graph. If the V-shape opens down, then the y-values are approaching <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy"> on both sides. Since the axis of symmetry creates a mirror image of the two halves, the end behavior will always be the same for both sides.</p>
+<ul>
+<li>As x approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy">, y approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKYKHk%2FJz8IlslZQMDczcDAyU7XRv93HxSNKgpVxgZGbpaQ%2FTpg5TYAQC5ge0HoQAAAA%3D%3D" alt="bold minus bold infinity" loading="lazy">.</li>
+<li>As x approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy">, y approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKYKHk%2FJz8IlslZQMDczcDAyU7XRv93HxSNKgpVxgZGbpaQ%2FTpg5TYAQC5ge0HoQAAAA%3D%3D" alt="bold minus bold infinity" loading="lazy">.</li>
+</ul>
+<h4><br><strong>Example 3</strong></h4>
+<p>Determine the key features of the absolute value function <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAADWO3QqDMAxGX6X0VjBMdzFHmyeYDyFd%2FQGbiBbqYA%2B%2FrOrNl0PycYgJXRzVHmbarB5jXJ4AKaUy1SWvA9ya5gGtVHK0L40mTPgxIGkCoxVioX7tnAzCShaUqT4Irlvvyfm34sWT1V%2Bt3Myb%2F1NW7ocSzlqWF6ec8H655An8AaiU0MKzAAAA" alt="y equals 2 over 3 open vertical bar x close vertical bar plus 4" loading="lazy"> that is represented by the graph.</p>
+<p><img id="471788" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L03aIMGAbsValueEx3.png" alt="MAT09M04L03aIMGAbsValueEx3.png" width="592" height="471" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471788" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li><strong><span style="text-decoration: underline;"><span style="color: #000000; text-decoration: underline;">Vertex</span></span></strong><span style="color: #000000;"> - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGWOwQrCMBBEf6VsQRSkiShotQl48WQ%2FotZghSQryWravzdp1YuXZZh9s7OVaajLeqOtF9ARPfaMhRCKsC7Q3diqLHesjsg46jPIyngatMpS7tW4e2NJwAX1FUarRY1OQM759sR5wjHz5BS13SCA3FOBnFfMYNxYyaOyiZHLj4dylvdHfvghmy%2Fyd2YxMWx6KInYL98A4F2T0QAAAA%3D%3D" alt="begin bold style stretchy left parenthesis 0 comma space 4 stretchy right parenthesis end style" loading="lazy"></span></li>
+<li><strong><span style="text-decoration: underline;"><span style="color: #000000; text-decoration: underline;">Axis of</span></span></strong><span style="color: #000000;"><strong><span style="text-decoration: underline;"> Symmetry</span></strong> - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAI3LMQ7CMAyF4atUZqY2YoCiJCMTPUQoErWUxChYpMfHdIWB5S3%2F%2B1yOOndLTuXpYVZ9nBBba33b91LvuBuGI452WWe8QHCZu495xcqxqIerpNuWNSaeYC2TJKkeNkSHMxGExWFmc%2FLtfgNvQAyUfwEZKMHGWngDSMidA9IAAAA%3D" alt="bold italic x bold equals bold 0" loading="lazy"></span></li>
+<li><span style="color: #000000;"><span style="text-decoration: underline;"><strong>x-intercepts</strong></span> - None</span></li>
+<li><span style="text-decoration: underline;"><strong><span style="color: #000000; text-decoration: underline;">y-intercept</span></strong></span><strong><span style="color: #000000;">&nbsp;</span></strong><span style="color: #000000;">- <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGWOwQrCMBBEf6VsQRSkiShotQl48WQ%2FotZghSQryWravzdp1YuXZZh9s7OVaajLeqOtF9ARPfaMhRCKsC7Q3diqLHesjsg46jPIyngatMpS7tW4e2NJwAX1FUarRY1OQM759sR5wjHz5BS13SCA3FOBnFfMYNxYyaOyiZHLj4dylvdHfvghmy%2Fyd2YxMWx6KInYL98A4F2T0QAAAA%3D%3D" alt="begin bold style stretchy left parenthesis 0 comma space 4 stretchy right parenthesis end style" loading="lazy"></span></li>
+<li><span style="text-decoration: underline;"><strong>Domain</strong></span><strong>&nbsp;</strong>-&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAJWPQQ6CMBBFr0JK4g5acKEINDFRV3IIRCJNWmrKaCHq3S0ElIgL3UxmpvP6%2F49ECoVVC15WMSoAziuMtdaunrtSnbAXBEucmJOuJHtEI8GslrmmiqUlxOgg%2BdFhkHKWoe4lk1yqGNmELHaEILqJsGCGk1PuO7AygPwHmNn1moQ9VUHD81%2FJVqQClUNWNDECdckRvfUfKanbtLQe%2FNP7YIw6r85o%2B763Dd8LDsMwZkfrTwj3UlMrj%2BGgC9U2JgN9AoLAU0u0AQAA" alt="bold italic D bold colon bold space begin bold style stretchy left curly bracket x vertical line minus infinity less than x less than infinity stretchy right curly bracket end style" loading="lazy"></li>
+<li><span style="text-decoration: underline;"><strong>Range</strong></span> - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGVOyw6CMBD8FVISj7TiE6U9epKPQCRC0nZNWS1E%2FXe3wMHEy2R2HpvJTYlN1BttO8kaxPuBc%2B994lcJuBtfZtmeFxQZoTgzlZsOB11HofcsXVtalOwC%2BspGqQINTrJYiN1JiBCHqENXY9UMkqF71Ey9cm6AHAeesFUD3W1Iqvfs%2FGqLuE%2FT7eY4W1atiVlFMPX%2F%2F3%2BmKJ%2BWBkLD1Be9W13F6gAAAA%3D%3D" alt="begin bold style stretchy left curly bracket y vertical line y greater or equal than 4 stretchy right curly bracket end style" loading="lazy"></li>
+<li><span style="text-decoration: underline;"><strong>End Behavior</strong></span> -&nbsp;
+<ul>
+<li>As x approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy">, y approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAB2LSw5AMBQAryJPYukVC7%2B2O1YcokiQtJ5Uo46vbGYxmeFGuS16jD4uAZtzZ4PovU99kZJdMavrCseQ%2FBgHkNxQ9D23srs6nICJ9AK%2FmkmTFRAzVvaMgUziJ8%2BzruVoSAaERL7BhPYOcAAAAA%3D%3D" alt="bold infinity" loading="lazy">.</li>
+<li>As x approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy">, y approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAB2LSw5AMBQAryJPYukVC7%2B2O1YcokiQtJ5Uo46vbGYxmeFGuS16jD4uAZtzZ4PovU99kZJdMavrCseQ%2FBgHkNxQ9D23srs6nICJ9AK%2FmkmTFRAzVvaMgUziJ8%2BzruVoSAaERL7BhPYOcAAAAA%3D%3D" alt="bold infinity" loading="lazy">.</li>
+</ul>
+</li>
+</ul>
+<h4><strong><br>Example 4</strong></h4>
+<p>Determine the key features of the absolute value function <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEWO0QrCMAxFf6X0VVyQKThp8wXbR8isTliTsRUywY83dnO%2BXA7k3EtcvKbOzLGnydsupeECICKFlAWPDzhU1RkaVXI0tUUXn%2FhyoOkio1fiTPuVCE9KpHQP1Iab4SGQt29r2p6n8CW9jSx5ad6W%2Fv3j0odFgnUnS7tNKn%2BSvoUfTVZW6cUAAAA%3D" alt="y equals negative 5 open vertical bar x minus 4 close vertical bar plus 3" loading="lazy"> that is represented by the graph.</p>
+<p><img id="471787" style="float: left;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L03aIMGAbsValueEx4.png" alt="MAT09M04L03aIMGAbsValueEx4.png" width="517" height="472" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471787" data-api-returntype="File" loading="lazy">In this graph, you may notice that the x-intercepts do not cross the x-axis at an exact point.</p>
+<p>To find the x-intercepts for this graph, we will need to substitute in 0 for y and solve for x using prior knowledge.</p>
+<p>You may also notice that the y-intercept is not visible in the window shown of the graph.</p>
+<p>In order to find the y-intercept, we will need to substitute in 0 for x and evalue the absolute value.</p>
+<h4><span style="text-decoration: underline;">Key Features</span></h4>
+<p><strong>Vertex:</strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLMzsdEHkja5%2BXY6QFY%2BmKWmXOFoYA3l5tkZQ5ToQ%2FTow83QB1lvBwBIWgg4hQAAAA%3D%3D" alt="open parentheses 4 comma space 3 close parentheses" loading="lazy"> - notice that the values of the vertx come from the equation. The value inside the absolute value we use the opposite of for the x-value, -4 becomes 4. The value outside the absolute value, we use as it is for the y-value, 3.</p>
+<p><strong>Axis of Symmetry:</strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHsvLsTICsPDsgAVRnBwDCi5yKVgAAAA%3D%3D" alt="x equals 4" loading="lazy"></p>
+<p><strong>Domain:</strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpCvkFqXm2StVKCsk5%2BcWptkq1ILmi%2FHIgmWlXYaMPJG1y8%2B1qgKx8MEsXzlJTrjAyMnS1RgjklMA4yHqRhNE16UOs0oe6BsQCOtAOANcWNL7PAAAA" alt="open curly brackets x vertical line minus infinity less than x less than infinity close curly brackets" loading="lazy"></p>
+<p><strong>Range:</strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpCvkFqXm2StVKCsk5%2BcWptkq1ILmi%2FHIgmWlXaaMPJG1y8%2B1qgKx8NDE15QojIzMTa6hUnp0xkJVnByTA%2BvWhVoBYQFvtADs7W4mkAAAA" alt="open curly brackets y vertical line y less or equal than 3 close curly brackets" loading="lazy"></p>
+<p><strong>End Behavior:</strong></p>
+<ul>
+<li>As x approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy">, y approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy"></li>
+<li>As x approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoau1jb6QA6QAErZAQDGtzyASQAAAA%3D%3D" alt="infinity" loading="lazy">, y approaches <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpAEsRSU64wMjJ0tYYI6IMMswMAq6B2SVMAAAA%3D" alt="negative infinity" loading="lazy"></li>
+</ul>
+<p><strong>x-intercepts:</strong> We need to substitute 0 for y and solve for x to find the x-intercepts for this graph.</p>
+<p><img id="257424" style="float: left;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L05aIMGx-int1.png" alt="MAT09M03L05aIMGx-int1.png" width="395" height="136" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/257424" data-api-returntype="File" loading="lazy"></p>
+<p>Left: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLMzttEHkja5%2BXZ6QFY%2BWMwELqYDFcu3U1OucDSwhisxgCjRh5ijDzdXH%2BQkOwAL%2FzqnmQAAAA%3D%3D" alt="open parentheses 3.4 comma space 0 close parentheses" loading="lazy"></p>
+<p>Right: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLMzsdEHkja5%2BXZ6QFY%2BWMwMLqYDFcu3U1OucDSwhisxgCjRh5ijDzdXH%2BQkOwABSxpPmQAAAA%3D%3D" alt="open parentheses 4.6 comma space 0 close parentheses" loading="lazy"></p>
+<p><br><br><br><strong>y-intercepts: </strong>We need to substitute 0 for x and evaluate the absolute value.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLMzsNEHkja5%2BXY6QFY%2BmKWmXOFoYA3n6kJZeXaG5hDV%2BhDt%2BnDj9EEusQMANg7tTZAAAAA%3D" alt="open parentheses 0 comma space minus 17 close parentheses" loading="lazy"></p>
+<p><img id="257429" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L05aIMGy-int1.png" alt="MAT09M03L05aIMGy-int1.png" width="164" height="213" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/257429" data-api-returntype="File" loading="lazy"></p>
+<h4><strong><br>Conclusion</strong></h4>
+<p>Understanding absolute value functions is not just about knowing the formula; it's about visualizing their unique 'V' shaped graphs and identifying their key features. Always remember, the equation of the function and the graph are closely related. Each constant in the equation plays a specific role in shaping the graph. Practice by plotting different absolute value functions and observing how changes in the equation reflect on the graph.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What are the key features of an absolute value function?</p>
+<p>2. How does each key feature impact the graph of the absolute value function?</p>
+<p>3. How can these key features be interpreted in a real-world context?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.03a &middot; Determining Key Features</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

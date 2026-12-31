@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.04c Making Predictions for Scatter Plots</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Linear Equations &amp; Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.04c</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Linear Equations &amp; Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.04c</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Making Predictions for Scatter Plots</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Bivariate Data:</strong><span> This is data for two variables (often denoted as X, Y) that are paired in some meaningful way, such as height and weight measurements of a group of people.</span></p>
+<p><span><strong>Correlation:</strong> A statistical measure that indicates the extent to which two variables fluctuate together. A positive correlation indicates the extent to which those variables increase or decrease in parallel; a negative correlation indicates the extent to which one variable increases as the other decreases.</span></p>
+<p><span><strong>Data Model:</strong> A mathematical relationship that describes the structure of a set of data. In the context of linear regression, a data model might be the equation of a line of best fit.</span></p>
+<p><span><strong>Direction:</strong> Refers to the pattern or trends in data. In the context of scatter plots, direction refers to whether the association is positive (increasing) or negative (decreasing).</span></p>
+<p><span><strong>Extrapolate:</strong> The process of predicting a value outside the range of known values.</span></p>
+<p><span><strong>Function Notation</strong> is a way to name a function that is often used in mathematics. This notation defines the relationship between the input of a function (usually denoted as 'x') and the output of a function (often denoted as 'f(x)').</span></p>
+<p><span><strong>Line of Best Fit:</strong> A straight line drawn through the center of a group of data points plotted on a scatter plot. This line best represents the data and is used to predict future values.</span></p>
+<p><span><strong>Line of Fit:</strong> Another term for line of best fit. It's the line that best represents the trend in the data.</span></p>
+<p><span><strong>Linear Association:</strong> A relationship or correlation between two variables that appears graphically as a straight line.</span></p>
+<p><span><strong>Linear Function:</strong> A function of the form y = mx + b, where m and b are constants. The graph of a linear function is a straight line.</span></p>
+<p><span><strong>Negative Correlation:</strong> A relationship between two variables in which one variable increases as the other decreases.</span></p>
+<p><span><strong>Numerical Data:</strong> Data that consists of numbers, which can be classified as discrete or continuous.</span></p>
+<p><span><strong>Positive Correlation:</strong> A relationship between two variables in which they both increase or decrease together.</span></p>
+<p><span><strong>Prediction:</strong> An estimate of an unknown variable using known variables. It is often based on a mathematical model or data analysis.</span></p>
+<p><span><strong>Rate of Change:</strong> A ratio that compares the amount of change in a dependent variable to the amount of change in an independent variable.</span></p>
+<p><span><strong>Residual:</strong> The difference between an observed value and the value predicted by a model.</span></p>
+<p><span><strong>Scatter Plot:</strong> A type of data display that shows the relationship between two numerical variables, with one variable plotted along the x-axis and the other plotted along the y-axis.</span></p>
+<p><span><strong>Slope:</strong> The slope of a line is a measure of the vertical change (the "rise") for each unit of horizontal change (the "run"). It's usually represented by the letter 'm'. If (x<sub>1</sub>, y<sub>1</sub>) and (x<sub>2</sub>, y<sub>2</sub>) are points on the line, the slope of the line can be calculated as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3384WyMoHstKKEpOBVFF%2BOVhYTbnCyMjAzBoqm2lXCdGhD1WBU10Fijp9mLk4LCouTUI2PTfPzgjIygNphEjl2%2BlC9WEqNURRiuoymOoK4g2uwG8wzCv6oPC2AwBdBbvsdgEAAA%3D%3D" alt="m equals fraction numerator increment y over denominator increment x end fraction equals fraction numerator y subscript 2 minus y subscript 1 over denominator x subscript 2 minus x subscript 1 end fraction" loading="lazy">. The slope represents the rate of change of the dependent variable (y) for each unit change in the independent variable (x).</span></p>
+<p><span><strong>Strength of Correlation:</strong> A measure of how closely a given set of data points matches a specific mathematical model or line of best fit.</span></p>
+<p><span>A <strong>Trend Line</strong>, also known as a line of best fit or line of fit, is a straight line on a scatter plot that best represents the data on a graph. It shows the trend or overall direction that the data seems to be going, regardless of the individual data points.</span></p>
+<p><span><strong>Y-Intercept:</strong> The y-intercept is the point where the graph of a line crosses the y-axis. At this point, the x-coordinate is zero. In the slope-intercept form of a linear equation, the y-intercept is represented by 'b'.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p><span>In today's lesson, we will be exploring extrapolating data from a linear model that models a real-world data set. We can use the linear function generated that represents a trend line of a data set to make predictions of future values for data unknown in the set. When two variables have a relationship that suggests a linear model, then we say that there is a correlation between the two variables. We can then use technology as we did in previous lessons to generate a linear regression model that represents that relationship and use the model to make predictions.</span></p>
+<p>&nbsp;</p>
+<p><span>Let's review a couple definitions first.</span></p>
+<p><span><strong>Rate of Change:</strong> The rate of change in a linear relationship is the amount that the y-value changes (rises or falls) for every unit change in the x-value. This is represented by the slope 'm' in the linear equation.</span></p>
+<p>The <strong>Initial Value</strong> is a term used in mathematics to represent the starting point or the original value of a function, sequence, or equation at the beginning of its consideration. In the context of a function, especially in a real-world application, the initial value is the output value of the function when the input (often time) is at its starting value, typically zero. <span>In the context of a real-world problem, if you're considering the growth of a plant over time and you model this growth with a function, the initial value would represent the height of the plant at the start of your observations (when time is zero).</span></p>
+<p><span><strong>Constraints:</strong> In mathematics, constraints are conditions or restrictions placed on the variables in an equation or a function. Constraints limit the possible values that the variables can take on. For example, in a real-world problem about the number of tickets sold for a concert, a constraint might be that the number of tickets cannot exceed the number of seats in the venue.</span></p>
+<p><span><strong>Modeling:</strong> In mathematics, modeling is the process of representing a real-world situation with mathematical equations or functions to understand, analyze, or predict behavior.</span></p>
+<p><span><strong>Data Model:</strong> A mathematical relationship that describes the structure of a set of data. In the context of linear regression, a data model might be the equation of a line of best fit.</span></p>
+<p><span><strong>Extrapolate:</strong> The process of predicting a value outside the range of known values.</span></p>
+<p><span><strong>Prediction:</strong> An estimate of an unknown variable using known variables. It is often based on a mathematical model or data analysis.</span></p>
+<p><span><br>In the last couple lessons, we have been studying the data of how many times a snowy creek cricket chirps in 15 second intervals based on the temperature outside. We used a set of collected data to generate a scatter plot. We used the scatter plot to find a linear regression and modeled the relationship with a linear function. We then reviewed the scatter plot and linear function modeling the relationship to interpret the key features in terms of the context. Now, we will use that linear model and our understanding of what the components represent to make predictions. We can predict the temperature outside based on how many chirps we count in a 15 second interval. We can also predict how many times the cricket might chirp based on the temperature outside. Watch the video to explore using the linear model to make predictions.</span></p>
+<p><span>(myrec)</span></p>
+<p><span><br>Now that we have explored an example of using real-world data with a scatter plot and modeled by a line of best fit to make predictions, let's review how we can use our data, scatter plot, and line of fit modeling the commercial departures from U.S. airports between the years of 1990 and 2019 to make predictions about commercial flight departures in future years.</span></p>
+<p style="padding-left: 40px;"><span>The table shows the total nonstop commercial departures operating between international points and U.S. airports each year between 1990 and 2019. This data was collected from a dataset report on the U.S. Department of Transportation website; https://data.transportation.gov/Aviation/International_Report_Departures/innc-gbgc.</span></p>
+<table style="border-collapse: collapse; width: 24.4067%; height: 291px;" border="1">
+<tbody>
+<tr style="height: 26px;">
+<td style="width: 49.9668%; text-align: center; height: 26px;"><strong>Year</strong></td>
+<td style="width: 49.9668%; text-align: center; height: 26px;"><strong>Total Flight Departures</strong></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1990</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">683,399</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1991</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">701,843</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1992</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">784,967</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1993</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">820,376</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1994</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">844,760</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1995</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">913,350</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1996</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">943,039</td>
+</tr>
+<tr style="height: 34px;">
+<td style="width: 49.9668%; height: 34px; text-align: center;">1997</td>
+<td style="width: 49.9668%; height: 34px; text-align: center;">983,723</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">1998</td>
+<td style="width: 49.9668%; text-align: center;">1,082,878</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">1999</td>
+<td style="width: 49.9668%; text-align: center;">1,116,846</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2000</td>
+<td style="width: 49.9668%; text-align: center;">1,198,699</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2001</td>
+<td style="width: 49.9668%; text-align: center;">1,192,116</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2002</td>
+<td style="width: 49.9668%; text-align: center;">1,186,081</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2003</td>
+<td style="width: 49.9668%; text-align: center;">1,316,455</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2004</td>
+<td style="width: 49.9668%; text-align: center;">1,408,776</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2005</td>
+<td style="width: 49.9668%; text-align: center;">1,453,344</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2006</td>
+<td style="width: 49.9668%; text-align: center;">1,482,477</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2007</td>
+<td style="width: 49.9668%; text-align: center;">1,518,663</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2008</td>
+<td style="width: 49.9668%; text-align: center;">1,499,268</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2009</td>
+<td style="width: 49.9668%; text-align: center;">1,399,579</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2010</td>
+<td style="width: 49.9668%; text-align: center;">1,450,964</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2011</td>
+<td style="width: 49.9668%; text-align: center;">1,476,679</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2012</td>
+<td style="width: 49.9668%; text-align: center;">1,509,105</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2013</td>
+<td style="width: 49.9668%; text-align: center;">1,532,238</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2014</td>
+<td style="width: 49.9668%; text-align: center;">1,581,395</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2015</td>
+<td style="width: 49.9668%; text-align: center;">1,622,402</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2016</td>
+<td style="width: 49.9668%; text-align: center;">1,679,857</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2017</td>
+<td style="width: 49.9668%; text-align: center;">1,727,985</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2018</td>
+<td style="width: 49.9668%; text-align: center;">1,785,003</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2019</td>
+<td style="width: 49.9668%; text-align: center;">1,807,971</td>
+</tr>
+</tbody>
+</table>
+<p style="padding-left: 40px;">The graph shows the scatter plot representing the data and the line of best fit to model the relationship between the year, x, and the number of <span>commercial</span> departures, y.</p>
+<p style="padding-left: 40px;">The equation that represents the model is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZpNvpA0iY3304DyMoHi1XAxTShYvl2tlBWnp2xpZmxAZCXh6ZWG67CzMLIwMAQokQf5Cg7ADjGKo6bAAAA" alt="f left parenthesis x right parenthesis equals 39630 x plus 682001" loading="lazy">.</p>
+<p style="padding-left: 40px;"><img id="139286" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L07bIMGScatterPlotLinofFit2.png" alt="MAT09M02L07bIMGScatterPlotLinofFit2.png" width="697" height="581" loading="lazy"></p>
+<p><br>As it has been noted in previous lessons, the data has an increasing trend. This means that each year there tend to be more <span>commercial</span> departures from U.S. airports than the previous years. We do also notice that there are some dips in the data where the number of <span>commercial</span> departures was less than the previous years or spikes where it was more than expected.</p>
+<p>Remember, events or other phenomena can affect real-world data. One of the possible events we talked about that could have caused a spike in the number of departures is if the summer olympics is being hosted in another country and the U.S. has a large number of athletes going to the Olympics. This could cause a greater increase in the number of <span>commercial</span> departures from U.S. airports.</p>
+<p>In 2007, the housing market hit an all time high and then crashed. This caused a recession in the few years following that which would cause a dip in the number of departures in that people could not afford to travel overseas.</p>
+<p><br>Now that we have talked a little bit about outside factors that could have affected the data in a negative or positive way, let's look at making some predictions using the linear model <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZpNvpA0iY3304DyMoHi1XAxTShYvl2tlBWnp2xpZmxAZCXh6ZWG67CzMLIwMAQokQf5Cg7ADjGKo6bAAAA" alt="f left parenthesis x right parenthesis equals 39630 x plus 682001" loading="lazy">.</p>
+<p>A few things to note:</p>
+<ul>
+<li>The scatter plot is a graph representing the actual data.</li>
+<li><span>In the context of linear regression, a data model might be the equation of a line of best fit.</span></li>
+<li><span>Modeling is the process of representing a real-world situation with mathematical equations or functions to understand, analyze, or predict behavior.</span></li>
+</ul>
+<p><span>So, when we say to use the model to make a prediction, we are referring to using the linear equation that models that data set. Do not use the data or scatter plot to try and make a prediction.</span></p>
+<p><span><br>Using the linear model <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZpNvpA0iY3304DyMoHi1XAxTShYvl2tlBWnp2xpZmxAZCXh6ZWG67CzMLIwMAQokQf5Cg7ADjGKo6bAAAA" alt="f left parenthesis x right parenthesis equals 39630 x plus 682001" loading="lazy">, where x represents the year after 1990 and f(x) represents the total commercial departures, predict how many commercial deprtures there might have been in the year 2020.</span></p>
+<p style="padding-left: 40px;"><span>To make this prediction we need to first calculate how many years 2020 is after 1990. So 2020 - 1990 = 30. Thus, x=30.</span></p>
+<p style="padding-left: 40px;"><span>Next, we substitute the value of x into the equation and calculate to find the value of f(x). We write this as follows, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZpNvpA0iY3LTUvOTUFyMizMzYAiuXZAQm4YL6dLZCbD5G2NIOpIKhLG67LzMLIwMAQpgToADsAkqsKFK8AAAA%3D" alt="f open parentheses 30 close parentheses equals 39630 open parentheses 30 close parentheses plus 682001" loading="lazy">. Using order of oeprations, we will multiply 39630 times 30 first, then add 682001. We find that f(30) = 1,870,901.</span></p>
+<p style="padding-left: 40px;"><span>According to the model, we could say that there will be approximately 1,870,901 commercial departures in 2020.</span></p>
+<p><span>Since the current year is past 2020, we have the actual data for the number of U.S. commercial departures in 2020. The actual number of U.S. commercial departures in the year 2020 according to Department of Transportation is 772,981. Knowing what happened in 2020, it is understandable why the actual number of departures is significantly lower than the calculated amount according to the model.</span></p>
+<p><span>If we added in the data for the years 2020, 2021, and 2022, our linear regression model would change dramatically. Outliers can have a huge effect on linear models. The data for 2021 and 2022 are nowhere near what would have been predicted according to the linear model we generated as it will take some time for travel to get back to what it used to be.</span></p>
+<p><span><br>Let's look at one last example of predicting what year it is based on the number of commercial departures. We will continue to use our previously genereated linear model as if 2020 did not drastically change everything.</span></p>
+<p style="padding-left: 40px;"><span>Using the model, predict what year it will be when the total number of commercial departures is approximately 2,465,351.</span></p>
+<p><span>To predict what year it will be when there are approximately 2,465,351 commercial departures, we will first identify that y=2465351. Our linear function is in function notation using f(x). Remember, f(x) is another way of writing y.&nbsp;</span></p>
+<p><span>To predict the year, x, we will replace f(x) with 2465351 and solve for x.</span></p>
+<p style="padding-left: 40px;"><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGJmamxqaGNvpAtk1uvp0tkJUPljG2NDM2gIpn2lUAWZlgFdpwFWYWRgYGUK36IMvtAG5dicSDAAAA" alt="2465351 equals 39630 x plus 682001" loading="lazy"></span></p>
+<p style="padding-left: 40px;"><span>We will begin by subtracting the starting amount from both sides; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGJmamxqaGNvpAtk1uvp0ukJUPljGzMDIwQEjYwiWMLc2MDaDimXYVQFamHZAAGmoHAN4UREuDAAAA" alt="2465351 minus 682001 equals 39630 x" loading="lazy">. We find the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaG5hbGxqYGNvpAtk1uvp0tkJUPljG2NDOGiWfaVQBZmXZAAqjXDgC6uEHoagAAAA%3D%3D" alt="1783350 equals 39630 x" loading="lazy">.</span></p>
+<p style="padding-left: 40px;">Next, we divide both sides 39630 to isolate x; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87Q3MLY2NTARh%2FIBvGNLc2MoTx9mKp8O1sgJx%2FIyrSrALIyQXJAo%2BwA7e2h3nkAAAA%3D" alt="1783350 over 39630 equals x" loading="lazy">.</p>
+<p style="padding-left: 40px;">We find that x = 45.</p>
+<p style="padding-left: 40px;">What does x = 45 mean in terms of the context? Remember, year 0 was representing the year 1990. So, if x = 45, this means 45 years after 1990. This would be equal to the year 2035.</p>
+<p style="padding-left: 40px;">Therefore, we can say that in the year 2035 there could be approximately 2,465,351 commerical departures according to the linear regression model for the dataset.</p>
+<h4><strong><br>Conclusion</strong></h4>
+<p>We have learned how to create a scatter plot representing a set of real-world data. We used technology to generate a linear model to represent the scatter plot and used the model to determine and interpret the key features like rate of change and initial value for the dataset. In this lesson, we discussed how to use that linear model to make predictions of future values or unknown values for the dataset.</p>
+<p>We know that real-world events and phenomena can have an effect of real-world data making the linear models slightly different from the actual. What this represents and means will be discussed in the next lesson.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What does it mean when data has a linear association, and how can you identify it?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How do you fit a linear function to a set of data points?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How can you interpret the slope and y-intercept of a linear model in the context of a real-world problem?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How do you use a linear model to predict or solve problems?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">5. How can you evaluate the effectiveness of a linear model in describing a real-world situation?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.04c &middot; Making Predictions for Scatter Plots</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

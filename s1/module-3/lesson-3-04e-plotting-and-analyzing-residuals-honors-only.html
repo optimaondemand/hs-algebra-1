@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.04e Plotting and Analyzing Residuals (HONORS ONLY)</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Linear Equations &amp; Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.04e</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Linear Equations &amp; Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.04e</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Plotting and Analyzing Residuals (HONORS ONLY)</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Bivariate Data</strong>: Data that involves two different variables. For example, height and weight of students.</p>
+<p><strong>Correlation</strong>: A measure that shows how strongly two variables are related to each other.</p>
+<p><strong>Data Model</strong>: A mathematical representation of data that helps in understanding patterns and making predictions.</p>
+<p><strong>Direction</strong>: In the context of correlation, direction refers to whether the relationship between two variables is positive or negative.</p>
+<p><strong>Extrapolate</strong>: To estimate a value outside the range of known values by extending a data trend.</p>
+<p><strong>Function Notation</strong>: A way to write functions that makes it easier to understand and work with them, often written as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZpNvpA0iY3LTUvOTUFLFQBEdKHi%2BmDDLYDAAgF%2FChfAAAA" alt="f open parentheses x close parentheses" loading="lazy">.</p>
+<p><strong>Line of Fit</strong>: A straight line drawn through the center of a group of data points on a scatter plot, used to represent the trend in the data.</p>
+<p><strong>Linear Association</strong>: A relationship between two variables that can be represented by a straight line on a graph.</p>
+<p><strong>Linear Function</strong>: A function that creates a straight line when graphed, usually written as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHi%2BVCxTLtKuCy2nDZJIiYPsg2OwDiRT1GdAAAAA%3D%3D" alt="y equals m x plus b" loading="lazy">.</p>
+<p><strong>Negative Correlation</strong>: A relationship between two variables where, as one variable increases, the other decreases.</p>
+<p><strong>Numerical Data</strong>: Data that is represented with numbers, such as height, weight, or temperature.</p>
+<p><strong>Positive Correlation</strong>: A relationship between two variables where both variables increase together.</p>
+<p><strong>Prediction</strong>: Using data and models to estimate a value or outcome in the future.</p>
+<p><strong>Rate of Change</strong>: The speed at which one variable changes in relation to another, often referred to as the slope in a linear function.</p>
+<p><strong>Residual</strong>: The difference between the actual value and the predicted value in a data model.</p>
+<p><strong>Scatter Plot</strong>: A graph with points plotted to show the relationship between two sets of data.</p>
+<p><strong>Slope</strong>: The measure of the steepness or incline of a line, defined as the ratio of the vertical change to the horizontal change between two points on the line.</p>
+<p><strong>Strength of Correlation</strong>: A measure of how closely two variables are related, ranging from weak to strong.</p>
+<p><strong>Trend Line</strong>: A line on a scatter plot that shows the general direction of the data.</p>
+<p><strong>Y-intercept</strong>: The point where a line crosses the y-axis on a graph, representing the value of y when x is zero.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore the fascinating world of scatter plots, regression lines, and residuals. Understanding these concepts will help you analyze real-world data to determine if a linear relationship exists between two variables and how well a linear model fits that data. By the end of this lesson, you'll be able to create a scatter plot, calculate the equation of a regression line, compute residuals, and analyze a residual plot to assess the appropriateness of a linear association.</p>
+<h4><br><span style="text-decoration: underline; color: #843fa1;"><strong>Scatter Plot and Linear Correlation</strong></span></h4>
+<p>A scatter plot is a graphical representation that shows the relationship between two sets of numerical data. Each point on the scatter plot represents a pair of values from the two variables. For example, consider a dataset that records the number of hours students study and their corresponding test scores. Plotting this data on a scatter plot helps visualize any potential correlation.</p>
+<p><strong>Correlation</strong> refers to the relationship between two variables. If the points on a scatter plot seem to follow a straight line, we say that there is a linear correlation. This correlation can be positive (both variables increase together) or negative (one variable increases while the other decreases).</p>
+<h4><span style="text-decoration: underline; color: #843fa1;"><strong><br>Regression Line</strong></span></h4>
+<p>Once you've plotted your scatter plot, the next step is to find the line that best represents the data. This line is known as the <strong>regression line</strong> or the <strong>line of best fit</strong>. The equation of the regression line is typically written as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHi%2BVCxTLtKuCy2nDZJIiYPsg2OwDiRT1GdAAAAA%3D%3D" alt="y equals m x plus b" loading="lazy">, where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpAEkgAxewA%2FciwrEIAAAA%3D" alt="m" loading="lazy"> is the&nbsp;<strong>slope</strong> of the line, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpAEkgAxewAyB3Ai0IAAAA%3D" alt="b" loading="lazy"> is the&nbsp;<strong>y-intercept</strong>. The slope tells you how much <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpAEkgAxewAsQQO2EIAAAA%3D" alt="y" loading="lazy"> changes for every unit increase in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpAEkgAxewANN2YBUIAAAA%3D" alt="x" loading="lazy">, while the y-intercept is the value of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpAEkgAxewAsQQO2EIAAAA%3D" alt="y" loading="lazy"> when <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpAEkgAxewANN2YBUIAAAA%3D" alt="x" loading="lazy"> is zero.</p>
+<h4><span style="text-decoration: underline; color: #843fa1;"><strong><br>Calculating Residuals</strong></span></h4>
+<p>A <strong>residual</strong> is the difference between the observed value (actual data point) and the predicted value (point on the regression line).</p>
+<ul>
+<li>Mathematically, it's given by <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZBNvpAEsRKhbOK4axMOCsFziqFsxLhrBwoK99OTbnC0cAayM0Hc23hLBSJTDt%2FuN4kLPYi3FIEZ5VhkU3Bbm%2BmXRgeRyJ7IRWXw3VxOTwAi9MwHYQcdMlwVgkNvaAPin07AL8XFuEEAgAA" alt="R e s i d u a l space equals space O b s e r v e d space V a l u e space minus space P r e d i c t e d space V a l u e" loading="lazy"></li>
+</ul>
+<h4><br>Example</h4>
+<p>Let’s consider a real-world example where we analyze the relationship between the number of hours students study (x) and their test scores (y). Here’s a small dataset:</p>
+<table style="border-collapse: collapse; width: 13.7985%; height: 248px;" border="1">
+<tbody>
+<tr style="height: 45px;">
+<td style="width: 56.3078%; height: 45px;">
+<p><strong>Hours Studied (x)</strong></p>
+</td>
+<td style="width: 43.625%; height: 45px;">
+<p><strong>Test Score (y)</strong></p>
+</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 56.3078%; height: 29px;">0.5</td>
+<td style="width: 43.625%; height: 29px;">55</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 56.3078%; height: 29px;">1</td>
+<td style="width: 43.625%; height: 29px;">70</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 56.3078%; height: 29px;">2</td>
+<td style="width: 43.625%; height: 29px;">75</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 56.3078%; height: 29px;">1.5</td>
+<td style="width: 43.625%; height: 29px;">65</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 56.3078%; height: 29px;">3</td>
+<td style="width: 43.625%; height: 29px;">80</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 56.3078%; height: 29px;">1</td>
+<td style="width: 43.625%; height: 29px;">65</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 56.3078%; height: 29px;">2</td>
+<td style="width: 43.625%; height: 29px;">72</td>
+</tr>
+<tr>
+<td style="width: 56.3078%;">3.5</td>
+<td style="width: 43.625%;">91</td>
+</tr>
+</tbody>
+</table>
+<p>We will be using <a class="inline_disabled" href="https://www.geogebra.org/calculator" target="_blank">GeoGebra</a> to plot the data set, create the regression line and calculate the residuals.</p>
+<p><strong>Step 1:</strong>&nbsp;Plot the data points on a graph with hours studied as the x values and test scores as the y values. In GeoGebra, click on the Table Icon in the left hand menu. This will open a table for you to enter in the x values in the first column and y values in the second column. As you do this, the points will populate on the graph. However, we will need to adjust the viewing window since the y values are&nbsp; between 55 and 91.</p>
+<ul>
+<li>To adjust the viewing window of the graph, click on the settings wheel in the top right-hand corner, then click on settings in that menu. Under Basic tab, set the xMin, xMax, yMin, and yMax to what is shown in the image below.</li>
+<li><img id="464400" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L04eIMGScatterPlotWindow.jpg" alt="MAT09M03L04eIMGScatterPlotWindow.jpg" width="386" height="247" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/464400" data-api-returntype="File" loading="lazy"></li>
+</ul>
+<p>You will end up with a scatter plot like the image below.</p>
+<p><img id="464401" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L04eIMGScatterPlot.jpg" alt="MAT09M03L04eIMGScatterPlot.jpg" width="1094" height="643" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/464401" data-api-returntype="File" loading="lazy"></p>
+<p><strong><br>Step 2:</strong> Next, we will find the regression line, plot it, and have the program add those data values to the table. To do this, click on the 3 vertical dots next to Y1 in the table. Then select Regression in that menu.</p>
+<p><img id="464404" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L04eIMGRegression.jpg" alt="MAT09M03L04eIMGRegression.jpg" width="366" height="223" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/464404" data-api-returntype="File" loading="lazy"> On the next menu, you will see all the statistics for the linear regression. At the bottom of that screen you will see a purple buttom that says PLOT. Plot the linear regression line.</p>
+<p><img id="464410" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L04eIMGRegressionPlot.jpg" alt="MAT09M03L04eIMGRegressionPlot.jpg" width="948" height="560" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/464410" data-api-returntype="File" loading="lazy"></p>
+<p><strong><br>Step 3:</strong> Next, we will add the predicted values from the regression line to the table of values so that we can compare the observed to the predicted. To do this, click on the Algbera icon in the left-hand menu. Click on the 3 vertical dots where you see f(x), as shown in the image below. Select Table of Values in that menu.</p>
+<p><img id="464416" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L04eIMGRegressionEquation.jpg" alt="MAT09M03L04eIMGRegressionEquation.jpg" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/464416" data-api-returntype="File" loading="lazy"><img id="464417" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L04eIMGPredictedValues.jpg" alt="MAT09M03L04eIMGPredictedValues.jpg" width="455" height="200" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/464417" data-api-returntype="File" loading="lazy"></p>
+<p>This will add the predicted y values to your table for the given x values and plot them. So, now your plot will have your original data, your regression line, and the predicted data points. We will use that column in the table to help us calculcate and plot the residuals. You can extend the table menu using the light gray bar in the middle of that window.</p>
+<p><img id="464419" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L04eIMGPredictedValuesPlot.jpg" alt="MAT09M03L04eIMGPredictedValuesPlot.jpg" width="1085" height="606" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/464419" data-api-returntype="File" loading="lazy"></p>
+<p><br><strong>Step 4:</strong> Last, we will calculate and plot the residuals. Remember from above, to calculate the residuals, we use the formula&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZBNvpAEsRKhbOK4axMOCsFziqFsxLhrBwoK99OTbnC0cAayM0Hc23hLBSJTDt%2FuN4kLPYi3FIEZ5VhkU3Bbm%2BmXRgeRyJ7IRWXw3VxOTwAi9MwHYQcdMlwVgkNvaAPin07AL8XFuEEAgAA" alt="R e s i d u a l space equals space O b s e r v e d space V a l u e space minus space P r e d i c t e d space V a l u e" loading="lazy">. We can use the fourth column to do this. When you click in that column, a little calculator symbol will pop up in the bottom left-hand corner. Open the calculator and type into each column the value of the observed minus the value of the predicted (which you cna round to the nearest hundredths).</p>
+<ul>
+<li>For example, in the first cell you will use the calculator to type 55-58.63. Then click the enter arrow. This will insert the value of that calculation and add it to the plot. We will need to adjust the window again to see the residual plot.</li>
+<li>Change the yMin to -4 to see the scatter plot and residual plot.</li>
+</ul>
+<p><img id="464435" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L04eIMGResidualPlot.jpg" alt="MAT09M03L04eIMGResidualPlot.jpg" width="1104" height="603" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/464435" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="text-decoration: underline; color: #843fa1;"><strong><br>Residual Plot and Analysis</strong></span></h4>
+<p>To assess the appropriateness of a linear model, we plot the residuals against the x-values (hours studied). A <strong>residual plot</strong> should ideally show no clear pattern; the residuals should be randomly scattered around zero. If the residuals display a pattern (like a curve), this indicates that a linear model may not be the best fit for the data.</p>
+<p>In our example, if all residuals are close to zero and randomly distributed, the linear model is a good fit, and the <strong>strength of the fit</strong> is strong. However, if the residuals show a trend or pattern, the linear association might be weak, and a different model could be more appropriate.</p>
+<ul>
+<li>
+<p><strong>Check for Randomness</strong>:</p>
+<ul>
+<li><strong>Good Fit</strong>: Residuals should be randomly scattered around the horizontal axis (zero line) with no obvious pattern.</li>
+<li><strong>Weak Fit</strong>: If the residuals show a clear pattern (e.g., curved, funnel-shaped), the linear model may not be appropriate.</li>
+</ul>
+</li>
+<li>
+<p><strong>Evaluate Residual Size</strong>:</p>
+<ul>
+<li><strong>Good Fit</strong>: Residuals should be small, indicating that the predicted values are close to the actual data points.</li>
+<li><strong>Weak Fit</strong>: Large residuals suggest that the model's predictions are far from the actual values, indicating a poor fit.</li>
+</ul>
+</li>
+<li>
+<p><strong>Assess Symmetry</strong>:</p>
+<ul>
+<li><strong>Good Fit</strong>: Residuals should be symmetrically distributed above and below the zero line.</li>
+<li><strong>Weak Fit</strong>: Asymmetry in the residuals (more residuals on one side of the zero line) indicates that the model is systematically over- or under-predicting.</li>
+</ul>
+</li>
+<li>
+<p><strong>Look for Outliers</strong>:</p>
+<ul>
+<li><strong>Good Fit</strong>: Few or no outliers in the residual plot, meaning most residuals are close to zero.</li>
+<li><strong>Weak Fit</strong>: Presence of outliers or points with large residuals can indicate that the model does not fit certain data points well.</li>
+</ul>
+</li>
+</ul>
+<p><br>Going back to our example above and residual plot, we can now analyze and evaluate the fit of the linear regression.</p>
+<p>Since there is no obvious pattern to the residual plot and they are scattered around the midline (x-axis), this tells us that the linear regression is a good fit. Next, we can observe that they are fit tightly around the midline and fairly small in size from the midline with no real outliers. This tells us that the linear regression model is a fairly strong fit for the scatter plot. If the residuals were more scattered it could be considered a weaker fit.</p>
+<p><br><br></p>
+<p><span>Let's review some examples of things to look for that can help determine if a linear model is a good fit.</span></p>
+<ol>
+<li><span><strong>Randomly scattered residuals</strong>: In a well-fitted linear model, the residuals (the differences between the observed and predicted values) should be randomly scattered around the horizontal axis without any clear pattern. The plot should not exhibit any discernible trend or systematic deviations. This suggests that the linear model adequately captures the relationship between the predictors and the response variable.</span></li>
+<li><span><strong>Equal spread of residuals</strong>: The spread of the residuals should be relatively constant across the range of predicted values. In other words, the variability of the residuals should not systematically increase or decrease as the predicted values change. An equal spread of residuals indicates that the model's assumptions, such as constant variance, are met.</span></li>
+<li><span><strong>Residuals centered around zero</strong>: On average, the residuals should be centered around zero, indicating that the model is not systematically biased and does not consistently overestimate or underestimate the response variable.</span></li>
+<li><span><strong>No distinct patterns or outliers</strong>: The residual plot should not exhibit any distinct patterns, such as U-shaped or inverted U-shaped patterns, as these may suggest nonlinearity. Additionally, the plot should not have any prominent outliers that significantly deviate from the overall trend.</span></li>
+</ol>
+<h4>Conclusion</h4>
+<p>In this lesson, we've learned how to create a scatter plot, calculate and interpret a regression line, compute residuals, and analyze a residual plot to determine the appropriateness of a linear association. These tools are powerful for analyzing real-world data and making predictions. As you practice with different datasets, you'll become more skilled at identifying strong linear correlations and using them to make informed decisions.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What does it mean when data has a linear association, and how can you identify it?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2.</span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">&nbsp;How can you evaluate the effectiveness of a linear model in describing a real-world situation?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. What are residuals, and how can they be used to evaluate the strength of a correlation?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How can we use the line of best fit for a scatter plot to determine residuals?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">5. What do the terms "strength" and "direction" of a correlation mean in the context of scatter plots and lines of best fit?</span></p>
+<p>6. How can we interpret the strength and direction of a correlation in a real-world context?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.04e &middot; Plotting and Analyzing Residuals (HONORS ONLY)</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

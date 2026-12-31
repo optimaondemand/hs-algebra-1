@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.02d Solving Linear Functions</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Linear Equations &amp; Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.02d</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Linear Equations &amp; Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.02d</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Linear Functions</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Constraints:</strong> In mathematics, constraints are conditions or restrictions placed on the variables in an equation or a function. Constraints limit the possible values that the variables can take on. For example, in a real-world problem about the number of tickets sold for a concert, a constraint might be that the number of tickets cannot exceed the number of seats in the venue.</p>
+<p><strong>Coordinate Plane:</strong> A two-dimensional plane formed by the intersection of a vertical line (y-axis) and a horizontal line (x-axis). Points in the plane are described by ordered pairs of numbers \( (x, y) \) corresponding to the distances along the \( x \) and \( y \) axes respectively.</p>
+<p><strong>Domain:</strong> The set of all possible \( x \)-values (input values) of a function.</p>
+<p><strong>Function Notation:</strong> A way to name a function that is often used in mathematics. This notation defines the relationship between the input of a function (usually denoted as \( x \)) and the output of a function (often denoted as \( f(x) \)).</p>
+<p><strong>Inequality Notation:</strong> A way to represent a range of values that are greater than, less than, or between other values. For example, if a function is defined for all real numbers greater than or equal to 3, the domain in inequality notation would be \( x \geq 3 \).</p>
+<p><strong>Initial Value:</strong> A term used in mathematics to represent the starting point or the original value of a function, sequence, or equation at the beginning of its consideration. In the context of a function, especially in a real-world application, the initial value is the output value of the function when the input (often time) is at its starting value, typically zero.</p>
+<p><strong>Key Features:</strong> Important attributes or characteristics of a function or a graph, such as intercepts, rates of change, domain, and range.</p>
+<p><strong>Linear Equation:</strong> An equation describing a line in various forms that when graphed creates a straight line.</p>
+<p><strong>Linear Function:</strong> A linear function is a function that can be graphically represented as a straight line. Mathematically, it's an equation of the form \( y = mx + b \), where \( m \) is the slope (rate of change) and \( b \) is the \( y \)-intercept (the value of \( y \) when \( x \) equals zero). Linear functions have a constant rate of change and are characterized by the fact that for each unit change in the \( x \) variable, there is a constant change in the \( y \) variable. Some linear functions may be represented in function notation instead of \( y \).</p>
+<p><strong>Modeling:</strong> In mathematics, modeling is the process of representing a real-world situation with mathematical equations or functions to understand, analyze, or predict behavior. For example, you might use a linear function to model the growth of a plant over time or use a system of equations to model the cost and revenue for a business. Modeling is a crucial skill in applied mathematics as it allows you to translate real-world problems into a mathematical context where they can be solved and interpreted.</p>
+<p><strong>Point-Slope Form:</strong> The equation of a line in the form \( y - y_{1} = m(x - x_{1}) \), where \( m \) is the slope and \( (x_{1}, y_{1}) \) is a specific point on the line.</p>
+<p><strong>Range:</strong> The set of all possible \( y \)-values (output values) of a function.</p>
+<p><strong>Rate of Change:</strong> A ratio that compares the amount of change in a dependent variable to the amount of change in an independent variable. In a linear relationship, the rate of change is constant and is also the slope of the line.</p>
+<p><strong>Set-Builder Notation:</strong> A more formal way to describe the domain of a function by specifying a set of properties that its members must satisfy. For example, if a function is defined for all real numbers greater than or equal to 3, the domain would be written as \( \{ x \mid x \geq 3 \} \), which is read as "the set of all \( x \) such that \( x \) is greater than or equal to 3."</p>
+<p><strong>Slope:</strong> A measure of the steepness of a line, usually represented by the letter \( m \). For a non-vertical line, the slope is the ratio of the vertical change (rise) to the horizontal change (run) between any two points on the line.</p>
+<p><strong>Slope-Intercept Form:</strong> The equation of a line in the form \( y = mx + b \), where \( m \) is the slope and \( b \) is the \( y \)-intercept.</p>
+<p><strong>Standard Form:</strong> In the context of linear equations, standard form refers to \( Ax + By = C \), where \( A \), \( B \), and \( C \) are integers, and \( A \) and \( B \) are not both zero.</p>
+<p><strong>X-intercept:</strong> The point(s) where a graph intersects the \( x \)-axis. At these points, the \( y \)-value is zero.</p>
+<p><strong>Y-intercept:</strong> The point(s) where a graph intersects the \( y \)-axis. At these points, the \( x \)-value is zero.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will be exploring how to solve a linear function when given a value for one of its variables. We have been working with linear functions in two variables — learning how to graph them and write equations to represent the relationships they describe. A graph of a linear function represents all solutions for that function. Today we will look at how to use an equation or a graph to find specific solutions for a linear function representing a real-world situation.</p>
+<p>We have been working with real-world situations that represent a linear function, writing equations to represent those relationships, and creating graphs. We have been given information in various forms — tables, equations, written descriptions, or graphs. Now, let's explore how to find other specific points of interest within a relationship and interpret what those points mean in context.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc;  margin-top: 0;"><strong>Key Idea - Solving for \(x\) vs. Solving for \(y\)</strong></h4>
+<p>A linear equation in two variables has two kinds of solving situations:</p>
+<ul>
+<li><strong>Solve for \( y \)</strong><span>&nbsp;</span>when you are given a value for \( x \): substitute the \( x \)-value into the equation and simplify to find the output.</li>
+<li><strong>Solve for \( x \)</strong><span>&nbsp;</span>when you are given a value for \( y \): substitute the \( y \)-value into the equation and use inverse operations to isolate \( x \).</li>
+</ul>
+<p>In real-world problems, always pay attention to what each variable represents so you can interpret your answer in context with appropriate units.</p>
+</div>
+<h4>Example 1 — Filling a Pool: Writing the Equation, Solving for \( x \), and Finding Domain and Range</h4>
+<div class="practice-item">
+<div class="prob-header">The Situation</div>
+<div class="prob-body">
+<p>You just had a pool installed in your backyard and are trying to finish filling it up with water. Yesterday, 3,380 gallons of water were added to the pool. Today you would like to finish filling it up. Your garden hose adds 780 gallons of water per hour.</p>
+<ul>
+<li>Write an equation in two variables where \( y \) is the number of gallons of water in the pool and \( x \) is the number of hours spent filling the pool with water today.</li>
+<li>How long will it take to finish filling the pool if the pool can hold 14,850 gallons of water?</li>
+<li>Find the domain and range of this linear relationship in terms of the context.</li>
+</ul>
+</div>
+</div>
+<p><strong>Part A — Writing the Linear Equation</strong></p>
+<div class="worked-steps">
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p><strong>Step 1 — Identify the initial value and rate of change:</strong></p>
+<p class="indent">When we start filling the pool today, it already has 3,380 gallons from yesterday. This is our starting amount — the initial value, or \( b \) in the equation.</p>
+<p class="indent">The garden hose adds 780 gallons per hour. This is our rate of change, or slope \( m \).</p>
+<p><strong>Step 2 — Write the equation:</strong></p>
+<p class="indent">Substituting into \( y = mx + b \):</p>
+<p class="indent">\( y = 780x + 3380 \)</p>
+<p class="indent">We can also write this equation using function notation: &nbsp; \( f(x) = 780x + 3380 \)</p>
+<p class="indent"><em>Function notation is commonly used when modeling real-world situations with linear equations. Both forms are equivalent and acceptable.</em></p>
+</div>
+<div class="answer-box">
+<p><span style="color: #e62429;"><strong>Answer:</strong></span><span>&nbsp;</span>&nbsp;<span>&nbsp;</span><span class="sol">\( y = 780x + 3380 \)</span><span>&nbsp;</span>&nbsp; or &nbsp;<span>&nbsp;</span><span class="sol">\( f(x) = 780x + 3380 \)</span></p>
+</div>
+<p><strong><br>Part B — Solving for \( x \): How Long to Fill the Pool?</strong></p>
+<div class="worked-steps">
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p><strong>Step 1 — Set up the equation:</strong></p>
+<p class="indent">The pool can hold 14,850 gallons total. Since \( y \) represents the number of gallons in the pool, we substitute \( y = 14850 \) into our equation and solve for \( x \):</p>
+<p class="indent">\( 14850 = 780x + 3380 \)</p>
+<p><strong>Step 2 — Subtract the initial amount from both sides:</strong></p>
+<p class="indent">We are not starting with an empty pool, so we subtract the 3,380 gallons already in the pool to find how much water still needs to be added today:</p>
+<p class="indent">\( 14850 - 3380 = 780x \)</p>
+<p class="indent">\( 11470 = 780x \)</p>
+<p><strong>Step 3 — Divide both sides by the rate of change:</strong></p>
+<p class="indent">We divide the remaining gallons by the rate of 780 gallons per hour to find how many hours it will take:</p>
+<p class="indent">\( \dfrac{11470}{780} = \dfrac{780x}{780} \)</p>
+<p class="indent">\( x \approx 14.705... \)</p>
+<p class="indent">We round this to say it will take approximately<span>&nbsp;</span><span class="sol">15 hours</span><span>&nbsp;</span>to finish filling the pool. The exact value is \( 14\dfrac{55}{78} \) hours.</p>
+</div>
+<div class="answer-box">
+<p><span style="color: #e62429;"><strong>Answer:</strong></span><span>&nbsp;</span>&nbsp;<span>&nbsp;</span><span class="sol">\( x \approx 14.7 \) hours, or approximately 15 hours to finish filling the pool.</span></p>
+</div>
+<p><strong><br>Part C — Domain and Range in Context</strong></p>
+<div class="worked-steps">
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p><strong>Domain (possible \( x \)-values — hours of filling):</strong></p>
+<p class="indent">The domain represents all possible values for \( x \), which is the number of hours of adding water to the pool today. The values would start at 0 because we are not going back in time to yesterday — we are working from the moment we start adding water today. We also have a finite upper limit: we will stop filling the pool once it is full, which we found takes \( 14\dfrac{55}{78} \) hours.</p>
+<p class="indent"><span class="sol">Domain: \( 0 \leq x \leq 14\dfrac{55}{78} \)</span></p>
+<p><strong>Range (possible \( y \)-values — gallons in the pool):</strong></p>
+<p class="indent">The range represents all possible values for \( y \), which is the number of gallons of water in the pool. We are starting with 3,380 gallons already in the pool, and the maximum amount the pool can hold is 14,850 gallons.</p>
+<p class="indent"><span class="sol">Range: \( 3380 \leq y \leq 14850 \)</span></p>
+</div>
+<div class="answer-box">
+<p><span style="color: #e62429;"><strong>Answer — Domain:</strong></span><span>&nbsp;</span>&nbsp;<span>&nbsp;</span><span class="sol">\( 0 \leq x \leq 14\dfrac{55}{78} \)</span></p>
+<p><span style="color: #e62429;"><strong>Answer — Range:</strong>&nbsp;</span>&nbsp;<span>&nbsp;</span><span class="sol">\( 3380 \leq y \leq 14850 \)</span></p>
+</div>
+<div class="interp-box">
+<p><span style="color: #e62429;"><strong>Interpretation:</strong></span><span>&nbsp;</span>The domain tells us that the number of hours we spend filling the pool today ranges from 0 (just starting) up to about 14.7 hours (when the pool is completely full). The range tells us that the number of gallons in the pool starts at 3,380 (the amount already there from yesterday) and goes up to 14,850 (the pool's full capacity). Values outside these ranges would not make sense in context — we can't fill the pool for a negative number of hours, and we can't have more water in the pool than it can hold.</p>
+<h4><br><br>Example 2 — Sales Earnings: Writing the Equation, Solving for Both Variables, and Finding Domain and Range</h4>
+<div class="practice-item">
+<div class="prob-header">The Situation</div>
+<div class="prob-body">
+<p>Jacob recently started a job in sales at a tech store. His monthly income is made up of two parts: a base salary of $1,600 per month and a commission of $50 for each item he sells.</p>
+<ul>
+<li>Write a linear equation that represents Jacob's monthly earnings. Let \( x \) be the number of items he sells and \( y \) be his total earnings for the month.</li>
+<li>If Jacob sells 30 items in a month, how much will he earn in total?</li>
+<li>What is the minimum number of items Jacob needs to sell in order to earn at least $3,700 in a month?</li>
+<li>What is the domain and range for the linear relationship?</li>
+</ul>
+</div>
+</div>
+<p><strong>Part A — Writing the Linear Equation</strong></p>
+<div class="worked-steps">
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p><strong>Step 1 — Identify the initial value and rate of change:</strong></p>
+<p class="indent">Jacob earns $1,600 every month regardless of how many items he sells. This is his guaranteed base salary — the starting value, or \( b \) in the equation.</p>
+<p class="indent">He earns an additional $50 for each item he sells. This is the rate of change, or slope \( m \).</p>
+<p><strong>Step 2 — Write the equation:</strong></p>
+<p class="indent">\( y = 1600 + 50x \) &nbsp; or equivalently &nbsp; \( y = 50x + 1600 \)</p>
+</div>
+<div class="answer-box">
+<p><span style="color: #e62429;"><strong>Answer:</strong></span><span>&nbsp;</span>&nbsp;<span>&nbsp;</span><span class="sol">\( y = 50x + 1600 \)</span></p>
+</div>
+<p><strong><br>Part B — Solving for \( y \): Total Earnings for 30 Items Sold</strong></p>
+<div class="worked-steps">
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p><strong>Step 1 — Substitute the known \( x \)-value:</strong></p>
+<p class="indent">Since \( x \) represents the number of items sold, we substitute \( x = 30 \) into the equation:</p>
+<p class="indent">\( y = 50(30) + 1600 \)</p>
+<p><strong>Step 2 — Simplify:</strong></p>
+<p class="indent">\( y = 1500 + 1600 \)</p>
+<p class="indent">\( y = 3100 \)</p>
+</div>
+<div class="answer-box">
+<p><span style="color: #e62429;"><strong>Answer:</strong>&nbsp;</span>&nbsp;<span>&nbsp;</span><span class="sol">If Jacob sells 30 items, he will earn a total of $3,100 that month.</span></p>
+</div>
+<p><strong><br>Part C — Solving for \( x \): Minimum Items to Earn \$3,700</strong></p>
+<div class="worked-steps">
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p><strong>Step 1 — Set up the equation:</strong></p>
+<p class="indent">Since $3,700 represents the total amount Jacob wants to earn, that is the \( y \)-value. We substitute \( y = 3700 \) and solve for \( x \):</p>
+<p class="indent">\( 3700 = 50x + 1600 \)</p>
+<p><strong>Step 2 — Subtract the base salary from both sides:</strong></p>
+<p class="indent">\( 3700 - 1600 = 50x \)</p>
+<p class="indent">\( 2100 = 50x \)</p>
+<p class="indent">This tells us that $2,100 is the amount Jacob needs to earn from his $50-per-item commission.</p>
+<p><strong>Step 3 — Divide both sides by 50:</strong></p>
+<p class="indent">\( \dfrac{2100}{50} = \dfrac{50x}{50} \)</p>
+<p class="indent">\( 42 = x \)</p>
+</div>
+<div class="answer-box">
+<p><span style="color: #e62429;"><strong>Answer:</strong></span><span>&nbsp;</span>&nbsp;<span>&nbsp;</span><span class="sol">Jacob needs to sell at least 42 items to earn a total of $3,700 in a month.</span></p>
+</div>
+<p><strong><br>Part D — Domain and Range in Context</strong></p>
+<div class="worked-steps">
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p><strong>Domain (possible \( x \)-values — items sold):</strong></p>
+<p class="indent">The domain represents all possible values for \( x \), the number of items sold each month. Selling a negative number of items is not possible, so the domain starts at 0. Technically, there should be a maximum number of items you could physically sell, but there are too many unknown variables — how many items are in the store, how many hours you work, how much inventory the company has — so we cannot define a precise upper limit. For this reason, we will define the upper end as unbounded.</p>
+<p class="indent"><span class="sol">Domain: \( 0 \leq x &lt; \infty \)</span></p>
+<p class="indent"><em>Note: The first inequality is "greater than or equal to" since Jacob could sell zero items that month and still earn his base salary.</em></p>
+<p><strong>Range (possible \( y \)-values — total monthly earnings):</strong></p>
+<p class="indent">The range represents all possible values for \( y \), Jacob's total monthly earnings. Since he always earns his base salary of $1,600 even if he sells nothing, the range starts at $1,600. The upper end of the range is also technically unknown for the same reasons as the domain — several variables affect the maximum possible earnings — so we define it as unbounded as well.</p>
+<p class="indent"><span class="sol">Range: \( 1600 \leq y &lt; \infty \)</span></p>
+<p class="indent"><em>Note: For both the domain and range, the first inequality is "greater than or equal to" since Jacob could sell no items and only earn his base salary.</em></p>
+</div>
+<div class="answer-box">
+<p><span style="color: #e62429;"><strong>Answer — Domain:</strong></span><span>&nbsp;</span>&nbsp;<span>&nbsp;</span><span class="sol">\( 0 \leq x &lt; \infty \)</span></p>
+<p><span style="color: #e62429;"><strong>Answer — Range:</strong></span><span>&nbsp;</span>&nbsp;<span>&nbsp;</span><span class="sol">\( 1600 \leq y &lt; \infty \)</span></p>
+</div>
+<div class="interp-box">
+<p><span style="color: #e62429;"><strong>Interpretation:</strong></span><span>&nbsp;</span>The domain tells us that Jacob can sell any whole number of items from 0 on up — there is no realistic upper cap we can define from the given information. The range tells us that his earnings will always be at least \$1,600 (his base salary) and can grow without a defined upper limit as he sells more items. Unlike the pool example, where both the domain and range were bounded by the physical constraints of the situation, Jacob's earnings have only a lower bound defined by his guaranteed base salary.</p>
+</div>
+<h4><br><br><strong>Conclusion</strong></h4>
+<p>Linear functions are powerful tools for modeling real-world situations. Once you write an equation to represent a situation, you can use it to make predictions — solving for \( y \) when you know the input, or solving for \( x \) when you know the desired output. In Example 1, we solved for \( x \) to find how many hours it would take to fill a pool to a specific capacity. In Example 2, we solved for both \( y \) (total earnings for a known number of sales) and \( x \) (number of sales needed to reach a target income).</p>
+<p>Understanding the domain and range in context is just as important as finding the equation. The domain and range tell you the realistic boundaries of the situation — what input and output values actually make sense given the real-world constraints. A domain or range that works mathematically might not make sense in context, so always interpret your answers with the situation in mind. There are many real-world scenarios that can be represented by linear equations, and the skills you practiced today — writing, solving, and interpreting — apply to all of them.</p>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTION</div>
+    <p>1. How can a linear equation be used to describe the relationship between two quantities in a real-world context?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. Why is it important to understand how to create equations that model real-world situations?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How can real-world problems be modeled using linear functions in various forms including point-slope, slope-intercept, and standard form?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How can we determine the constraints of a real-world problem modeled by a linear function and interpret them in terms of the context?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">5. </span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">How can we use different forms of linear functions to solve problems, and what are the advantages and disadvantages of each form?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">6. How can we apply the concept of linear functions to everyday life and career-related scenarios?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.02d &middot; Solving Linear Functions</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

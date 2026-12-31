@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.01b Solving Systems by Substitution</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Systems of Linear Equations &amp; Inequalities</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.01b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Systems of Linear Equations &amp; Inequalities</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.01b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Systems by Substitution</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Consistent system: </strong>A system of equations that has solution(s). The equations are satisfied simultaneously, that is, they share point(s). There are two types of consistent systems, independent and dependent. See "Dependent system" and "Independent system" below.</p>
+<p><strong>Dependent system: </strong>A system of equations that has infinitely many solutions. The equations are equivalent or represent the same line(s).</p>
+<p><strong>Equivalent equations: </strong>Equations that have the same solution(s).</p>
+<p><strong>Extraneous solution: </strong>A solution obtained during the solving process that does not satisfy the original equation(s) or system.</p>
+<p><strong>Graph: </strong>A visual representation of data or mathematical equations on a coordinate plane, where each point represents a solution or data point.</p>
+<p><strong>Inconsistent system: </strong>A system of equations that has no solution. The equations are not satisfied simultaneously. A system composed of parallel lines is inconsistent since the lines never intersect.</p>
+<p><strong>Independent system: </strong>A system of equations that has a unique solution. The equations represent distinct lines that intersect at a single point.</p>
+<p><strong>Intercept: </strong>The point(s) at which a line intersects the x-axis (x-intercept) or y-axis (y-intercept) on a coordinate plane.</p>
+<p><strong>Linear equation: </strong>An equation in which the variables are only raised to the power of 1.</p>
+<p><strong>Modeling: </strong>The process of representing real-world situations using mathematical equations or systems of equations to analyze and solve problems.</p>
+<p><strong>Point of intersection: </strong>The coordinates of the point where two or more graphs or lines intersect on a coordinate plane. It represents the common solution to the equations or systems involved.</p>
+<p><strong>Slope: </strong>The measure of the steepness or inclination of a line on a coordinate plane. It represents the rate of change between two points on the line.</p>
+<p><strong>Solution: </strong>The values of the variables that satisfy all the equations in a system, making the equations true when the variables are substituted into them.<br>Substitution: A method of solving a system of equations by replacing one variable with an expression involving the other variable(s) in one of the equations.</p>
+<p><strong>System of equations: </strong>A set of two or more equations that are considered together. The variables in the equations represent the same quantities, and the solutions satisfy all the equations simultaneously.</p>
+<p><strong>Variable: </strong>A symbol that represents an unknown quantity or a quantity that can vary in a mathematical equation or expression.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>A system of equations is a set of two or more equations with the same variables. One method to solve a system of equations is <strong>substitution</strong>. In this method, you solve one equation for one variable, then substitute that expression into the other equation to find the value of the remaining variable. This method works well when one equation is already solved for a variable or can be easily solved. In the previous lesson, we solved systems of linear equations by graphing the relevant equations and observing where (if anywhere) the lines representing the equations intersect. In this lesson, we will explore solving systems of linear equations by substitution (also called "the substitution method").</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4 style="color: #1565c0;"><strong>Steps to Solve a System by Substitution</strong></h4>
+<ol>
+<li>
+<p><strong>Solve one equation for one variable</strong>: Choose one of the equations and solve for one variable in terms of the other.</p>
+</li>
+<li>
+<p><strong>Substitute the expression into the other equation</strong>: Replace the variable you solved for in the second equation with the expression from step 1.</p>
+</li>
+<li>
+<p><strong>Solve for the remaining variable</strong>: Now you have an equation with only one variable. Solve it.</p>
+</li>
+<li>
+<p><strong>Substitute back to find the other variable</strong>: Once you have the value of one variable, substitute it into the expression from step 1 to find the value of the other variable.</p>
+</li>
+<li>
+<p><strong>Write the solution as an ordered pair</strong>: The solution to the system will be written as <img class="equation_image" title="(x,y)" src="https://optimadomi.instructure.com/equation_images/(x%252Cy)?scale=1" alt="LaTeX: (x,y)" data-equation-content="(x,y)" data-ignore-a11y-check="" loading="lazy">, representing the point where the two lines intersect.</p>
+</li>
+</ol>
+<p>The lesson here is that it is impossible to solve for one unknown when there is one (or more!) other unknowns. The beauty of the substitution method is that it lets you narrow down to one unknown—one variable—at a time as you work towards a solution to the system.</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M05L01bVIDLesson" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-5-videos/MAT09M05L01bVIDLesson.mp4">Your browser cannot play this video.</video></p>
+</div>
+<div style="border: 2px solid #9c27b0; border-radius: 8px; padding: 18px; background-color: #f3e5f5;">
+<h4><span style="color: #843fa1;"><strong>The Substitution Method</strong></span></h4>
+<p>A system of linear equations consists of two or more equations with the same variables. For example:</p>
+<p><img class="equation_image" title="\displaystyle \begin{cases}
+2x+y=7\\
+3x-2y=4
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cdisplaystyle%2520%255Cbegin%257Bcases%257D%250A2x%252By%253D7%255C%255C%250A3x-2y%253D4%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \displaystyle \begin{cases}
+2x+y=7\\
+3x-2y=4
+\end{cases}" data-equation-content="\displaystyle \begin{cases}
+2x+y=7\\
+3x-2y=4
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Solutions to systems of linear equations are the point(s), if any, that are in common to all equations in the system. If the equations in the system intersect at exactly one point, there is exactly one solution. We call such systems "consistent, independent." Systems with equations that perfectly overlap—share a slope and an initial value—share all their points in common. As such, these systems—called "consistent, dependent"—have infinitely many solutions (one for each of the infinite ordered pairs that make the equation(s) of the system true). Systems with equations that share the same slope but have different initial values are systems with equations representing (merely) parallel lines. Given that parallel lines never intersect, the equations share no points in common. That is to say, the system is inconsistent and there are no solutions, no points of intersection.</p>
+<p>But you know all of that. Here is what you might not already know.</p>
+</div>
+<h4><span style="color: #843fa1;"><strong><br>Substitution Method When There Is One Solution</strong></span></h4>
+<p>Let's go through the steps to solve a system of linear equations by substitution. Consider the following system.</p>
+<h4><span style="color: #e67e23;">Example</span></h4>
+<p>Find the solution to the system.</p>
+<p><img class="equation_image" title="\displaystyle \begin{cases}
+3x+y=4\\
+y=7-2x
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cdisplaystyle%2520%255Cbegin%257Bcases%257D%250A3x%252By%253D4%255C%255C%250Ay%253D7-2x%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \displaystyle \begin{cases}
+3x+y=4\\
+y=7-2x
+\end{cases}" data-equation-content="\displaystyle \begin{cases}
+3x+y=4\\
+y=7-2x
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Step 1: Choose an Equation and Solve for One Variable. Select one of the equations in the system and solve it for either <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> or <img class="equation_image" title="y" src="https://optimadomi.instructure.com/equation_images/y?scale=1" alt="LaTeX: y" data-equation-content="y" data-ignore-a11y-check="" loading="lazy">. Since the second equation is already solved for <img class="equation_image" style="font-size: 1rem;" title="y" src="https://optimadomi.instructure.com/equation_images/y?scale=1" alt="LaTeX: y" data-equation-content="y" data-ignore-a11y-check="" loading="lazy"><span style="font-size: 1rem;">, we are done with the first step.</span></li>
+<li>Step 2: Substitute the Expression into the Other Equation. Now that we have one variable simplified to a particular expression, substitute the expression we found for y, which is <img class="equation_image" title="7-2x" src="https://optimadomi.instructure.com/equation_images/7-2x?scale=1" alt="LaTeX: 7-2x" data-equation-content="7-2x" data-ignore-a11y-check="" loading="lazy"> into the other equation everywhere we see a 'y': this makes <img class="equation_image" title="3x + (7 -2x) = 4" src="https://optimadomi.instructure.com/equation_images/3x%2520%252B%2520(7%2520-2x)%2520%253D%25204?scale=1" alt="LaTeX: 3x + (7 -2x) = 4" data-equation-content="3x + (7 -2x) = 4" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Step 3: Solve the Single-Variable Equation. Notice that after the first two steps, we have essentially boiled the system down to one unknown. We cannot solve for determinate values when there are two unknowns, but we can when there is only one! So, let us solve the equation obtained from Step 2 for <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">:
+<ul>
+<li><img class="equation_image" title="3x + (7 -2x) = 4" src="https://optimadomi.instructure.com/equation_images/3x%2520%252B%2520(7%2520-2x)%2520%253D%25204?scale=1" alt="LaTeX: 3x + (7 -2x) = 4" data-equation-content="3x + (7 -2x) = 4" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="x + 7 = 4" src="https://optimadomi.instructure.com/equation_images/x%2520%252B%25207%2520%253D%25204?scale=1" alt="LaTeX: x + 7 = 4" data-equation-content="x + 7 = 4" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="x = -3" src="https://optimadomi.instructure.com/equation_images/x%2520%253D%2520-3?scale=1" alt="LaTeX: x = -3" data-equation-content="x = -3" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Step 4: Find the Value of the Other Variable. After the first three steps, we have a definitive value for <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">. To find the value of <img class="equation_image" title="y" src="https://optimadomi.instructure.com/equation_images/y?scale=1" alt="LaTeX: y" data-equation-content="y" data-ignore-a11y-check="" loading="lazy">, substitute the value of <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> back into the expression we found for <img class="equation_image" title="y" src="https://optimadomi.instructure.com/equation_images/y?scale=1" alt="LaTeX: y" data-equation-content="y" data-ignore-a11y-check="" loading="lazy"> in Step 1: <img class="equation_image" title="y = 7-2(-3) = 7 + 6 = 13" src="https://optimadomi.instructure.com/equation_images/y%2520%253D%25207-2(-3)%2520%253D%25207%2520%252B%25206%2520%253D%252013?scale=1" alt="LaTeX: y = 7-2(-3) = 7 + 6 = 13" data-equation-content="y = 7-2(-3) = 7 + 6 = 13" data-ignore-a11y-check="" loading="lazy">.</li>
+</ul>
+<p><strong><span style="color: #e03e2d;">Answer: </span></strong>So the solution to the given system of linear equations is <img class="equation_image" title="(-3, 13)" src="https://optimadomi.instructure.com/equation_images/(-3%252C%252013)?scale=1" alt="LaTeX: (-3, 13)" data-equation-content="(-3, 13)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><br>We can confirm this in one of two ways. We can substitute these x- and y-values in for x and y in each of the equations of the system. If each resulting statement is true, the ordered pair is the solution:</p>
+<p><img class="equation_image" title="\displaystyle \begin{cases}
+3(-3)+13=-9+13=4\;(\textcolor{green}{True})\\
+13=7-2(-3)=7+6=13\;(\textcolor{green}{True})
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cdisplaystyle%2520%255Cbegin%257Bcases%257D%250A3(-3)%252B13%253D-9%252B13%253D4%255C%253B(%255Ctextcolor%257Bgreen%257D%257BTrue%257D)%255C%255C%250A13%253D7-2(-3)%253D7%252B6%253D13%255C%253B(%255Ctextcolor%257Bgreen%257D%257BTrue%257D)%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \displaystyle \begin{cases}
+3(-3)+13=-9+13=4\;(\textcolor{green}{True})\\
+13=7-2(-3)=7+6=13\;(\textcolor{green}{True})
+\end{cases}" data-equation-content="\displaystyle \begin{cases}
+3(-3)+13=-9+13=4\;(\textcolor{green}{True})\\
+13=7-2(-3)=7+6=13\;(\textcolor{green}{True})
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>The other way we might confirm the solution is graphically. Upon graphing this system's linear equations, we see that the lines intersect at the coordinate <img class="equation_image" title="(-3,13)" src="https://optimadomi.instructure.com/equation_images/(-3%252C13)?scale=1" alt="LaTeX: (-3,13)" data-equation-content="(-3,13)" data-ignore-a11y-check="" loading="lazy">.</p>
+<h4><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/c9bx5ngsjb?embed" width="600" height="600" loading="lazy"></iframe></h4>
+<h4><br><br><span style="color: #e67e23;">Example 1</span></h4>
+<p>Solve the system.</p>
+<p><img class="equation_image" title="\displaystyle \begin{cases}
+y=2x+3\\
+3x+y=9
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cdisplaystyle%2520%255Cbegin%257Bcases%257D%250Ay%253D2x%252B3%255C%255C%250A3x%252By%253D9%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \displaystyle \begin{cases}
+y=2x+3\\
+3x+y=9
+\end{cases}" data-equation-content="\displaystyle \begin{cases}
+y=2x+3\\
+3x+y=9
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Since the first equation is solved for <img class="equation_image" title="y" src="https://optimadomi.instructure.com/equation_images/y?scale=1" alt="LaTeX: y" data-equation-content="y" data-ignore-a11y-check="" loading="lazy">, we can substitute what it equals in for <img class="equation_image" title="y" src="https://optimadomi.instructure.com/equation_images/y?scale=1" alt="LaTeX: y" data-equation-content="y" data-ignore-a11y-check="" loading="lazy"> into the second equation.
+<ul>
+<li><img class="equation_image" title="3x+(2x+3)=9" src="https://optimadomi.instructure.com/equation_images/3x%252B(2x%252B3)%253D9?scale=1" alt="LaTeX: 3x+(2x+3)=9" data-equation-content="3x+(2x+3)=9" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Now, we can simplify by combining like terms and isolating <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">.
+<ul>
+<li><img class="equation_image" title="3x+(2x+3)=9" src="https://optimadomi.instructure.com/equation_images/3x%252B(2x%252B3)%253D9?scale=1" alt="LaTeX: 3x+(2x+3)=9" data-equation-content="3x+(2x+3)=9" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="5x+3-=9" src="https://optimadomi.instructure.com/equation_images/5x%252B3-%253D9?scale=1" alt="LaTeX: 5x+3-=9" data-equation-content="5x+3-=9" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="5x+3-3=9-3" src="https://optimadomi.instructure.com/equation_images/5x%252B3-3%253D9-3?scale=1" alt="LaTeX: 5x+3-3=9-3" data-equation-content="5x+3-3=9-3" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="5x=6" src="https://optimadomi.instructure.com/equation_images/5x%253D6?scale=1" alt="LaTeX: 5x=6" data-equation-content="5x=6" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="\frac{5x}{5}={6}{5}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B5x%257D%257B5%257D%253D%257B6%257D%257B5%257D?scale=1" alt="LaTeX: \frac{5x}{5}={6}{5}" data-equation-content="\frac{5x}{5}={6}{5}" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="x=\frac{6}{5}=1.2" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B6%257D%257B5%257D%253D1.2?scale=1" alt="LaTeX: x=\frac{6}{5}=1.2" data-equation-content="x=\frac{6}{5}=1.2" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Last, we substitute the value of <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> back into one of the original equations to solve for <img class="equation_image" title="y" src="https://optimadomi.instructure.com/equation_images/y?scale=1" alt="LaTeX: y" data-equation-content="y" data-ignore-a11y-check="" loading="lazy">. In this instance, the first equation will be the easiest.
+<ul>
+<li><img class="equation_image" title="y=2x+3" src="https://optimadomi.instructure.com/equation_images/y%253D2x%252B3?scale=1" alt="LaTeX: y=2x+3" data-equation-content="y=2x+3" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="y=2(1.2)+3" src="https://optimadomi.instructure.com/equation_images/y%253D2(1.2)%252B3?scale=1" alt="LaTeX: y=2(1.2)+3" data-equation-content="y=2(1.2)+3" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="y=2.4+3" src="https://optimadomi.instructure.com/equation_images/y%253D2.4%252B3?scale=1" alt="LaTeX: y=2.4+3" data-equation-content="y=2.4+3" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="y=5.4" src="https://optimadomi.instructure.com/equation_images/y%253D5.4?scale=1" alt="LaTeX: y=5.4" data-equation-content="y=5.4" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Now that we know the value of <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="y" src="https://optimadomi.instructure.com/equation_images/y?scale=1" alt="LaTeX: y" data-equation-content="y" data-ignore-a11y-check="" loading="lazy">, we can write our solution as an ordered pair representing the point of intersection.</li>
+</ul>
+<p><span style="color: #ba372a;"><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="(1.2,5.4)" src="https://optimadomi.instructure.com/equation_images/(1.2%252C5.4)?scale=1" alt="LaTeX: (1.2,5.4)" data-equation-content="(1.2,5.4)" data-ignore-a11y-check="" loading="lazy"></span></p>
+<h4><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p>Apply the substitution method to the following real-world problem.</p>
+<p>A school is selling tickets for a drama performance. The total sales of adult tickets and student tickets amount to $350. The school sold 50 tickets in total. The price of an adult ticket is $10, and the price of a student ticket is $5. How many adult tickets and student tickets were sold?</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>Before we can really begin, set up the system by determining the relevant equations based on this written description.</p>
+<p>Let x be the number of adult tickets sold and y be the number of student tickets sold. So, Equation 1: <img class="equation_image" title="x+y=50" src="https://optimadomi.instructure.com/equation_images/x%252By%253D50?scale=1" alt="LaTeX: x+y=50" data-equation-content="x+y=50" data-ignore-a11y-check="" loading="lazy"> (Total tickets sold). Equation 2: <img class="equation_image" title="10x+5y=350" src="https://optimadomi.instructure.com/equation_images/10x%252B5y%253D350?scale=1" alt="LaTeX: 10x+5y=350" data-equation-content="10x+5y=350" data-ignore-a11y-check="" loading="lazy"> (Total sales).</p>
+<p><img class="equation_image" title="\displaystyle\begin{cases}
+x+y=50\\
+10x+5y=350
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cdisplaystyle%255Cbegin%257Bcases%257D%250Ax%252By%253D50%255C%255C%250A10x%252B5y%253D350%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \displaystyle\begin{cases}
+x+y=50\\
+10x+5y=350
+\end{cases}" data-equation-content="\displaystyle\begin{cases}
+x+y=50\\
+10x+5y=350
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Now, going through the steps as listed above:</p>
+<p>Step 1: Solve one equation for a single variable. We will use the first equation to determine that <img class="equation_image" title="y=50-x" src="https://optimadomi.instructure.com/equation_images/y%253D50-x?scale=1" alt="LaTeX: y=50-x" data-equation-content="y=50-x" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>Step 2: Substitute the expression for <img class="equation_image" title="y" src="https://optimadomi.instructure.com/equation_images/y?scale=1" alt="LaTeX: y" data-equation-content="y" data-ignore-a11y-check="" loading="lazy"> into the other equation: <img class="equation_image" title="10x+5(50-x)=350" src="https://optimadomi.instructure.com/equation_images/10x%252B5(50-x)%253D350?scale=1" alt="LaTeX: 10x+5(50-x)=350" data-equation-content="10x+5(50-x)=350" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>Step 3: Solve for the remaining variable:<br><img class="equation_image" title="10x+5(50-x)=350" src="https://optimadomi.instructure.com/equation_images/10x%252B5(50-x)%253D350?scale=1" alt="LaTeX: 10x+5(50-x)=350" data-equation-content="10x+5(50-x)=350" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="10x+250-5x=350" src="https://optimadomi.instructure.com/equation_images/10x%252B250-5x%253D350?scale=1" alt="LaTeX: 10x+250-5x=350" data-equation-content="10x+250-5x=350" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="5x+250=350" src="https://optimadomi.instructure.com/equation_images/5x%252B250%253D350?scale=1" alt="LaTeX: 5x+250=350" data-equation-content="5x+250=350" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="5x+250-250=350-250" src="https://optimadomi.instructure.com/equation_images/5x%252B250-250%253D350-250?scale=1" alt="LaTeX: 5x+250-250=350-250" data-equation-content="5x+250-250=350-250" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="5x=100" src="https://optimadomi.instructure.com/equation_images/5x%253D100?scale=1" alt="LaTeX: 5x=100" data-equation-content="5x=100" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="x=\frac{100}{5}=20" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B100%257D%257B5%257D%253D20?scale=1" alt="LaTeX: x=\frac{100}{5}=20" data-equation-content="x=\frac{100}{5}=20" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 4: Using the now-determined variable, find the value of the remaining variable using the equation in Step 1: <img class="equation_image" title="y=50-20=30" src="https://optimadomi.instructure.com/equation_images/y%253D50-20%253D30?scale=1" alt="LaTeX: y=50-20=30" data-equation-content="y=50-20=30" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> Therefore, the school sold 20 adult tickets and 30 student tickets.</p>
+<p>We can confirm this solution by graphing the two equations, like so:</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/h8f3238nxq?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p><br><br></p>
+<div style="border: 2px solid #9c27b0; border-radius: 8px; padding: 18px; background-color: #f3e5f5;">
+<h4><strong><span style="color: #843fa1;">Substitution Method When There Is Not A Single Solution</span></strong></h4>
+<p>Now that you know how to use the substitution method to solve systems of linear equations in cases where there is a single solution, let us see what happens when we use the substitution method for systems when there are infinitely many solutions and when there are no solutions. You might be surprised at what results in each case.</p>
+<p><span style="color: #e67e23;"><em><strong>Consistent, Dependent Systems (Infinitely Many Solutions)</strong></em></span></p>
+<p>Solving a system of linear equations using the substitution method when the two equations represent identical lines has the result that the variables just ... in a word ... vanish. In this case, the system has infinitely many solutions, as the equations coincide, meaning all points on the line are solutions to the system. And so the result of the substitution method is a necessarily true statement.&nbsp;</p>
+</div>
+<p>Consider the following system of linear equations:</p>
+<h4><span style="color: #e67e23;">Example</span></h4>
+<p>Solve the system of linear equations.</p>
+<p><img class="equation_image" title="\displaystyle \begin{cases}
+2x+y=5\\
+4x+2y=10
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cdisplaystyle%2520%255Cbegin%257Bcases%257D%250A2x%252By%253D5%255C%255C%250A4x%252B2y%253D10%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \displaystyle \begin{cases}
+2x+y=5\\
+4x+2y=10
+\end{cases}" data-equation-content="\displaystyle \begin{cases}
+2x+y=5\\
+4x+2y=10
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>We already know that essentially identical equations constitute this system since I am demonstrating the substitution method in cases where there are infinitely many solutions. So we already know both equations represent the same line when simplified. The second equation is simply a multiple of the first equation. This implies that the two lines overlap, and every point on this line satisfies both equations. Therefore, the system has infinitely many solutions. But, okay, on to the steps so you see what it looks like if you did not recognize the system of consistent, dependent.</p>
+<ul>
+<li>Step 1: Solve One Equation for One Variable. To demonstrate the substitution method, we'll solve the first equation for <img class="equation_image" title="y" src="https://optimadomi.instructure.com/equation_images/y?scale=1" alt="LaTeX: y" data-equation-content="y" data-ignore-a11y-check="" loading="lazy">:
+<ul>
+<li><img class="equation_image" title="\begin{array}{rcl}
+  2x + y &amp;=&amp; 5 \\
+  -2x\phantom{ + y} &amp;&amp; -2x \\
+\hline
+  y &amp;=&amp; 5 - 2x
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Brcl%257D%250A%2520%25202x%2520%252B%2520y%2520%2526%253D%2526%25205%2520%255C%255C%250A%2520%2520-2x%255Cphantom%257B%2520%252B%2520y%257D%2520%2526%2526%2520-2x%2520%255C%255C%250A%255Chline%250A%2520%2520y%2520%2526%253D%2526%25205%2520-%25202x%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{rcl}
+  2x + y &amp;=&amp; 5 \\
+  -2x\phantom{ + y} &amp;&amp; -2x \\
+\hline
+  y &amp;=&amp; 5 - 2x
+\end{array}" data-equation-content="\begin{array}{rcl}
+  2x + y &amp;=&amp; 5 \\
+  -2x\phantom{ + y} &amp;&amp; -2x \\
+\hline
+  y &amp;=&amp; 5 - 2x
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Step 2: Substitute the Expression into the Other Equation. Now, substitute the expression we found for y, which is <img class="equation_image" title="5-2x" src="https://optimadomi.instructure.com/equation_images/5-2x?scale=1" alt="LaTeX: 5-2x" data-equation-content="5-2x" data-ignore-a11y-check="" loading="lazy">, into the second equation:
+<ul>
+<li><img class="equation_image" title="4x + 2(5-2x) = 10" src="https://optimadomi.instructure.com/equation_images/4x%2520%252B%25202(5-2x)%2520%253D%252010?scale=1" alt="LaTeX: 4x + 2(5-2x) = 10" data-equation-content="4x + 2(5-2x) = 10" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Step 3: Solve the Single-Variable Equation. Simplify and solve for <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">:
+<ul>
+<li><img class="equation_image" title="\begin{array}{r}
+4x+2(5-2x)=10 \\
+4x+10-4x=10 \\
+4x-4x+10=10 \\
+10=10\\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Br%257D%250A4x%252B2(5-2x)%253D10%2520%255C%255C%250A4x%252B10-4x%253D10%2520%255C%255C%250A4x-4x%252B10%253D10%2520%255C%255C%250A10%253D10%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{r}
+4x+2(5-2x)=10 \\
+4x+10-4x=10 \\
+4x-4x+10=10 \\
+10=10\\
+\end{array}" data-equation-content="\begin{array}{r}
+4x+2(5-2x)=10 \\
+4x+10-4x=10 \\
+4x-4x+10=10 \\
+10=10\\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p>Interesting. When solving for the variable <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">, it vanished. We are left with the statement 10 = 10 and no variable.</p>
+<p><span style="color: #e03e2d;"><strong>Answer: </strong></span>Infinitely Many, which is represented as <img class="equation_image" title="\infty" src="https://optimadomi.instructure.com/equation_images/%255Cinfty?scale=1" alt="LaTeX: \infty" data-equation-content="\infty" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><br>Of course, you can always check your result by graphing the equations and determining that the lines in fact perfectly overlap. Similarly, you can set x equal to any number, say, 0 for both equations and see if you get the same value for y in each case. Do that with another value for x, say, 1, and see if the y-values are again identical. If so, the equations represent identical lines.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/xlpadtoyvi?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p><br><br></p>
+<div style="border: 2px solid #9c27b0; border-radius: 8px; padding: 18px; background-color: #f3e5f5;">
+<p><span style="color: #e67e23;"><em><strong>Inconsistent Systems (No Solutions)</strong></em></span></p>
+<p>Conversely, when using the substitution method to solve a system of linear equations in which the lines are non-overlapping parallel lines—that is, when there are no solutions—the result will be a necessarily false statement (technical terms for such statements include "impossible" or "absurd").&nbsp;</p>
+</div>
+<p>For example, consider the following system and solve it using the substitution method:</p>
+<p><img class="equation_image" title="\displaystyle\begin{cases}
+y=2x+1\\
+y=2x
+\end{cases}" src="https://optimadomi.instructure.com/equation_images/%255Cdisplaystyle%255Cbegin%257Bcases%257D%250Ay%253D2x%252B1%255C%255C%250Ay%253D2x%250A%255Cend%257Bcases%257D?scale=1" alt="LaTeX: \displaystyle\begin{cases}
+y=2x+1\\
+y=2x
+\end{cases}" data-equation-content="\displaystyle\begin{cases}
+y=2x+1\\
+y=2x
+\end{cases}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Step 1 is done for us as both equations are already set to 'y = something'. (I am intentionally using equations that require no manipulation to solve for a single variable to expedite this example.)</li>
+<li>Step 2: Substitute the Solved-for Variable in the Second Equation. Since both equations are equal to y, we can set these equations equal to each other, that is <img class="equation_image" title="2x+1=y=2x" src="https://optimadomi.instructure.com/equation_images/2x%252B1%253Dy%253D2x?scale=1" alt="LaTeX: 2x+1=y=2x" data-equation-content="2x+1=y=2x" data-ignore-a11y-check="" loading="lazy">, so we can simplify that to <img class="equation_image" title="2x+1=2x" src="https://optimadomi.instructure.com/equation_images/2x%252B1%253D2x?scale=1" alt="LaTeX: 2x+1=2x" data-equation-content="2x+1=2x" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>You may already see where this is headed.</li>
+<li>Step 3: Find the Value of the Other Variable. Now, we manipulate the resulting equation to solve for the variable x:</li>
+<li><img class="equation_image" title="2x-2x+1=2x-2x" src="https://optimadomi.instructure.com/equation_images/2x-2x%252B1%253D2x-2x?scale=1" alt="LaTeX: 2x-2x+1=2x-2x" data-equation-content="2x-2x+1=2x-2x" data-ignore-a11y-check="" loading="lazy"><br><img class="equation_image" title="1=0" src="https://optimadomi.instructure.com/equation_images/1%253D0?scale=1" alt="LaTeX: 1=0" data-equation-content="1=0" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p><span style="color: #e03e2d;"><strong>Answer: </strong></span><span style="color: #34495e;">No solution, which is represented as <img class="equation_image" title="\emptyset" src="https://optimadomi.instructure.com/equation_images/%255Cemptyset?scale=1" alt="LaTeX: \emptyset" data-equation-content="\emptyset" data-ignore-a11y-check="" loading="lazy">.</span></p>
+<p><br>Also interesting. The variable once again vanished. However, rather than a necessarily true statement (as was the case when the system was constituted by multiple iterations of the same equation), this one is absurd. Since the equation <img class="equation_image" title="1=0" src="https://optimadomi.instructure.com/equation_images/1%253D0?scale=1" alt="LaTeX: 1=0" data-equation-content="1=0" data-ignore-a11y-check="" loading="lazy"> is never true, it means no value of x can be used in a solution for this system.</p>
+<p>Of course, you can always check your result by graphing the equations and determining that the lines are perfectly parallel. As such, they will never intersect, and so you can be certain there are no solutions. (I would advise against substituting various numbers in for x in both equations to see if you get identical y-values, as you can spend the life-age of the universe substituting in real values for x and will never evaluate identical values for y for the two equations.)</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/lcms7cspnq?embed" width="500" height="500" loading="lazy"></iframe></p>
+<h4><br><strong>Conclusion</strong></h4>
+<p>You've now learned how to solve systems of linear equations using the substitution method. Remember, the key is to isolate one variable in one of the equations and then substitute it into the other equation. Practice solving both mathematical and real-world problems to strengthen your understanding of this essential algebraic technique. Keep up the good work, and happy problem-solving!</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is the process of solving a system of equations by substitution?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How does substituting one equation into another help us find the solution?&nbsp;</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.01b &middot; Solving Systems by Substitution</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

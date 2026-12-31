@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2.03a Solving Two-Step Linear Inequalities</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 2</div>
+        <div style="font-size: 13px; color: #666;">One-Variable Equations &amp; Inequalities</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">2.03a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">One-Variable Equations &amp; Inequalities</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">2.03a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Two-Step Linear Inequalities</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Algebraic Representation of a Solution:</strong> The algebraic representation of a solution involves displaying the answer to an inequality problem in the form of an algebraic expression. For example, for the inequality x &gt; 5, any number greater than 5 is part of the algebraic solution.</p>
+<p><strong>"And" Situations:</strong> These situations occur when you have a compound inequality that requires both conditions to be met simultaneously. In other words, the solution is the intersection of both inequalities.</p>
+<p><strong>Compound Inequality:</strong> A compound inequality contains at least two inequalities that are separated by either "and" or "or". Examples include 1 &lt; x &lt; 3, or x &lt; 1 or x &gt; 3.</p>
+<p><strong>Graphical Representation of a Solution:</strong> This involves showing the solution to an inequality on a number line or coordinate grid.</p>
+<p><strong>Inequality Symbols:</strong> Symbols used in inequalities to represent relationships between expressions or values. The symbols are "&lt;" (less than), "&gt;" (greater than), "≤" (less than or equal to), and "≥" (greater than or equal to).</p>
+<p><strong>Intersection:</strong> The intersection of two sets is a set containing all elements common to both sets. In terms of inequalities, an intersection would represent the set of values that satisfy both conditions.</p>
+<p><strong>Like Terms:</strong> In algebra, like terms are terms that contain the same variables raised to the same power.</p>
+<p><strong>Linear Inequality:</strong> A linear inequality is like a linear equation, but instead of an equal sign, it uses inequality symbols. An example is 2x + 3 &gt; 7.</p>
+<p><strong>Number Line:</strong> A line in which each point is associated with a number. In the context of inequalities, solutions are often represented on a number line.</p>
+<p><strong>"Or" Situations:</strong> These situations occur when you have a compound inequality where only one of the conditions needs to be met. The solution is the union of the solutions to each inequality.</p>
+<p><strong>Solution:</strong> A solution to an inequality is a value or a range of values that make the inequality true when substituted into the inequality.</p>
+<p><strong>Union:</strong> The union of two sets is a set containing all elements that are in either set. In terms of inequalities, a union would represent all values that satisfy either one condition or the other (or both).</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore <strong data-start="188" data-end="211">linear inequalities</strong>, which are similar to linear equations but instead of an equals sign, they use inequality symbols such as <img class="equation_image" title="<,\; \leq,\; >,\; \geq" src="https://optimadomi.instructure.com/equation_images/%253C%252C%255C%253B%2520%255Cleq%252C%255C%253B%2520%253E%252C%255C%253B%2520%255Cgeq?scale=1" alt="LaTeX: <,\; \leq,\; >,\; \geq" data-equation-content="<,\; \leq,\; >,\; \geq" data-ignore-a11y-check="" loading="lazy">. Inequalities are used to show a range of possible values rather than just one specific solution. Learning how to solve and graph inequalities is important because they help represent real-world situations like budgets, limits, or conditions that must be met.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>What is a Linear Inequality in One Variable?</strong></h4>
+<p>A <strong data-start="662" data-end="699">linear inequality in one variable</strong> is an expression where the variable appears with an exponent of 1, just like in a linear equation.</p>
+<p>For example:</p>
+<p><img class="equation_image" title="2x+3<11" src="https://optimadomi.instructure.com/equation_images/2x%252B3%253C11?scale=1" alt="LaTeX: 2x+3<11" data-equation-content="2x+3<11" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Here, the variable <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> is being compared to a number using the “less than” symbol. Solving a linear inequality is very similar to solving a linear equation—you use inverse operations to isolate the variable. The main difference is that when you multiply or divide both sides by a <strong data-start="1118" data-end="1137">negative number</strong>, the <strong data-start="1143" data-end="1172">inequality sign must flip</strong>.</p>
+<h4 data-start="1182" data-end="1224"><strong><br>Solving a Two-Step Linear Inequality</strong></h4>
+<p data-start="1225" data-end="1257">Let’s look at this inequality: <img class="equation_image" title="3x-4<11" src="https://optimadomi.instructure.com/equation_images/3x-4%253C11?scale=1" alt="LaTeX: 3x-4<11" data-equation-content="3x-4<11" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1225" data-end="1257">Step 1: Add or subtract constants to both sides.</p>
+<ul>
+<li data-start="1225" data-end="1257">Add 4 to both sides</li>
+<li data-start="1225" data-end="1257"><img class="equation_image" title="\begin{array}
+&amp;3x-4<11 \\
+\quad\;+4\phantom{<}+4 \\
+\hline
+3x<15
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25263x-4%253C11%2520%255C%255C%250A%255Cquad%255C%253B%252B4%255Cphantom%257B%253C%257D%252B4%2520%255C%255C%250A%255Chline%250A3x%253C15%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;3x-4<11 \\
+\quad\;+4\phantom{<}+4 \\
+\hline
+3x<15
+\end{array}" data-equation-content="\begin{array}
+&amp;3x-4<11 \\
+\quad\;+4\phantom{<}+4 \\
+\hline
+3x<15
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>Step 2: Multiply or Divide by the number with the variable.</p>
+<ul>
+<li>Divide both sides by 3.</li>
+<li><img class="equation_image" title="\underline{3x}<\underline{15} \\
+3\quad\quad 3 \\
+x<5" src="https://optimadomi.instructure.com/equation_images/%255Cunderline%257B3x%257D%253C%255Cunderline%257B15%257D%2520%255C%255C%250A3%255Cquad%255Cquad%25203%2520%255C%255C%250Ax%253C5?scale=1" alt="LaTeX: \underline{3x}<\underline{15} \\
+3\quad\quad 3 \\
+x<5" data-equation-content="\underline{3x}<\underline{15} \\
+3\quad\quad 3 \\
+x<5" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p><strong data-start="1394" data-end="1407">Solution:</strong> Any number less than 5 will make the inequality true.</p>
+<h4 style="color: #007acc; margin-top: 0;"><strong><br>What the Solution Set Represents</strong></h4>
+<p data-start="1521" data-end="1802">The <strong data-start="1525" data-end="1541">solution set</strong> of a linear inequality is the group of all numbers that satisfy the inequality. For \(x&lt;5\), the solution set includes 4, 0, -10, and every number less than 5. Inequalities describe not just one solution but a whole <strong data-start="1780" data-end="1799">range of values</strong>.</p>
+</div>
+<h4><span style="color: #e59b10;">Example 1</span></h4>
+<p>Solve the linear inequality <img class="equation_image" title="7x-16\geq 47" src="https://optimadomi.instructure.com/equation_images/7x-16%255Cgeq%252047?scale=1" alt="LaTeX: 7x-16\geq 47" data-equation-content="7x-16\geq 47" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p style="padding-left: 40px;">We will begin by adding 16 to both sides of the inequality to isolate the x term.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\begin{array}
+&amp;7x-16\geq 47 \\
+\quad\;+16\phantom{\geq} +16 \\
+\hline
+7x \quad\quad \geq 63
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25267x-16%255Cgeq%252047%2520%255C%255C%250A%255Cquad%255C%253B%252B16%255Cphantom%257B%255Cgeq%257D%2520%252B16%2520%255C%255C%250A%255Chline%250A7x%2520%255Cquad%255Cquad%2520%255Cgeq%252063%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;7x-16\geq 47 \\
+\quad\;+16\phantom{\geq} +16 \\
+\hline
+7x \quad\quad \geq 63
+\end{array}" data-equation-content="\begin{array}
+&amp;7x-16\geq 47 \\
+\quad\;+16\phantom{\geq} +16 \\
+\hline
+7x \quad\quad \geq 63
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p style="padding-left: 40px;">Next, we will divide both sides of the inequality by 7 to isolate the variable x.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="7x\geq 63 \\
+\underline{7x} \geq \underline{63} \\
+7 \quad\quad 7 \\
+x\geq 9" src="https://optimadomi.instructure.com/equation_images/7x%255Cgeq%252063%2520%255C%255C%250A%255Cunderline%257B7x%257D%2520%255Cgeq%2520%255Cunderline%257B63%257D%2520%255C%255C%250A7%2520%255Cquad%255Cquad%25207%2520%255C%255C%250Ax%255Cgeq%25209?scale=1" alt="LaTeX: 7x\geq 63 \\
+\underline{7x} \geq \underline{63} \\
+7 \quad\quad 7 \\
+x\geq 9" data-equation-content="7x\geq 63 \\
+\underline{7x} \geq \underline{63} \\
+7 \quad\quad 7 \\
+x\geq 9" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> We find the solution to the inequality is <img class="equation_image" title="x\geq 9" src="https://optimadomi.instructure.com/equation_images/x%255Cgeq%25209?scale=1" alt="LaTeX: x\geq 9" data-equation-content="x\geq 9" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>This solution means any number equal to 9 or greater than 9 will create a true statement when substituted into the original inequality.</p>
+<div style="border: 3px solid #6B3FA0; background-color: #e8daf6; padding: 20px; border-radius: 8px;">
+<h4 style="color: #6b3fa0; margin-top: 0;"><strong>Graphing the Solution Set on a Number Line</strong></h4>
+<p data-start="1858" data-end="1922">To show the solution set on a number line, follow these rules:</p>
+<ul data-start="1924" data-end="2509">
+<li data-start="1924" data-end="2124">
+<p data-start="1926" data-end="2124"><strong data-start="1926" data-end="1948">Closed circle (●):</strong> Use a closed circle when the inequality is “less than or equal to” (<img class="equation_image" title="\leq" src="https://optimadomi.instructure.com/equation_images/%255Cleq?scale=1" alt="LaTeX: \leq" data-equation-content="\leq" data-ignore-a11y-check="" loading="lazy">) or “greater than or equal to” (<img class="equation_image" title="\geq" src="https://optimadomi.instructure.com/equation_images/%255Cgeq?scale=1" alt="LaTeX: \geq" data-equation-content="\geq" data-ignore-a11y-check="" loading="lazy">) because the number itself is included in the solution.</p>
+</li>
+<li data-start="2125" data-end="2284">
+<p data-start="2127" data-end="2284"><strong data-start="2127" data-end="2147">Open circle (○):</strong> Use an open circle when the inequality is “less than” (<img class="equation_image" title="<" src="https://optimadomi.instructure.com/equation_images/%253C?scale=1" alt="LaTeX: <" data-equation-content="<" data-ignore-a11y-check="" loading="lazy">) or “greater than” (<img class="equation_image" title=">" src="https://optimadomi.instructure.com/equation_images/%253E?scale=1" alt="LaTeX: >" data-equation-content=">" data-ignore-a11y-check="" loading="lazy">) because the number itself is <strong data-start="2265" data-end="2272">not</strong> included.</p>
+</li>
+<li data-start="2285" data-end="2509">
+<p data-start="2287" data-end="2311"><strong data-start="2287" data-end="2309">Shading direction:</strong></p>
+<ul data-start="2314" data-end="2509">
+<li data-start="2314" data-end="2408">
+<p data-start="2316" data-end="2408">If the inequality is “less than” (\(&lt;\) or \(\leq\)), shade to the <strong data-start="2383" data-end="2391">left</strong> of the circle.</p>
+</li>
+<li data-start="2411" data-end="2509">
+<p data-start="2413" data-end="2509">If the inequality is “greater than” (\(&gt;\) or \(\geq\)), shade to the <strong data-start="2483" data-end="2492">right</strong> of the circle.</p>
+</li>
+</ul>
+</li>
+</ul>
+<p data-start="2511" data-end="2625"><strong data-start="2511" data-end="2523">Example:</strong> For the solution <img class="equation_image" title="x\leq 5" src="https://optimadomi.instructure.com/equation_images/x%255Cleq%25205?scale=1" alt="LaTeX: x\leq 5" data-equation-content="x\leq 5" data-ignore-a11y-check="" loading="lazy">, place a <strong data-start="2565" data-end="2582">closed circle</strong> at 5 and shade the line to the <strong data-start="2614" data-end="2622">left</strong>.</p>
+<p data-start="2511" data-end="2625"><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M02L03aVIDSolvingTwoStepIneq" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-2-videos/MAT09M02L03aVIDSolvingTwoStepIneq.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><span style="color: #e59b10;">Example 1</span></h4>
+<p>Now that we have found the solution to the inequality <img class="equation_image" title="7x-16\geq 47" src="https://optimadomi.instructure.com/equation_images/7x-16%255Cgeq%252047?scale=1" alt="LaTeX: 7x-16\geq 47" data-equation-content="7x-16\geq 47" data-ignore-a11y-check="" loading="lazy"> as <img class="equation_image" title="x\geq 9" src="https://optimadomi.instructure.com/equation_images/x%255Cgeq%25209?scale=1" alt="LaTeX: x\geq 9" data-equation-content="x\geq 9" data-ignore-a11y-check="" loading="lazy">, let's create a graph to represent the solution.</p>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span></p>
+<ul>
+<li>We will start at 9 and use a closed circle since it is equal to.</li>
+<li>Then we will shade to the right since it is greater than or equal to.</li>
+<li><img style="font-size: 1rem;" src="https://optimaondemand.github.io/hs-algebra-1/media/XRecorder_Edited_17072023_103031.jpg" alt="XRecorder_Edited_17072023_103031.jpg" width="514" height="81" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/140048" data-api-returntype="File" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e59b10;"><br><br>Example 2</span></h4>
+<p>Solve the linear inequality <img class="equation_image" title="16<-3x+7" src="https://optimadomi.instructure.com/equation_images/16%253C-3x%252B7?scale=1" alt="LaTeX: 16<-3x+7" data-equation-content="16<-3x+7" data-ignore-a11y-check="" loading="lazy">. Graph the solution.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p style="padding-left: 40px;">We will begin by subtracting 7 from both sides of the inequality to isolate the x term.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\begin{array}
+&amp;16<-3x+7 \\
+-7\quad\quad\quad-7 \\
+\hline
+9<-3x
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%252616%253C-3x%252B7%2520%255C%255C%250A-7%255Cquad%255Cquad%255Cquad-7%2520%255C%255C%250A%255Chline%250A9%253C-3x%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;16<-3x+7 \\
+-7\quad\quad\quad-7 \\
+\hline
+9<-3x
+\end{array}" data-equation-content="\begin{array}
+&amp;16<-3x+7 \\
+-7\quad\quad\quad-7 \\
+\hline
+9<-3x
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p style="padding-left: 40px;">Next, we will divide both sides of the inequality by -3. Since we are dividing by -3, we will need to flip the inequality sign.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\;\;\;\underline{9}<\underline{-3x} \\
+-3\quad -3 \\
+-3>x \\
+or\\
+ x<-3" src="https://optimadomi.instructure.com/equation_images/%255C%253B%255C%253B%255C%253B%255Cunderline%257B9%257D%253C%255Cunderline%257B-3x%257D%2520%255C%255C%250A-3%255Cquad%2520-3%2520%255C%255C%250A-3%253Ex%2520%255C%255C%250Aor%255C%255C%250A%2520x%253C-3?scale=1" alt="LaTeX: \;\;\;\underline{9}<\underline{-3x} \\
+-3\quad -3 \\
+-3>x \\
+or\\
+ x<-3" data-equation-content="\;\;\;\underline{9}<\underline{-3x} \\
+-3\quad -3 \\
+-3>x \\
+or\\
+ x<-3" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> We find the solution to the inequality is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84YyMoDi6mll1hDhTPtKoCsTDsgAdRkBwB2fWLBYwAAAA%3D%3D" alt="negative 3 greater than x" loading="lazy">.</p>
+<p>We can flip the entire inequality so that the x is on the left to help understand the solution set and how to graph the inequality. The solution set can also be written as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3304tp8QayMkHc3ShrDw7YyArzw5IADXZAQCJBcuIYwAAAA%3D%3D" alt="x less than negative 3" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span></p>
+<p>This solution set does not include -3 and only includes values less than -3. When we graph the solution set, we will use an open circle to indicate excluded and shade to the left of -3 to indicate values less than -3.</p>
+<p style="padding-left: 40px;"><img src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L01aIMGInequalityGraph2.jpg" alt="MAT09M03L01aIMGInequalityGraph2.jpg" width="531" height="75" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/140049" data-api-returntype="File" loading="lazy"></p>
+<h4><br><br><span style="color: #e59b10;">Example 3</span></h4>
+<p>Solve the inequality <img class="equation_image" title="\frac{x-8}{2}>-5" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257Bx-8%257D%257B2%257D%253E-5?scale=1" alt="LaTeX: \frac{x-8}{2}>-5" data-equation-content="\frac{x-8}{2}>-5" data-ignore-a11y-check="" loading="lazy">. Graph the solution.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p style="padding-left: 40px;">We will begin by multiplying both sides by 2.</p>
+<p style="padding-left: 40px;">Notice that we are multiplying a -5 by 2, but we will not flip the inequality sign since we are not multiplying by a negative value on both sides.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="2\cdot \frac{x-8}{2}>-5\cdot 2 \\
+x-8>-10" src="https://optimadomi.instructure.com/equation_images/2%255Ccdot%2520%255Cfrac%257Bx-8%257D%257B2%257D%253E-5%255Ccdot%25202%2520%255C%255C%250Ax-8%253E-10?scale=1" alt="LaTeX: 2\cdot \frac{x-8}{2}>-5\cdot 2 \\
+x-8>-10" data-equation-content="2\cdot \frac{x-8}{2}>-5\cdot 2 \\
+x-8>-10" data-ignore-a11y-check="" loading="lazy"></p>
+<p style="padding-left: 40px;">Next, we will add 8 to both sides to isolate the variable x.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\begin{array}
+&amp;x-8>-10 \\
+\phantom{x}+8\phantom{>}+8 \\
+\hline
+x>-2
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x-8%253E-10%2520%255C%255C%250A%255Cphantom%257Bx%257D%252B8%255Cphantom%257B%253E%257D%252B8%2520%255C%255C%250A%255Chline%250Ax%253E-2%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x-8>-10 \\
+\phantom{x}+8\phantom{>}+8 \\
+\hline
+x>-2
+\end{array}" data-equation-content="\begin{array}
+&amp;x-8>-10 \\
+\phantom{x}+8\phantom{>}+8 \\
+\hline
+x>-2
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> We find that the solution to the inequality is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3304tvcQayMkHc3ShrDw7IyArzw5IADXZAQAQQ8sUYwAAAA%3D%3D" alt="x greater than negative 2" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span></p>
+<p>This means that -2 is excluded and the solution set is all values greater than -2 only. To graph this, we will again use an open circle to indicate it starts at -2, but -2 is excluded. Then we will shade to the right to indicate values greater than -2.</p>
+<p style="padding-left: 40px;"><img src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L01aIMGInequalityGraph3.jpg" alt="MAT09M03L01aIMGInequalityGraph3.jpg" width="530" height="80" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/140050" data-api-returntype="File" loading="lazy"></p>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>Linear inequalities are like equations, but instead of one answer, they represent a whole range of values that make the inequality true. By following the steps to isolate the variable and remembering to flip the inequality when multiplying or dividing by a negative number, you can solve them correctly. Graphing the solution on a number line makes it easy to see which values are part of the solution set.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is a two-step linear inequality, and how can you identify one in a mathematical or real-world problem?</p>
+<p>2. How can you solve a two-step linear inequality?</p>
+<p>3. How do you represent the solution of a two-step linear inequality both algebraically and graphically?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">2.03a &middot; Solving Two-Step Linear Inequalities</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

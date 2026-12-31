@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2.03c Interpreting Compound Inequalities and Their Graphs</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 2</div>
+        <div style="font-size: 13px; color: #666;">One-Variable Equations &amp; Inequalities</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">2.03c</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">One-Variable Equations &amp; Inequalities</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">2.03c</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Interpreting Compound Inequalities and Their Graphs</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Algebraic Representation of a Solution:</strong> The algebraic representation of a solution involves displaying the answer to an inequality problem in the form of an algebraic expression. For example, for the inequality x &gt; 5, any number greater than 5 is part of the algebraic solution.</p>
+<p><strong>"And" Situations:</strong> These situations occur when you have a compound inequality that requires both conditions to be met simultaneously. In other words, the solution is the intersection of both inequalities.</p>
+<p><strong>Compound Inequality:</strong> A compound inequality contains at least two inequalities that are separated by either "and" or "or". Examples include 1 &lt; x &lt; 3, or x &lt; 1 or x &gt; 3.</p>
+<p><strong>Graphical Representation of a Solution:</strong> This involves showing the solution to an inequality on a number line or coordinate grid.</p>
+<p><strong>Inequality Symbols:</strong> Symbols used in inequalities to represent relationships between expressions or values. The symbols are "&lt;" (less than), "&gt;" (greater than), "≤" (less than or equal to), and "≥" (greater than or equal to).</p>
+<p><strong>Intersection:</strong> The intersection of two sets is a set containing all elements common to both sets. In terms of inequalities, an intersection would represent the set of values that satisfy both conditions.</p>
+<p><strong>Like Terms:</strong> In algebra, like terms are terms that contain the same variables raised to the same power.</p>
+<p><strong>Linear Inequality:</strong> A linear inequality is like a linear equation, but it uses inequality symbols instead of an equal sign. An example is 2x + 3 &gt; 7.</p>
+<p><strong>Number Line:</strong> A line in which each point is associated with a number. In the context of inequalities, solutions are often represented on a number line.</p>
+<p><strong>"Or" Situations:</strong> These situations occur when you have a compound inequality where only one of the conditions needs to be met. The solution is the union of the solutions to each inequality.</p>
+<p><strong>Solution:</strong> A solution to an inequality is a value or a range of values that make the inequality true when substituted into the inequality.</p>
+<p><strong>Union:</strong> The union of two sets is a set containing all elements that are in either set. In terms of inequalities, a union would represent all values that satisfy either one condition or the other (or both).</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore <strong data-start="189" data-end="214">compound inequalities</strong>, which combine two separate inequalities into one statement. Compound inequalities are useful when you want to describe a range of numbers that satisfy more than one condition at the same time or at least one of two conditions. There are two main types of compound inequalities: <strong data-start="494" data-end="503">“and”</strong> and <strong data-start="508" data-end="517">“or.”</strong></p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>What Are Compound Inequalities?</strong></h4>
+<p data-start="564" data-end="681">A compound inequality is formed when two inequalities are joined together by either the word <strong data-start="657" data-end="666">“and”</strong> or <strong data-start="670" data-end="679">“or.”</strong></p>
+<ul data-start="683" data-end="883">
+<li data-start="683" data-end="784">
+<p data-start="685" data-end="784">An <strong data-start="688" data-end="697">“and”</strong> inequality means the solution must make <strong data-start="738" data-end="782">both inequalities true at the same time.</strong></p>
+</li>
+<li data-start="785" data-end="883">
+<p data-start="787" data-end="883">An <strong data-start="790" data-end="798">“or”</strong> inequality means the solution must make <strong data-start="839" data-end="881">at least one of the inequalities true.</strong></p>
+</li>
+</ul>
+</div>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Example of an "And" Inequality</strong></h4>
+<p>Consider</p>
+<p><img class="equation_image" title="2< x\leq7" src="https://optimadomi.instructure.com/equation_images/2%253C%2520x%255Cleq7?scale=1" alt="LaTeX: 2< x\leq7" data-equation-content="2< x\leq7" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="971" data-end="1140">This inequality means <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">&nbsp;is greater than 2 <strong data-start="1017" data-end="1024">and</strong> at the same time less than or equal to 7. The solution set is all numbers between 2 and 7, including 7 but not 2.</p>
+<p data-start="1142" data-end="1284"><strong data-start="1142" data-end="1155">Graphing:</strong> To graph this, place an <strong data-start="1180" data-end="1195">open circle</strong> at 2 and a <strong data-start="1207" data-end="1224">closed circle</strong> at 7. Then shade the number line between the two circles.</p>
+<p data-start="1142" data-end="1284"><img id="926046" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L03cIMGAndExample.png" alt="MAT09M02L03cIMGAndExample.png" width="629" height="78" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/926046" data-api-returntype="File" loading="lazy"></p>
+<h4 style="color: #007acc; margin-top: 0;"><strong><br>Example of an "Or" Inequality</strong></h4>
+<p>Consider</p>
+<p><img class="equation_image" title="x< -3\; or\; x\geq 5" src="https://optimadomi.instructure.com/equation_images/x%253C%2520-3%255C%253B%2520or%255C%253B%2520x%255Cgeq%25205?scale=1" alt="LaTeX: x< -3\; or\; x\geq 5" data-equation-content="x< -3\; or\; x\geq 5" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1390" data-end="1611">This inequality means <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">&nbsp;is either less than -3 <strong data-start="1441" data-end="1447">or</strong> greater than or equal to 5. The solution set includes two separate sections: all numbers to the left of -3 and all numbers starting at 5 and moving to the right.</p>
+<p data-start="1613" data-end="1817"><strong data-start="1613" data-end="1626">Graphing:</strong> To graph this, place an <strong data-start="1651" data-end="1666">open circle</strong> at -3 and shade to the <strong data-start="1690" data-end="1698">left</strong>. Then place a <strong data-start="1713" data-end="1730">closed circle</strong> at 5 and shade to the <strong data-start="1753" data-end="1763">right.</strong> This shows two distinct regions on the number line.</p>
+<p data-start="1613" data-end="1817"><img id="926047" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L03cIMGOrExample.png" alt="MAT09M02L03cIMGOrExample.png" width="647" height="79" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/926047" data-api-returntype="File" loading="lazy"></p>
+<p data-start="1613" data-end="1817"><br><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M02L03cVIDRepresentCompIneq" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-2-videos/MAT09M02L03cVIDRepresentCompIneq.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><span style="color: #e59b10;">Example 1</span></h4>
+<p>Interpret and graph the compound inequality <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QEMjMAwuqKVcYGZmZWEPlMu0qgKxMiFROiTVciwVEhz7IYjsAbsfn038AAAA%3D" alt="negative 11 less or equal than x less than 8" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p style="padding-left: 40px;">The inequality represents an "and" situation. It can be rewritten as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3305NucLIyMzUGiiQDxbQhbLy7AwNgcw8mCpHA5iaTLtEqPZMuzw4KwXZSGTFSHbllFjDTbeAGK4Pcr4dADqSD8PFAAAA" alt="x greater or equal than negative 11 space a n d space x less than 8" loading="lazy"> to understand the solution set.</p>
+<p style="padding-left: 40px;">The solution can be interpreted as x can be greater than or equal to -11 and less than 8. So x can be any number from -11 up to but not including 8.</p>
+<p style="padding-left: 40px;">To create a graph of the solution set, we would put a closed circle at -11 and an open circle at 8. The value -11 needs to be included since it is equal to and 8 needs to be excluded since it is only less than.</p>
+<p style="padding-left: 40px;">Next, we shade the area between the two circles to represent the intersection of the two inequalities <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3305NucLIyMzUGiiQDxbQhbLy7AwNgcw8mCpHA5iaTLtEqPZMuzw4KwXZSGTFSHbllFjDTbeAGK4Pcr4dADqSD8PFAAAA" alt="x greater or equal than negative 11 space a n d space x less than 8" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span></p>
+<p style="padding-left: 40px;"><img src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L01cIMGGraph1-1.jpg" alt="MAT09M03L01cIMGGraph1-1.jpg" width="497" height="41" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/141024" data-api-returntype="File" loading="lazy"></p>
+<h4><br><br><span style="color: #e59b10;">Example 2</span></h4>
+<p>Interpret and graph the compound inequality <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3304tvcQayMkHc3ShrDw7QyArD6JAucLRAKYk0y4RqjPTLg%2FOSkGYhqq4AlnCyMjM1BpugTHEAn2Q6%2B0AzFGbqMQAAAA%3D" alt="x greater than negative 1 space a n d space x greater or equal than 3" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p style="padding-left: 40px;">As discussed previously, an "and" inequality represents the intersection of the two inequalities. If we think about a number that is greater than -1 and greater than or equal to 3, then the solution set would just be any numbers greater than or equal to 3 since all those are also greater than -1.</p>
+<p style="padding-left: 40px;">The solution set would not include the numbers between -1 and 3 since those are not also greater than 3, only greater than -1.</p>
+<p style="padding-left: 40px;">Let's look at the graphs of the two inequalities to help understand the intersection of the two solutions.</p>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span></p>
+<p style="padding-left: 40px;"><img src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L01cIMGGraph2-1.jpg" alt="MAT09M03L01cIMGGraph2-1.jpg" width="519" height="96" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/141025" data-api-returntype="File" loading="lazy"></p>
+<h4><br><br><span style="color: #e59b10;">Example 3</span></h4>
+<p>Interpret and graph the compound inequality <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3304tp8QayMkHc3ShrDw7EyArD6JAucLRAKYk0y4fqjPTrghhBqqSCmQJIyMzU2u4sUYQY%2FVBbrYDAO0RV7u6AAAA" alt="x less than negative 4 space o r space x greater or equal than 2" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p style="padding-left: 40px;">The solution can be interpreted as x is less than -4 or x is greater than or equal to 2. Since there are no numbers that are both, this is an "or" inequality and not an "and". Which means there are two zones for solutions. A solution can be in one shaded region or the other.</p>
+<p style="padding-left: 40px;">This creates a graph that has two pieces shaded generally going in opposite directions.</p>
+<p style="padding-left: 40px;">So, we begin with an open circle at -4 shading to the left or less than. Then we have a closed point at 2 shading to the right or greater than.</p>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span></p>
+<p style="padding-left: 40px;"><img id="238970" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M03L01cIMGOrGraph.png" alt="MAT09M03L01cIMGOrGraph.png" width="395" height="62" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/238970" data-api-returntype="File" loading="lazy"></p>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>A compound inequality is an inequality that represents an "and" or an "or" situation. Compound inequalities allow us to describe more complex sets of numbers than a single inequality can. With <strong data-start="1948" data-end="1957">“and”</strong> inequalities, the solution is the overlap or middle section between two values. With <strong data-start="2043" data-end="2051">“or”</strong> inequalities, the solution covers two separate regions on the number line. Graphing these helps visualize whether the solution is a continuous interval or two distinct parts.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is a compound inequality?</p>
+<p>2. What is the difference between an “or” inequality and an “and” inequality?</p>
+<p>3. How do you graph and interpret a compound inequality?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">2.03c &middot; Interpreting Compound Inequalities and Their Graphs</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

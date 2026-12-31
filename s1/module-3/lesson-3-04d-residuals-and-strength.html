@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.04d Residuals and Strength</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Linear Equations &amp; Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.04d</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Linear Equations &amp; Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.04d</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Residuals and Strength</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Bivariate Data:</strong><span> This is data for two variables (often denoted as X, Y) that are paired in some meaningful way, such as height and weight measurements of a group of people.</span></p>
+<p><span><strong>Correlation:</strong> A statistical measure that indicates the extent to which two variables fluctuate together. A positive correlation indicates the extent to which those variables increase or decrease in parallel; a negative correlation indicates the extent to which one variable increases as the other decreases.</span></p>
+<p><span><strong>Data Model:</strong> A mathematical relationship that describes the structure of a set of data. In the context of linear regression, a data model might be the equation of a line of best fit.</span></p>
+<p><span><strong>Direction:</strong> Refers to the pattern or trends in data. In the context of scatter plots, direction refers to whether the association is positive (increasing) or negative (decreasing).</span></p>
+<p><span><strong>Extrapolate:</strong> The process of predicting a value outside the range of known values.</span></p>
+<p><span><strong>Function Notation</strong> is a way to name a function that is often used in mathematics. This notation defines the relationship between the input of a function (usually denoted as 'x') and the output of a function (often denoted as 'f(x)').</span></p>
+<p><span><strong>Line of Best Fit:</strong> A straight line drawn through the center of a group of data points plotted on a scatter plot. This line best represents the data and is used to predict future values.</span></p>
+<p><span><strong>Line of Fit:</strong> Another term for line of best fit. It's the line that best represents the trend in the data.</span></p>
+<p><span><strong>Linear Association:</strong> A relationship or correlation between two variables that appears graphically as a straight line.</span></p>
+<p><span><strong>Linear Function:</strong> A function of the form y = mx + b, where m and b are constants. The graph of a linear function is a straight line.</span></p>
+<p><span><strong>Negative Correlation:</strong> A relationship between two variables in which one variable increases as the other decreases.</span></p>
+<p><span><strong>Numerical Data:</strong> Data that consists of numbers, which can be classified as discrete or continuous.</span></p>
+<p><span><strong>Positive Correlation:</strong> A relationship between two variables in which they both increase or decrease together.</span></p>
+<p><span><strong>Prediction:</strong> An estimate of an unknown variable using known variables. It is often based on a mathematical model or data analysis.</span></p>
+<p><span><strong>Rate of Change:</strong> A ratio that compares the amount of change in a dependent variable to the amount of change in an independent variable.</span></p>
+<p><span><strong>Residual:</strong> The difference between an observed value and the value predicted by a model.</span></p>
+<p><span><strong>Scatter Plot:</strong> A type of data display that shows the relationship between two numerical variables, with one variable plotted along the x-axis and the other plotted along the y-axis.</span></p>
+<p><span><strong>Slope:</strong> The slope of a line is a measure of the vertical change (the "rise") for each unit of horizontal change (the "run"). It's usually represented by the letter 'm'. If (x<sub>1</sub>, y<sub>1</sub>) and (x<sub>2</sub>, y<sub>2</sub>) are points on the line, the slope of the line can be calculated as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3384WyMoHstKKEpOBVFF%2BOVhYTbnCyMjAzBoqm2lXCdGhD1WBU10Fijp9mLk4LCouTUI2PTfPzgjIygNphEjl2%2BlC9WEqNURRiuoymOoK4g2uwG8wzCv6oPC2AwBdBbvsdgEAAA%3D%3D" alt="m equals fraction numerator increment y over denominator increment x end fraction equals fraction numerator y subscript 2 minus y subscript 1 over denominator x subscript 2 minus x subscript 1 end fraction" loading="lazy">. The slope represents the rate of change of the dependent variable (y) for each unit change in the independent variable (x).</span></p>
+<p><span><strong>Strength of Correlation:</strong> A measure of how closely a given set of data points matches a specific mathematical model or line of best fit.</span></p>
+<p><span>A <strong>Trend Line</strong>, also known as a line of best fit or line of fit, is a straight line on a scatter plot that best represents the data on a graph. It shows the trend or overall direction that the data seems to be going, regardless of the individual data points.</span></p>
+<p><span><strong>Y-Intercept:</strong> The y-intercept is the point where the graph of a line crosses the y-axis. At this point, the x-coordinate is zero. In the slope-intercept form of a linear equation, the y-intercept is represented by 'b'.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p><span>In today's lesson, we will be exploring what a residual plot for a set of data is and understanding what it means in terms of the context and the strength of the correlation. We will explore the different things to look for in a residual plot to understand if the linear model generated to represent the data is a good fit or not. We can use this information to understand if the linear model is a good representation of the dataset or if other function models need to be explored to find a better fit.</span></p>
+<p>&nbsp;</p>
+<p><span>Let's review a couple definitions first.</span></p>
+<p><span><strong>Correlation:</strong> A statistical measure that indicates the extent to which two variables fluctuate together. A positive correlation indicates the extent to which those variables increase or decrease in parallel; a negative correlation indicates the extent to which one variable increases as the other decreases.</span></p>
+<p><span><strong>Data Model:</strong> A mathematical relationship that describes the structure of a set of data. In the context of linear regression, a data model might be the equation of a line of best fit.</span></p>
+<p><span><strong>Direction:</strong> Refers to the pattern or trends in data. In the context of scatter plots, direction refers to whether the association is positive (increasing) or negative (decreasing).</span></p>
+<p><span><strong>Negative Correlation:</strong> A relationship between two variables in which one variable increases as the other decreases.</span></p>
+<p><span><strong>Positive Correlation:</strong> A relationship between two variables in which they both increase or decrease together.</span></p>
+<p><span><strong>Residual:</strong> The difference between an observed value and the value predicted by a model.</span></p>
+<p><span><strong>Strength of Correlation:</strong> A measure of how closely a given set of data points matches a specific mathematical model or line of best fit.</span></p>
+<p><span><br>In the last couple lessons, we have been studying the data of how many times a snowy creek cricket chirps in 15 second intervals based on the temperature outside. We have explored many things in regards to scatter plots and linear trends represented with a linear function to model the data and how to use the linear model to make predictions. Now, we will use the same data set and scatter plot to explore a residual plot and understand if the linear model is a good fit for the data or not. Watch the video to explore using a residual plot to determine the strength of a correlation for a dataset.</span></p>
+<p><span>(myrec)</span></p>
+<p><span><br>We have learned that datasets representing real-world data can present a potential correlation between the two variables observed in the data set. In the example we reviewed in the video, we learned that the number of chirps a cricket makes in a 15 second interval has a correlation with the temperature outside. A linear model can be created to represent this correlation and this model can be used to predict the temperature outside.</span></p>
+<p><span>Datasets that show a correlation between two variables can have a negative correlation or a positive correlation.</span></p>
+<ul>
+<li><span>The snowy creek cricket dataset shows a positive correlation, meaning as the temperature increases the crickets will chirp at a faster rate.</span></li>
+</ul>
+<p><span>We also learned that we can find the residuals of actual data points collected versus the linear regression model. Residuals are calculated by finding the difference in the observed value and the value of the predicted model. If the data point falls below the line of best for the predicted model, the residual will be negative Conversely, if the data point lies above the line of best fit, the residual will be positive. These residuals can be plotted to observe if they show a pattern or are seemingly random around the midline, or zero. This helps us to understand if the linear model is a good fit or not.</span></p>
+<p><span>Let's review some examples of things to look for that can help determine if a linear model is a good fit.</span></p>
+<ol style="list-style-type: decimal;">
+<li><span><strong>Randomly scattered residuals</strong>: In a well-fitted linear model, the residuals (the differences between the observed and predicted values) should be randomly scattered around the horizontal axis without any clear pattern. The plot should not exhibit any discernible trend or systematic deviations. This suggests that the linear model adequately captures the relationship between the predictors and the response variable.</span></li>
+<li><span><strong>Equal spread of residuals</strong>: The spread of the residuals should be relatively constant across the range of predicted values. In other words, the variability of the residuals should not systematically increase or decrease as the predicted values change. An equal spread of residuals indicates that the model's assumptions, such as constant variance, are met.</span></li>
+<li><span><strong>Residuals centered around zero</strong>: On average, the residuals should be centered around zero, indicating that the model is not systematically biased and does not consistently overestimate or underestimate the response variable.</span></li>
+<li><span><strong>No distinct patterns or outliers</strong>: The residual plot should not exhibit any distinct patterns, such as U-shaped or inverted U-shaped patterns, as these may suggest nonlinearity. Additionally, the plot should not have any prominent outliers that significantly deviate from the overall trend.</span></li>
+</ol>
+<p><span><br>Let's take a look at our example of a scatter plot and line of best fit modeling the commercial departures from U.S. airports between the years of 1990 and 2019 to make predictions about commercial flight departures in future years. We will observe the residual plot for this data and linear model to make a determination if the residuals suggest a good fit.</span></p>
+<p style="padding-left: 40px;"><span>The table shows the total nonstop commercial departures operating between international points and U.S. airports each year between 1990 and 2019. This data was collected from a dataset report on the U.S. Department of Transportation website; https://data.transportation.gov/Aviation/International_Report_Departures/innc-gbgc.</span></p>
+<table style="border-collapse: collapse; width: 24.4067%; height: 291px;" border="1">
+<tbody>
+<tr style="height: 26px;">
+<td style="width: 49.9668%; text-align: center; height: 26px;"><strong>Year</strong></td>
+<td style="width: 49.9668%; text-align: center; height: 26px;"><strong>Total Flight Departures</strong></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1990</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">683,399</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1991</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">701,843</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1992</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">784,967</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1993</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">820,376</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1994</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">844,760</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1995</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">913,350</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9668%; height: 33px; text-align: center;">1996</td>
+<td style="width: 49.9668%; height: 33px; text-align: center;">943,039</td>
+</tr>
+<tr style="height: 34px;">
+<td style="width: 49.9668%; height: 34px; text-align: center;">1997</td>
+<td style="width: 49.9668%; height: 34px; text-align: center;">983,723</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">1998</td>
+<td style="width: 49.9668%; text-align: center;">1,082,878</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">1999</td>
+<td style="width: 49.9668%; text-align: center;">1,116,846</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2000</td>
+<td style="width: 49.9668%; text-align: center;">1,198,699</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2001</td>
+<td style="width: 49.9668%; text-align: center;">1,192,116</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2002</td>
+<td style="width: 49.9668%; text-align: center;">1,186,081</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2003</td>
+<td style="width: 49.9668%; text-align: center;">1,316,455</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2004</td>
+<td style="width: 49.9668%; text-align: center;">1,408,776</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2005</td>
+<td style="width: 49.9668%; text-align: center;">1,453,344</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2006</td>
+<td style="width: 49.9668%; text-align: center;">1,482,477</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2007</td>
+<td style="width: 49.9668%; text-align: center;">1,518,663</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2008</td>
+<td style="width: 49.9668%; text-align: center;">1,499,268</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2009</td>
+<td style="width: 49.9668%; text-align: center;">1,399,579</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2010</td>
+<td style="width: 49.9668%; text-align: center;">1,450,964</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2011</td>
+<td style="width: 49.9668%; text-align: center;">1,476,679</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2012</td>
+<td style="width: 49.9668%; text-align: center;">1,509,105</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2013</td>
+<td style="width: 49.9668%; text-align: center;">1,532,238</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2014</td>
+<td style="width: 49.9668%; text-align: center;">1,581,395</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2015</td>
+<td style="width: 49.9668%; text-align: center;">1,622,402</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2016</td>
+<td style="width: 49.9668%; text-align: center;">1,679,857</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2017</td>
+<td style="width: 49.9668%; text-align: center;">1,727,985</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2018</td>
+<td style="width: 49.9668%; text-align: center;">1,785,003</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">2019</td>
+<td style="width: 49.9668%; text-align: center;">1,807,971</td>
+</tr>
+</tbody>
+</table>
+<p style="padding-left: 40px;">The graph shows the scatter plot representing the data and the line of best fit to model the relationship between the year, x, and the number of <span>commercial</span> departures, y.</p>
+<p style="padding-left: 40px;">The equation that represents the model is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZpNvpA0iY3304DyMoHi1XAxTShYvl2tlBWnp2xpZmxAZCXh6ZWG67CzMLIwMAQokQf5Cg7ADjGKo6bAAAA" alt="f left parenthesis x right parenthesis equals 39630 x plus 682001" loading="lazy">.</p>
+<p style="padding-left: 40px;"><img id="139286" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L07bIMGScatterPlotLinofFit2.png" alt="MAT09M02L07bIMGScatterPlotLinofFit2.png" width="641" height="535" loading="lazy"></p>
+<p><br>Now, let's observe the residual plot for the data points compared to the predicted linear model.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/gvtu2fthgv?embed" width="700" height="400" loading="lazy"></iframe></p>
+<p><br>In previous lessons, we determined that the data has an increasing trend that appeared to be somewhat linear in nature. We were able to generate a fairly reliable model for the scatter plot.&nbsp;</p>
+<p>In observing the residual plot, there could be some opinion that a linear model may not be the best function model for the data. The residual plot shows a slight wave like pattern, which in the factors listed previously is one of the factors that can determine if a model is a good fit; <strong>No distinct patterns or outliers</strong><span>: The residual plot should not exhibit any distinct patterns, such as U-shaped or inverted U-shaped patterns, as these may suggest nonlinearity. </span></p>
+<p><span>Some may argue that while it appears to have a slight wave pattern on the residual plot, the majority of the points are randomly scattered around the horizontal axis. The beginning of the dataset appears to not have an discernable trend, but towards the end of the dataset there appears to be a discernable u-shape pattern.</span></p>
+<p><span>There are other methods for determining the strength of a linear model and how strong the correlation is. We have discussed how events and other phenomena can affect data.</span></p>
+<p>For this dataset, without a deeper dive into further statistical measures to calculate the strength of the model if may vary in opinion that a linear model is a good fit.</p>
+<p><br>Let's look at another dataset and its residual plot.</p>
+<p style="padding-left: 40px;">The dataset shown represents data colelcted showing a person's height in inches and their shoe size in US sizes. The scatter plot was created using a person's height as the independent variable, x, and their shoe size as the dependent variable, y, to see if there is a correlation between a person's height and their shoe size.</p>
+<p style="padding-left: 40px;"><span>Hypothesis - There is a correlation between shoe size and height based on the proportion of the human body Prediction - The taller the person, the bigger the shoe size.</span></p>
+<p><span>To determine if the hypothesis is true or not, we will observe the scatterplot with a linear regression model generated for the dataset. We will also observe the residual plot to help us determine if the linear model is a good fit for the data. We can use geogebra.com spreadsheet function to include a table of our data. Then we can graph the data and calculate the linear regression model. Lastly, we can have it calculate and plot the residuals.</span></p>
+<p><span>If the image below, we see the dataset of to the left in the spreadsheet. On the top, we see the scatterplot with the line of fit representing the linear regression model. Below the scatterplot, we see the residual plot.</span></p>
+<p><span>The residual plot for this dataset appears to be much more randomly scattered around the horizontal axis with no discernable pattern or trend to the residual points. There is an equal spread of the residuals with some being above, some below, and some almost on the horizontal axis. The points are mostly centered around zero with the highest points being 1 unit away and the lowest being less than -1 unit away.</span></p>
+<p><span>The residual plot of this dataset suggests a strong linear correlation between a person's height and their shoe size. This would allow us to more closely predict a person's shoe size based on their height.</span></p>
+<p><span>As with any real-world data, there are always anomalies that fall outside of the parameters of the linear model. We can see that there were some people that had a larger shoe size than expected based on their height. That is just the nature of real-world datasets.</span></p>
+<p><span><img src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L07dIMGRegressionModel2.png" alt="MAT09M02L07dIMGRegressionModel2.png" width="100%" height="100%" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/139368" data-api-returntype="File" loading="lazy"></span></p>
+<h4><strong><br>Conclusion</strong></h4>
+<p>We have learned how to create a scatter plot representing a set of real-world data. We used technology to generate a linear model to represent the scatter plot and used the model to determine and interpret the key features like rate of change and initial value for the dataset. In this lesson, we discussed how to use that linear model to make predictions of future values or unknown values for the dataset.</p>
+<p>We know that real-world events and phenomena can have an effect of real-world data making the linear models slightly different from the actual. We hacce now learned that we can use a residual plot to help us determine if a linear model is a good fit to represent the dataset or if <span>it suggests that the linear model is not capturing the true underlying relationship adequately. If a linear model is not capturing the true relationship, we can then explore other functions to model the relationship to see if there is a better fit for the data.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What does it mean when data has a linear association, and how can you identify it?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How can you evaluate the effectiveness of a linear model in describing a real-world situation?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. What are residuals, and how can they be used to evaluate the strength of a correlation?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How can we use the line of best fit for a scatter plot to determine residuals?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">5. What do the terms "strength" and "direction" of a correlation mean in the context of scatter plots and lines of best fit?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">6. How can we interpret the strength and direction of a correlation in a real-world context?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.04d &middot; Residuals and Strength</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.02b Defining a Rational Exponent</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Laws of Exponents &amp; Radicals</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.02b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Laws of Exponents &amp; Radicals</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.02b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Defining a Rational Exponent</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Base:</strong>&nbsp;In an exponential expression, the base is the number or expression that is being multiplied by itself a certain number of times indicated by the exponent. For example, in the expression <img class="equation_image" title="5^4" src="https://optimadomi.instructure.com/equation_images/5%255E4?scale=1" alt="LaTeX: 5^4" data-equation-content="5^4" data-ignore-a11y-check="" loading="lazy">, the base is 5.</p>
+<p><strong>Equivalent:</strong>&nbsp;When two expressions have the same value or meaning. In Algebra, equivalent expressions are expressions that have the same value for all values of the variable(s) in the expression.</p>
+<p><strong>Exponent:</strong> An exponent is a mathematical notation that indicates the number of times a number or expression is multiplied by itself. The exponent is written as a superscript to the right of the base number or expression. For example, in the expression <img class="equation_image" title="5^4" src="https://optimadomi.instructure.com/equation_images/5%255E4?scale=1" alt="LaTeX: 5^4" data-equation-content="5^4" data-ignore-a11y-check="" loading="lazy">, the exponent is 4, and means 5 is multiplied by itself 4 times.</p>
+<p><strong>Index:</strong>&nbsp;In a radical expression, the index refers to the number or variable written just outside the radical symbol that indicates which root is being taken. For example, in the expression <img class="equation_image" title="\sqrt[4]{81}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%255B4%255D%257B81%257D?scale=1" alt="LaTeX: \sqrt[4]{81}" data-equation-content="\sqrt[4]{81}" data-ignore-a11y-check="" loading="lazy">, the index is 4.</p>
+<p><strong>Integer:</strong>&nbsp;An integer is a whole number that can be positive or negative, or zero. For example, -8, -3, 0, and 5 are all integers.</p>
+<p><strong>Numerical Expression:</strong>&nbsp;A numerical expression is a mathematical expression that contains only numbers and mathematical operations, such as addition, subtraction, multiplication, division, exponents, and radicals.</p>
+<p><strong>Radical:</strong> A radical is a symbol (<img class="equation_image" title="\sqrt{\space\space\space}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B%255Cspace%255Cspace%255Cspace%257D?scale=1" alt="LaTeX: \sqrt{\space\space\space}" data-equation-content="\sqrt{\space\space\space}" data-ignore-a11y-check="" loading="lazy">) used to indicate the root of a number or expression. It is usually accompanied by a number or variable called the index.</p>
+<p><strong>Radicand:</strong>&nbsp;In a radical expression, the radicand is the number or expression under the radical symbol. For example, in the expression <img class="equation_image" title="\sqrt[4]{81}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%255B4%255D%257B81%257D?scale=1" alt="LaTeX: \sqrt[4]{81}" data-equation-content="\sqrt[4]{81}" data-ignore-a11y-check="" loading="lazy">, the radicand is 81.</p>
+<p><strong>Rational Number:</strong>&nbsp;A number that can be expressed as a fraction, where the numerator is any integer and the denominator is any integer except zero. For example; <img class="equation_image" title="-3.5,\: -2,\: -\frac{3}{4},\: 0.37,\: and\: 5\frac{2}{3}" src="https://optimadomi.instructure.com/equation_images/-3.5%252C%255C%253A%2520-2%252C%255C%253A%2520-%255Cfrac%257B3%257D%257B4%257D%252C%255C%253A%25200.37%252C%255C%253A%2520and%255C%253A%25205%255Cfrac%257B2%257D%257B3%257D?scale=1" alt="LaTeX: -3.5,\: -2,\: -\frac{3}{4},\: 0.37,\: and\: 5\frac{2}{3}" data-equation-content="-3.5,\: -2,\: -\frac{3}{4},\: 0.37,\: and\: 5\frac{2}{3}" data-ignore-a11y-check="" loading="lazy">&nbsp;are all rational numbers.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will be learning what a rational exponent is and what the property of the law for a rational exponent is. We will learn how to convert between exponential form and radical form using the property of a rational exponent.</p>
+<p>In the previous lesson, we worked with integer exponents only and used the laws of exponents to generate equivalent expressions and evaluate numerical expressions. Now we will look at expanding our exponents from integers to rational numbers.</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4><span style="color: #236fa1;"><strong>Law of Exponent: Rational Exponent</strong></span></h4>
+<p><img id="694967" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M01L02aIMGRationalExp.png" alt="MAT09M01L02aIMGRationalExp.png" width="155" height="169" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/694967" data-api-returntype="File" loading="lazy">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<img id="694966" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M01L02aIMGRadicalExp.png" alt="MAT09M01L02aIMGRadicalExp.png" width="298" height="169" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/694966" data-api-returntype="File" loading="lazy"></p>
+<p>In the i<span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">mages above, the rational number<img class="equation_image" title="\Large \frac{m}{n}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bm%257D%257Bn%257D?scale=1" alt="LaTeX: \Large \frac{m}{n}" data-equation-content="\Large \frac{m}{n}" data-ignore-a11y-check="" loading="lazy"></span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">&nbsp;is an exponent of the base <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy">. The property for rational exponents allows one to convert the exponential expression into the radical form, which can aid in </span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">simplifying, combining, or evaluating expressions. The property shows that the numerator, <img class="equation_image" title="m" src="https://optimadomi.instructure.com/equation_images/m?scale=1" alt="LaTeX: m" data-equation-content="m" data-ignore-a11y-check="" loading="lazy"></span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">, stays the exponent and can be written as a power of the base or the radical. The denominator, <img class="equation_image" title="n" src="https://optimadomi.instructure.com/equation_images/n?scale=1" alt="LaTeX: n" data-equation-content="n" data-ignore-a11y-check="" loading="lazy"></span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">, becomes the index of the radical, and the base, <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"></span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">, becomes the radicand.</span></p>
+<p><img class="equation_image" title="\Large \textcolor{green}{m} =Numerator\space \Longleftrightarrow \space Intger\space Exponent" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Ctextcolor%257Bgreen%257D%257Bm%257D%2520%253DNumerator%255Cspace%2520%255CLongleftrightarrow%2520%255Cspace%2520Intger%255Cspace%2520Exponent?scale=1" alt="LaTeX: \Large \textcolor{green}{m} =Numerator\space \Longleftrightarrow \space Intger\space Exponent" data-equation-content="\Large \textcolor{green}{m} =Numerator\space \Longleftrightarrow \space Intger\space Exponent" data-ignore-a11y-check="" loading="lazy"></p>
+<p><img class="equation_image" title="\Large \textcolor{green}{n} = Denominator\space \Leftrightarrow\space Index" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Ctextcolor%257Bgreen%257D%257Bn%257D%2520%253D%2520Denominator%255Cspace%2520%255CLeftrightarrow%255Cspace%2520Index?scale=1" alt="LaTeX: \Large \textcolor{green}{n} = Denominator\space \Leftrightarrow\space Index" data-equation-content="\Large \textcolor{green}{n} = Denominator\space \Leftrightarrow\space Index" data-ignore-a11y-check="" loading="lazy"></p>
+</div>
+<table style="height: 154px; width: 77.8625%;" border="1">
+<tbody>
+<tr style="background-color: #f0fff0;">
+<td style="width: 22.8625%; text-align: center;"><strong>Rational, Fractional Exponent</strong></td>
+<td style="width: 38.7164%; text-align: center;"><img class="equation_image" title="\Large a^{\frac{m}{n}}=\sqrt[n]{m}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520a%255E%257B%255Cfrac%257Bm%257D%257Bn%257D%257D%253D%255Csqrt%255Bn%255D%257Bm%257D?scale=1" alt="LaTeX: \Large a^{\frac{m}{n}}=\sqrt[n]{m}" data-equation-content="\Large a^{\frac{m}{n}}=\sqrt[n]{m}" data-ignore-a11y-check="" loading="lazy">, conversely <img class="equation_image" title="\Large \sqrt[n]{m}=a^{\frac{m}{n}}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Csqrt%255Bn%255D%257Bm%257D%253Da%255E%257B%255Cfrac%257Bm%257D%257Bn%257D%257D?scale=1" alt="LaTeX: \Large \sqrt[n]{m}=a^{\frac{m}{n}}" data-equation-content="\Large \sqrt[n]{m}=a^{\frac{m}{n}}" data-ignore-a11y-check="" loading="lazy"></td>
+</tr>
+<tr>
+<td style="width: 61.5789%;" colspan="2">
+<p><span>The law of expone</span><span style="font-size: 1rem;">nts for rational exponents states that for any real number <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"></span><span style="font-size: 1rem;"> and any integers <img class="equation_image" title="m" src="https://optimadomi.instructure.com/equation_images/m?scale=1" alt="LaTeX: m" data-equation-content="m" data-ignore-a11y-check="" loading="lazy"></span><span style="font-size: 1rem;"> and <img class="equation_image" title="n" src="https://optimadomi.instructure.com/equation_images/n?scale=1" alt="LaTeX: n" data-equation-content="n" data-ignore-a11y-check="" loading="lazy"></span><span style="font-size: 1rem;">, where <img class="equation_image" title="\Large \frac{m}{n}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bm%257D%257Bn%257D?scale=1" alt="LaTeX: \Large \frac{m}{n}" data-equation-content="\Large \frac{m}{n}" data-ignore-a11y-check="" loading="lazy"></span><span style="font-size: 1rem;"> is in lowest terms and <img class="equation_image" title="n" src="https://optimadomi.instructure.com/equation_images/n?scale=1" alt="LaTeX: n" data-equation-content="n" data-ignore-a11y-check="" loading="lazy"></span><span style="font-size: 1rem;"> is not equal to zero, the expression creates a radical where <img class="equation_image" title="n" src="https://optimadomi.instructure.com/equation_images/n?scale=1" alt="LaTeX: n" data-equation-content="n" data-ignore-a11y-check="" loading="lazy"></span><span style="font-size: 1rem;"> becomes the index of the root and <img class="equation_image" title="m" src="https://optimadomi.instructure.com/equation_images/m?scale=1" alt="LaTeX: m" data-equation-content="m" data-ignore-a11y-check="" loading="lazy"></span><span style="font-size: 1rem;">&nbsp;becomes the exponent of the base or radical.</span></p>
+<p><span>&nbsp;</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4><span style="color: #843fa1;"><strong>Converting Radical Expressions</strong></span></h4>
+<p>Let's begin by watching this video on converting expressions from radical form to exponential form.</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M01L02bVIDConvertingRadicals" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-1-videos/MAT09M01L02bVIDConvertingRadicals.mp4">Your browser cannot play this video.</video></p>
+<p style="color: #6a1b9a;"><strong>How to Convert Radicals to Rational Exponents</strong></p>
+<ul>
+<li>Radical expressions can be written using fractional exponents instead of root symbols.</li>
+<li>The index of the radical becomes the denominator of the exponent.</li>
+<li>The power inside the radical (if there is one) becomes the numerator of the exponent.</li>
+<li>Write the base first, then use the fraction as the new exponent to show the root and power in one expression.</li>
+<li>This form helps when multiplying or dividing expressions or using exponent rules.</li>
+</ul>
+</div>
+<h4><span style="color: #e67e23;">Example 1</span></h4>
+<p>Convert the expression <img class="equation_image" title="\Large \sqrt[3]{7}^8" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Csqrt%255B3%255D%257B7%257D%255E8?scale=1" alt="LaTeX: \Large \sqrt[3]{7}^8" data-equation-content="\Large \sqrt[3]{7}^8" data-ignore-a11y-check="" loading="lazy">&nbsp;into exponential form.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>Since 8 is the exponent, it will become the numerator of the rational exponent. The index of 3 will become the denominator of the rational exponent. So the rational number that will become the exponent is <img class="equation_image" title="\Large \frac{8}{3}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B8%257D%257B3%257D?scale=1" alt="LaTeX: \Large \frac{8}{3}" data-equation-content="\Large \frac{8}{3}" data-ignore-a11y-check="" loading="lazy">, applied to the base 7.</p>
+<p>Answer: <img class="equation_image" title="\Large 7^{\frac{8}{3}}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%25207%255E%257B%255Cfrac%257B8%257D%257B3%257D%257D?scale=1" alt="LaTeX: \Large 7^{\frac{8}{3}}" data-equation-content="\Large 7^{\frac{8}{3}}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>&nbsp;</p>
+<div style="border: 2px solid #9c27b0; border-radius: 8px; padding: 18px; background-color: #f3e5f5;">
+<p>A potential misconception is that the smaller digit is always the numerator and the larger digit is always the denominator. This is not true. Rational exponents can be fractions less than 1 or fractions greater than 1, that is, improper fractions. Rational exponents are generally not written as mixed numbers. They are either fractions less than 1, improper fractions, or decimals.</p>
+<p>Rational exponents can also be decimals that <em>will </em>need to be converted into a fraction to write the expression in radical form.</p>
+</div>
+<p>&nbsp;</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4><span style="color: #843fa1;"><strong>Converting Exponential Expressions</strong></span></h4>
+<p>Now, we will watch a video on converting expressions from exponential form to radical form.</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M01L02bVIDConvertingExponentials" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-1-videos/MAT09M01L02bVIDConvertingExponentials.mp4">Your browser cannot play this video.</video></p>
+<p style="color: #6a1b9a;"><strong>How to Convert Rational Exponents to Radical Form</strong></p>
+<ul>
+<li>When an exponent is a fraction, it means the expression can be written as a radical.</li>
+<li>The denominator of the exponent tells you the type of root to take (square root, cube root, etc.).</li>
+<li>The numerator tells you what power to raise the number to.</li>
+<li>To write the expression in radical form, use the denominator as the index of the root, and raise the base to the power of the numerator inside the radical—or outside if preferred.</li>
+<li>Once rewritten, the expression will show the root clearly instead of a fraction in the exponent.</li>
+</ul>
+</div>
+<h4><span style="color: #e67e23;">Example 2</span></h4>
+<p>Convert the expression <img class="equation_image" title="\Large 13^{\frac{5}{9}}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%252013%255E%257B%255Cfrac%257B5%257D%257B9%257D%257D?scale=1" alt="LaTeX: \Large 13^{\frac{5}{9}}" data-equation-content="\Large 13^{\frac{5}{9}}" data-ignore-a11y-check="" loading="lazy"> into radical form.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>In the expression, <img class="equation_image" title="\Large \frac{5}{9}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B5%257D%257B9%257D?scale=1" alt="LaTeX: \Large \frac{5}{9}" data-equation-content="\Large \frac{5}{9}" data-ignore-a11y-check="" loading="lazy"> is the rational exponent. The numerator 5 will remain as the power of the base 13, and the denominator of 9 will become the index of the radical.</p>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="\Large \sqrt[9]{13^5}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Csqrt%255B9%255D%257B13%255E5%257D?scale=1" alt="LaTeX: \Large \sqrt[9]{13^5}" data-equation-content="\Large \sqrt[9]{13^5}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>The answer can also be written as follows <img class="equation_image" title="\Large \sqrt[9]{13}^5" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Csqrt%255B9%255D%257B13%257D%255E5?scale=1" alt="LaTeX: \Large \sqrt[9]{13}^5" data-equation-content="\Large \sqrt[9]{13}^5" data-ignore-a11y-check="" loading="lazy"> (the difference is that the exponent is applied directly to the base 13 in the first case or to the radical expression in the second case).</p>
+<h4><br><br><strong>Conclusion</strong></h4>
+<p>Understanding how to switch between radical expressions and exponential form helps you work with roots and powers more flexibly. By recognizing that roots can be written as fractional exponents and vice versa, you can simplify, compare, and evaluate expressions more easily. This skill is especially useful when applying exponent rules or solving more complex problems in algebra.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What are the Laws of Exponents, and how do they extend to include rational exponents?</p>
+<p>2. How can we apply the Laws of Exponents to evaluate numerical expressions involving rational exponents?</p>
+<p>3. How can we simplify expressions involving rational exponents and radicals?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.02b &middot; Defining a Rational Exponent</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

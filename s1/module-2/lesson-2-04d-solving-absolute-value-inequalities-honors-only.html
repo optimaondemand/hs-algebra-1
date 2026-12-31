@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2.04d Solving Absolute Value Inequalities (HONORS ONLY)</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 2</div>
+        <div style="font-size: 13px; color: #666;">One-Variable Equations &amp; Inequalities</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">2.04d</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">One-Variable Equations &amp; Inequalities</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">2.04d</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Absolute Value Inequalities (HONORS ONLY)</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p>Absolute Value: The distance of a number from zero on the number line, regardless of direction; always a non-negative value.</p>
+<p>Absolute Value Inequality: An inequality that involves the absolute value of a variable expression, typically written in the form \(|x|&lt;a\) or \(|x|&gt;a\).</p>
+<p>Boundary Points: The points that separate the regions of a graph that satisfy an inequality from those that do not; often found by setting the inequality to an equation.</p>
+<p>Compound Inequality: Two or more inequalities joined together by "and" or "or," representing the solution set as the intersection or union of the individual inequalities.</p>
+<p>Inequality: A mathematical statement that compares two expressions and shows that one expression is greater than, less than, greater than or equal to, or less than or equal to the other.</p>
+<p>Interval Notation: A way of writing subsets of the real number line using intervals to denote the set of all numbers between two endpoints; includes symbols for including or excluding the endpoints.</p>
+<p>Inverse Operations: Operations that undo each other, such as addition and subtraction or multiplication and division.</p>
+<p>Negative Number: A number less than zero, located to the left of zero on the number line.</p>
+<p>Positive Number: A number greater than zero, located to the right of zero on the number line.</p>
+<p>Solution Set for an Absolute Value Inequality: The set of all values that satisfy the given absolute value inequality, often expressed in interval notation or as a compound inequality.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore how to solve, write the solution set, and graph absolute value inequalities. Previously, you learned how to solve absolute value equations, where you found the values of the variable that make the equation true. Absolute value inequalities take this a step further by introducing the concept of ranges of values that satisfy an inequality. Understanding these inequalities is crucial as they frequently appear in real-world situations, such as determining acceptable error margins in measurements or setting boundaries in optimization problems.</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Set-Builder Notation</strong></h4>
+<p>Set-builder notation describes a set by stating the properties that its members must satisfy. It uses a combination of a variable, a vertical bar (or colon), and a condition. The general form looks like this:</p>
+<ul>
+<li><strong>{ x | condition }</strong></li>
+</ul>
+<p>This can be read as "the set of all x such that the condition is true."</p>
+<p><strong>Example:</strong></p>
+<ul>
+<li>The set of all x greater than 3 can be written in set-builder notation as: <strong>{ x | x &gt; 3 }</strong></li>
+<li>The set of all x between -2 and 5, inclusive, can be written as: <strong>{ x | -2 ≤ x ≤ 5 }</strong></li>
+</ul>
+<p><span style="text-decoration: underline;"><span style="color: #000000; text-decoration: underline;"><strong>NOTE: During the assignment, answers will be submitted in inequality notation. Set-builder notation will be taught, as this will be used in higher-level courses.</strong></span></span></p>
+</div>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;">Solving Absolute Value "Greater Than" or "Greater Than or Equal To" Inequalities</h4>
+<p>An absolute value inequality can take several forms, and each requires a slightly different approach to solve.</p>
+<p>The most common forms for "Greater Than" or "Greater Than or Equal To":</p>
+<ol>
+<li>
+<p><strong>Greater than or equal to (≥) or greater than (&gt;)</strong>:</p>
+<ul>
+<li>\(|x|\geq a\) or \(|x|&gt;a\)</li>
+<li>When you have an inequality in one of those forms, this means that the expression inside the absolute value is either greater than \(a\) or less than \(-a\).
+<ul>
+<li>\(|x|\geq a\) becomes \(x\leq -a\) or \(x\geq a\)</li>
+<li>\(|x|&gt;a\) becomes \(x&lt;-a\) or \(x&gt;a\)</li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M02L04dVIDGreaterThan" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-2-videos/MAT09M02L04dVIDGreaterThan.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><span style="color: #e59b10;">Example 1</span></h4>
+<p><span style="color: #000000;">Solve the inequality \(|x-3|&gt;5\). Write the solution set as an inequality and in set-builder notation. Create a graph representing the solution set.</span></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li><span style="color: #000000;">Step 1: We will begin by rewriting the absolute value as an "or" inequality based on the rule for "greater than" as shown above. The expression inside the | | will remain \(x-3\) and we will use \(5\) and \(-5\).</span>
+<ul>
+<li><span style="color: #000000;">\(x-3&lt;-5\) or \(x-3&gt;5\)</span></li>
+</ul>
+</li>
+<li><span style="color: #000000;">Step 2: Now we will solve each inequality in the compound "or" statement separately.</span>
+<ul>
+<li><img class="equation_image" title="\begin{array}
+&amp;x-3<-5 \\
+\quad +3\quad +3 \\
+x<-2 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x-3%253C-5%2520%255C%255C%250A%255Cquad%2520%252B3%255Cquad%2520%252B3%2520%255C%255C%250Ax%253C-2%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x-3<-5 \\
+\quad +3\quad +3 \\
+x<-2 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x-3<-5 \\
+\quad +3\quad +3 \\
+x<-2 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"> or <img class="equation_image" title="\begin{array}
+&amp;x-3>5 \\
+\quad +3\; +3 \\
+x> 8 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x-3%253E5%2520%255C%255C%250A%255Cquad%2520%252B3%255C%253B%2520%252B3%2520%255C%255C%250Ax%253E%25208%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x-3>5 \\
+\quad +3\; +3 \\
+x> 8 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x-3>5 \\
+\quad +3\; +3 \\
+x> 8 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li><span style="color: #000000;">Step 3: We will write the inequality solution set by joining the two solutions back with the word "or" between them. Generally, we write the less than one first since it shows the "left" side of the number line and the greater than second as it shows the "right" side of the number line.</span>
+<ul>
+<li><span style="color: #000000;">\(x&lt;-2\; or\; x&gt;8\)</span></li>
+<li><span style="color: #000000;">To write this in set builder notation, we use the curly brackets { } and add x| before the inequality.</span></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer: </strong></span>\(\{x|x&gt;-2\; or\; x&gt;8\}\)</p>
+<ul>
+<li><span style="color: #000000;">Step 4: Lastly, we will create a graph on a number line to represent this solution set. We will use open circles to represent &lt; and &gt;. We will put one circle at -2 and shade less than or to the left on the number line. Then add an open circle on 8 and shade greater than or to the right on the number line.</span></li>
+</ul>
+<p><span style="color: #e62429;"><strong>Graph: </strong></span><img id="453569" style="color: #000000; font-size: 1rem;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L04dIMGExample1Graph.jpg" alt="MAT09M02L04dIMGExample1Graph.jpg" width="1090" height="38" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/453569" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e59b10;"><br><br>Example 2</span></h4>
+<p><span style="color: #000000;">Solve the inequality \(|2x+1|\geq 7\).</span></p>
+<p><span style="color: #000000;">Write the solution set as an inequality and in set-builder notation. Create a graph representing the solution set.</span></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li><span style="color: #000000;">Step 1: Rewrite the inequality using the rule above.</span>
+<ul>
+<li><span style="color: #000000;">\(2x+1\leq -7\) or \(2x+1\geq 7\)</span></li>
+</ul>
+</li>
+<li><span style="color: #000000;">Step 2: Solve each inequality separately.</span>
+<ul>
+<li><span style="color: #000000;"><img class="equation_image" title="\begin{array}
+&amp;2x+1\leq-7 \\
+\phantom{2x}-1 \quad  -1\\
+\hline
+2x \phantom{-1} \leq -8 \\
+\underline{2x} \leq \underline{-8} \\
+2\quad\quad\; 2 \\
+x\leq -4
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25262x%252B1%255Cleq-7%2520%255C%255C%250A%255Cphantom%257B2x%257D-1%2520%255Cquad%2520%2520-1%255C%255C%250A%255Chline%250A2x%2520%255Cphantom%257B-1%257D%2520%255Cleq%2520-8%2520%255C%255C%250A%255Cunderline%257B2x%257D%2520%255Cleq%2520%255Cunderline%257B-8%257D%2520%255C%255C%250A2%255Cquad%255Cquad%255C%253B%25202%2520%255C%255C%250Ax%255Cleq%2520-4%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;2x+1\leq-7 \\
+\phantom{2x}-1 \quad  -1\\
+\hline
+2x \phantom{-1} \leq -8 \\
+\underline{2x} \leq \underline{-8} \\
+2\quad\quad\; 2 \\
+x\leq -4
+\end{array}" data-equation-content="\begin{array}
+&amp;2x+1\leq-7 \\
+\phantom{2x}-1 \quad  -1\\
+\hline
+2x \phantom{-1} \leq -8 \\
+\underline{2x} \leq \underline{-8} \\
+2\quad\quad\; 2 \\
+x\leq -4
+\end{array}" data-ignore-a11y-check="" loading="lazy"> or <img class="equation_image" title="\begin{array}
+&amp;2x+1\geq7 \\
+\phantom{2x}-1 \;\;  -1\\
+\hline
+2x \phantom{-1} \geq 6 \\
+\underline{2x} \geq \underline{6} \\
+2\quad\quad 2 \\
+x\geq 3
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25262x%252B1%255Cgeq7%2520%255C%255C%250A%255Cphantom%257B2x%257D-1%2520%255C%253B%255C%253B%2520%2520-1%255C%255C%250A%255Chline%250A2x%2520%255Cphantom%257B-1%257D%2520%255Cgeq%25206%2520%255C%255C%250A%255Cunderline%257B2x%257D%2520%255Cgeq%2520%255Cunderline%257B6%257D%2520%255C%255C%250A2%255Cquad%255Cquad%25202%2520%255C%255C%250Ax%255Cgeq%25203%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;2x+1\geq7 \\
+\phantom{2x}-1 \;\;  -1\\
+\hline
+2x \phantom{-1} \geq 6 \\
+\underline{2x} \geq \underline{6} \\
+2\quad\quad 2 \\
+x\geq 3
+\end{array}" data-equation-content="\begin{array}
+&amp;2x+1\geq7 \\
+\phantom{2x}-1 \;\;  -1\\
+\hline
+2x \phantom{-1} \geq 6 \\
+\underline{2x} \geq \underline{6} \\
+2\quad\quad 2 \\
+x\geq 3
+\end{array}" data-ignore-a11y-check="" loading="lazy"></span></li>
+</ul>
+</li>
+<li><span style="color: #000000;">Step 3: Write the solution set.</span>
+<ul>
+<li><span style="color: #000000;">Inequality Notation: \(x\leq -4\; or\; x\geq 3\)</span></li>
+<li><span style="color: #000000;">Set-Builder Notation: \(\{x|x\leq -4\; or \; x\geq 3\}\)</span></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer:&nbsp;</strong></span>\(\{x| x\leq -4\; or\; x\geq 3\}\)</p>
+<ul>
+<li><span style="color: #000000;">Step 4: Graph the solution set.</span></li>
+</ul>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span> <img id="453578" style="font-size: 1rem;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L04dIMGExample2Graph.jpg" alt="MAT09M02L04dIMGExample2Graph.jpg" width="1035" height="53" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/453578" data-api-returntype="File" loading="lazy"></p>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;">Solving Absolute Value "Less Than" or "Less Than or Equal To" Inequalities</h4>
+<p>An absolute value inequality can take several forms, and each requires a slightly different approach to solve.</p>
+<p>The most common forms for "Less Than" or "Less Than or Equal To":</p>
+<ol>
+<li>
+<p><strong>Less than or equal to (≤) or Less than (&lt;)</strong>:</p>
+<ul>
+<li>\(|x|\leq a\) or \(|x|&lt;a\)</li>
+<li>When you have an inequality in one of those forms, this means that the expression inside the absolute value is less than \(-a\) and greater than \(a\).
+<ul>
+<li>\(|x|\leq a\) becomes \(-a \leq x &lt; a\)</li>
+<li>\(|x|&gt;a\) becomes \(-a &lt; x &lt; a\)</li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT09M02L04dVIDLessThan" src="https://optimaondemand.github.io/hs-algebra-1-videos/module-2-videos/MAT09M02L04dVIDLessThan.mp4">Your browser cannot play this video.</video></p>
+</div>
+<h4><span style="color: #e59b10;">Example 3</span></h4>
+<p><span style="color: #000000;">Solve the inequality \(|x+2|\leq 4\).</span></p>
+<p><span style="color: #000000;">Write the solution set as an inequality and in set-builder notation. Create a graph representing the solution set.</span></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li><span style="color: #000000;">Step 1: Rewrite the inequality using the rule for "less than or equal to" and rewrite as an "and" compound inequality.</span>
+<ul>
+<li><span style="color: #000000;">\(-4\leq x+2 \leq 4\)</span></li>
+</ul>
+</li>
+<li><span style="color: #000000;">Step 2: Work on the middle section to isolate x using opposite operations. Remember to apply to both ends of the inequality.</span>
+<ul>
+<li><img class="equation_image" title="\begin{array}
+&amp;-4 \leq x+2\leq4 \\
+-2 \quad\quad -2 \;\;-2 \\
+\hline
+-6\leq x \leq2
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526-4%2520%255Cleq%2520x%252B2%255Cleq4%2520%255C%255C%250A-2%2520%255Cquad%255Cquad%2520-2%2520%255C%253B%255C%253B-2%2520%255C%255C%250A%255Chline%250A-6%255Cleq%2520x%2520%255Cleq2%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;-4 \leq x+2\leq4 \\
+-2 \quad\quad -2 \;\;-2 \\
+\hline
+-6\leq x \leq2
+\end{array}" data-equation-content="\begin{array}
+&amp;-4 \leq x+2\leq4 \\
+-2 \quad\quad -2 \;\;-2 \\
+\hline
+-6\leq x \leq2
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li><span style="color: #000000;">Step 3: Write the solution set.</span>
+<ul>
+<li><span style="color: #000000;">Inequality Notation: \(-6\leq x \leq 2\)</span></li>
+<li><span style="color: #000000;">Set-Builder Notation: \(\{x|-6\leq x\leq 2\}\)</span></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #000000;"><span style="color: #e62429;"><strong>Answer:</strong></span> \(\{x|-6\leq x \leq 2\}\)</span></p>
+<ul>
+<li><span style="color: #000000;">Step 4: Graph the solution set. We will use closed circles at -6 and 2. Then we will shade the space between the two points since the solution set represents all values between -6 and 2.</span></li>
+</ul>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span> <img id="453580" style="color: #000000; font-size: 1rem;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L04dIMGExample3Graph.jpg" alt="MAT09M02L04dIMGExample3Graph.jpg" width="696" height="42" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/453580" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #000000;"><span style="color: #843fa1;"><br><br><span style="color: #e59b10;">Example 4</span></span></span></h4>
+<p><span style="color: #000000;">Solve the inequality \(|4x-1|&lt;5\).</span></p>
+<p><span style="color: #000000;">Write the solution set as an inequality and in set-builder notation. Create a graph representing the solution set.</span></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li><span style="color: #000000;">Step 1: Rewrite the inequality.</span>
+<ul>
+<li>\(-5&lt;4x-1&lt;5\)</li>
+</ul>
+</li>
+<li><span style="color: #000000;">Step 2: Solve the compound inequality by isolating x.</span>
+<ul>
+<li><img class="equation_image" title="\begin{array}
+&amp;-5<4x-1<5 \\
++1 \quad\quad\; +1\;\;+1 \\
+\hline
+-4<4x<6 \\
+\underline{-4}<\underline{4x}<\underline{6} \\
+\;\;4\quad\quad 4 \quad\;\; 4 \\
+-1< x< 1.5
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526-5%253C4x-1%253C5%2520%255C%255C%250A%252B1%2520%255Cquad%255Cquad%255C%253B%2520%252B1%255C%253B%255C%253B%252B1%2520%255C%255C%250A%255Chline%250A-4%253C4x%253C6%2520%255C%255C%250A%255Cunderline%257B-4%257D%253C%255Cunderline%257B4x%257D%253C%255Cunderline%257B6%257D%2520%255C%255C%250A%255C%253B%255C%253B4%255Cquad%255Cquad%25204%2520%255Cquad%255C%253B%255C%253B%25204%2520%255C%255C%250A-1%253C%2520x%253C%25201.5%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;-5<4x-1<5 \\
++1 \quad\quad\; +1\;\;+1 \\
+\hline
+-4<4x<6 \\
+\underline{-4}<\underline{4x}<\underline{6} \\
+\;\;4\quad\quad 4 \quad\;\; 4 \\
+-1< x< 1.5
+\end{array}" data-equation-content="\begin{array}
+&amp;-5<4x-1<5 \\
++1 \quad\quad\; +1\;\;+1 \\
+\hline
+-4<4x<6 \\
+\underline{-4}<\underline{4x}<\underline{6} \\
+\;\;4\quad\quad 4 \quad\;\; 4 \\
+-1< x< 1.5
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Step 3: Write the solution set.
+<ul>
+<li>Inequality: \(-1&lt;x&lt;1.5\)</li>
+<li>Set-Builder Notation: \(\{x|-1&lt;x&lt;1.5\}\)</li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\{x|-1&lt;x&lt;1.5\}\)</p>
+<ul>
+<li>Step 4: Graph the solution set.</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span> <img id="453588" style="font-size: 1rem;" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M02L04dIMGExample4Graph.jpg" alt="MAT09M02L04dIMGExample4Graph.jpg" width="481" height="62" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/453588" data-api-returntype="File" loading="lazy"></p>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>In this lesson, we explored how to solve absolute value inequalities and represent their solutions both algebraically and graphically. We discussed different types of inequalities, including those that are greater than and those that are less than, and demonstrated how to break these into compound inequalities that can be solved step by step. Understanding how to solve and graph these inequalities will be essential as you encounter more complex mathematical problems and apply these concepts to real-world situations. Keep practicing, and you'll gain confidence in handling any absolute value inequality that comes your way!</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What does it mean for an inequality to involve absolute value, and how does it affect the solution set?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How can absolute value inequalities be interpreted and solved to find all possible solutions?</span></p>
+<p>3. In what ways do solutions to absolute value inequalities differ from solutions to standard linear inequalities?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">2.04d &middot; Solving Absolute Value Inequalities (HONORS ONLY)</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

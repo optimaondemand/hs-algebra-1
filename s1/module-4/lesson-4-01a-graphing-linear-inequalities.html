@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.01a Graphing Linear Inequalities</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 1</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Linear Inequalities &amp; Absolute Value Equations</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.01a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Linear Inequalities &amp; Absolute Value Equations</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.01a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Graphing Linear Inequalities</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <div class="flex-1 overflow-hidden">
+<div class="react-scroll-to-bottom--css-bzqjd-79elbk h-full dark:bg-gray-800">
+<div class="react-scroll-to-bottom--css-bzqjd-1n7m0yu">
+<div class="flex flex-col text-sm dark:bg-gray-800">
+<div class="group w-full text-gray-800 dark:text-gray-100 border-b border-black/10 dark:border-gray-900/50 bg-gray-50 dark:bg-[#444654]">
+<div class="flex p-4 gap-4 text-base md:gap-6 md:max-w-2xl lg:max-w-[38rem] xl:max-w-3xl md:py-6 lg:px-0 m-auto">
+<div class="relative flex w-[calc(100%-50px)] flex-col gap-1 md:gap-3 lg:w-[calc(100%-115px)]">
+<div class="flex flex-grow flex-col gap-3">
+<div class="min-h-[20px] flex items-start overflow-x-auto whitespace-pre-wrap break-words flex-col gap-4">
+<div class="markdown prose w-full break-words dark:prose-invert light">
+<p><strong>Above/Below the Line</strong>: These terms refer to the position of points in relation to a line on a graph. If a point is "above the line," it is located in the area of the graph that is above the line. If a point is "below the line," it is located in the area of the graph that is below the line.</p>
+<p><strong>Boundary Line</strong>: This is the line that separates the graph into two distinct half-planes. It corresponds to the equation derived from the inequality if the inequality symbols "&lt;=" or "&gt;=" are replaced with "=".</p>
+<p><strong>Coordinate Plane</strong>: A two-dimensional plane in which each point can be defined by an ordered pair of numbers, usually representing the values of two variables (x and y).</p>
+<p><strong>Half-Plane</strong>: The region of the graph that is defined by a linear inequality as either being above or below the boundary line.</p>
+<p><strong>Inequality Symbol</strong>: The symbol of an inequality that describes the relationship between two values. Common inequality symbols include &gt; (greater than), &lt; (less than), ≥ (greater than or equal to), and ≤ (less than or equal to).</p>
+<p><strong>Shading</strong>: The act of filling in a region on a graph that represents the solution set to an inequality.</p>
+<p><strong>Slope</strong>: The rate at which the y-coordinate of a point on a line changes with respect to changes in the x-coordinate.</p>
+<p><strong>Solution Set</strong>: All the values (points on the graph) that satisfy the inequality.</p>
+<p><strong>Test Point</strong>: A point that is chosen and substituted into an inequality to determine which half-plane to shade. If the inequality is true for the test point, the half-plane containing that point is the solution region.</p>
+<p><strong>Two-Variable Linear Inequality</strong>: An inequality in two variables, x, and y, that can be written in the forms Ax + By ≥ C, y &gt; mx+b, or y-y<sub>1</sub> &lt; m(x-x<sub>1</sub>), where any inequality symbol can be used in any of the forms.</p>
+<p><strong>X-Intercept</strong>: The point(s) at which a graph intersects the x-axis.</p>
+<p><strong>Y-Intercept</strong>: The point(s) at which a graph intersects the y-axis.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will be exploring the graphs in two-variable linear inequalities. We will learn what a two-variable linear inequality is, what the graph of the inequality looks like, and what the solution set of the inequality is. We will explore the similarities and differences between linear equations and linear inequalities and their solution sets.</p>
+<p><br>In the previous module, we explored the graphs and equations of two-variable linear equations. We learned about determining key features of linear equations and using some of the key features to create the graphs of linear equations.</p>
+<p><span>The&nbsp;</span><strong>graph of a linear relationship</strong><span>&nbsp;is a straight line that represents the set of all possible solutions to a linear equation. It represents all the pairs of input-output values (x,y) that satisfy the function's equation.</span></p>
+<p><span>Linear Inequalities in two variables are similar to linear equations in that the graph for the boundary line can be created the same as graphing a linear equation.</span></p>
+<p><span>The differences are that the graph of a linear inequality has a boundary line and a shaded region that represents the solution set since it contains an inequality symbol instead of an equal sign.</span></p>
+<p><span>Let's begin with watching this video of a linear inequality in a real-world situation to explore creating and interpreting the graph of a linear inequality in two variables.</span></p>
+<p><span>(myrec)</span></p>
+<p><span><br>Let's explore creating the graphs of linear inequalities in two variables that represent mathematical content and are represented in different forms.</span></p>
+<p>To graph a linear inequality, we will begin similar to graphing a linear equation.</p>
+<ul>
+<li>First, graph the boundary line for the inequality by plotting points using either a point or the y-intercept and the slope.</li>
+<li>Next, determine if the boundary line needs to be a solid line or a dashed line.
+<ul>
+<li>Solid line represents the line is included and is used if the inequality symbol is&nbsp;<span style="text-decoration: underline;">&gt;</span> or&nbsp;<span style="text-decoration: underline;">&lt;</span>.</li>
+<li>Dashed line represents the line is the boundary, but not included. It is used if the inequality symbol is &gt; or &lt;.</li>
+</ul>
+</li>
+<li>Now we can pick a test point on either side of the line to substitute into the inequality. Whichever point creates a true statement is the half we shade.
+<ul>
+<li>You can also use the inequality symbols to help decide which half plane to shade.
+<ul>
+<li>For inequalities &gt; or&nbsp;<span style="text-decoration: underline;">&gt;</span>, you would shade above the line, provided the y variable is on the left-hand side of the inequality.</li>
+<li>For inequalities &lt; or&nbsp;<span style="text-decoration: underline;">&lt;</span>, you would shade below the line.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h4><span style="color: #e67e23;"><br>Example 1</span></h4>
+<p>Graph the inequality <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3304tp8QayMkHctKKEpOBVJ6dMVAgD8wygrD0YXKZdhVwnbpQbUiqgDbYAQDvvSoukAAAAA%3D%3D" alt="y less than 3 over 2 x minus 2" loading="lazy">.</p>
+<p style="padding-left: 40px;">Begin by plotting points representing the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHstKKEpOBVJ6dMVAgD8wygrD0YXKZdhVwbbpQbUiqgMbbAQCVR1%2FtjQAAAA%3D%3D" alt="y equals 3 over 2 x minus 2" loading="lazy">. You can make a table of values to plot. You can also begin with the y-intercept (0, -2). Then use the slope <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87YRh9IglhGEJY%2BVE4fZKgdAO8q1jhbAAAA" alt="3 over 2" loading="lazy"> to rise and run to creat additional points.</p>
+<p style="padding-left: 40px;"><img id="471605" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L01aIMGGraphingPoints.png" alt="MAT09M04L01aIMGGraphingPoints.png" width="452" height="441" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471605" data-api-returntype="File" loading="lazy"></p>
+<p style="padding-left: 40px;">Next, we will determine if we need a solid or dashed line to represent the boundary line. Since the inequality symbol is less than only, we will use a dashed line.</p>
+<p style="padding-left: 40px;"><img id="471604" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L01aIMGGraphingLine.png" alt="MAT09M04L01aIMGGraphingLine.png" width="488" height="550" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471604" data-api-returntype="File" loading="lazy"></p>
+<p style="padding-left: 40px;">Last, we will pick a test point in the half plane we suspect will be the solution region. We will substitute this point into the original inequality to see if it creates a true statement. If it does, we shade that region. If it does not, we will shade the other region. Since the ineuality is less than, we should be shading below the boundary line. We can select the point (2, -2) which is in the region below the boundary line.</p>
+<p style="padding-left: 40px;">Let's substitute the point (2, -2) into the original inequality and evaluate.</p>
+<p style="padding-left: 40px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAL2QQQ6CMBBFr0Jq4k4GZCNaumQlh6i1iLGdktKkHt%2BWAIaExJ2zaDJ5%2F8%2BfKdXcdclbKxwq0jnXnwG896kvUmMfkJflCZogGZ%2FmShjVJokeYZSxFdnVdRaKsAMFbQLFTXoMFKOX7ZW7TNLWchEdrJgozjqYWStRyPvmyLV81I0ByyJL6NBzIRP1RHmzkr8qgtLHjsAvuDVtdcJ3978H5%2FPt4W%2FYB0y8iizHAQAA" alt="negative 2 less than 3 over 2 open parentheses 2 close parentheses minus 2
+
+minus 2 less than 3 minus 2
+
+minus 2 less than 1" loading="lazy"></p>
+<p style="padding-left: 40px;">Since the statement -2 &lt; 1 is a true statement, we will shade the region below the line where the point (2, -2) is.</p>
+<p style="padding-left: 40px;"><img id="471606" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L01aIMGShading.png" alt="MAT09M04L01aIMGShading.png" width="463" height="464" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471606" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p>Graph the inequality <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3304XyMoHsvLsTICsPLCYmnKFkZGZqTVUCqEorSgxGazWEKo2z84IwtKHyaWl5iWnpgAZRfnlYKsq4FZpw60yhmkCK9KHa9IH%2BcUOAEq0ggXSAAAA" alt="y minus 4 greater or equal than negative 1 half open parentheses x plus 3 close parentheses" loading="lazy">.</p>
+<p style="padding-left: 40px;">We will begin with graphing the boundary line by plotting some points. The inequality is in point-slope form which gives us a point (-3, 4) and the slope -1/2.</p>
+<p style="padding-left: 40px;">We will plot the point (-3, 4). Then use the slope to plot additional points. We will use a solid line for the boundary line since the inequality is greater than or EQUAL to.</p>
+<p style="padding-left: 40px;"><img id="471676" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L01aIMGGraphingEx2.png" alt="MAT09M04L01aIMGGraphingEx2.png" width="692" height="353" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471676" data-api-returntype="File" loading="lazy"></p>
+<p style="padding-left: 40px;">Next, we will pick a point in the half plane we believe is the solution region and substitute it into the original inequality.</p>
+<p style="padding-left: 40px;">Since the inequality is greater than, the solution region should be the half above the line. The point (2, 4) is in that half. Let's substitute the point into the inequality is evaluate to see if we get a true statement.</p>
+<p style="padding-left: 40px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAL1Qyw6CMBD8FVISL0bKQ4wo9MhJPqLWIka6JYWkfL4FoXAxXox7aKY7szu7mwraVU4vamgzVHVdc8JYa%2B3pyJPqjoMkOeLCSManuCCSCnCGGiZrqTLk5rlvApF9igUYVpKdQXLQrXIbtw%2FDQ3yeqEVUKspGbTBpgYRvhGeu5MD4zQAl9Uf70FptrX00NxoL8dKobSjjTv0AflWcPjMEXA8%2FhL%2BRQPzf7gQkttSfxoPVsTybs2OY45IXABngiRYCAAA%3D" alt="4 minus 4 greater or equal than negative 1 half open parentheses 2 plus 3 close parentheses
+
+0 greater or equal than negative 1 half open parentheses 5 close parentheses
+
+0 greater or equal than negative 2.5" loading="lazy"></p>
+<p style="padding-left: 40px;">Since we obtain a true statement when we substituted in the point (2, 4), we shade the region above the line containing that point.</p>
+<p style="padding-left: 40px;"><img id="471616" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L01aIMGShadingEx2.png" alt="MAT09M04L01aIMGShadingEx2.png" width="616" height="447" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471616" data-api-returntype="File" loading="lazy"></p>
+<p><br>The last two inequalities we will look at our inequalities in the form x=a or y=b where the equal sign is replaced with an inequality symbol.</p>
+<h4><span style="color: #e67e23;"><br>Example 3</span></h4>
+<p>Let's look at the graph of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3305NucLIyMzEGiiQDxbQhbLy7AyBrDw7IAHUaAcAzxJA9mcAAAA%3D" alt="y less or equal than negative 1" loading="lazy">.</p>
+<p>The boundary line will be a horizontal line through the y value -1 and will be a solid line. Since the inequality is greater than or equal to, we will shade the region above the line.</p>
+<p><img id="471675" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L01aIMGGraphingVertical.png" alt="MAT09M04L01aIMGGraphingVertical.png" width="464" height="453" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471675" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e67e23;"><br>Example 4</span></h4>
+<p>Last, we will look at the graph of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3304tvcQayMkHc3ShrDw7EyArzw5IADXZAQDNnC60YwAAAA%3D%3D" alt="x greater than negative 4" loading="lazy"></p>
+<p>The boundary line will be a vertical line through the x value -4. It will be a dashed line since it is only greater than. This line does not have an above or below, but it does have a left or right similar to shading a number line in one-variable inequalities. Less than goes to the left and greater than goes to the right. Since this one is greater than, we will shade the region to the right of the line.</p>
+<p><img id="471617" src="https://optimaondemand.github.io/hs-algebra-1/media/MAT09M04L01aIMGVertical.png" alt="MAT09M04L01aIMGVertical.png" width="453" height="382" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/445/files/471617" data-api-returntype="File" loading="lazy"></p>
+<h4><strong><br>Conclusion</strong></h4>
+<p>The graph of a linear inequality in two variables has some similarities and differences from the graph of a linear equation in two variables. A linear equation is a straight line that represents the set of all possible solutions to the linear equation. A linear inequality is a solution region with a boundary line that represents all possible solutions to the linear inequality.</p>
+<p>When we graph a linear inequality, we begin by plotting points on the line of the linear equation which will become the boundary line. Based on if the inequality is also equal to or not, we will use either a dashed line or solid line to represent the boundary line. Next, we can use a test point to help indicated which half of the coordinate plane to shade that will represent the solution region.</p>
+<p>Any point within the solution region of the graph will create a true statement when substituted into the linear inequality.&nbsp;</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>&nbsp;1. What is a two-variable linear inequality and how does it differ from a linear equation?</p>
+<p>2. How do you graph a two-variable linear inequality on a coordinate plane?</p>
+<p>3. How do you determine which side of the boundary line to shade when graphing a two-variable linear inequality?</p>
+<p>4. What does the shaded region on a graph of a two-variable linear inequality represent?</p>
+<p>5. Can a point on the boundary line be a solution to the inequality? When and why?</p>
+<p>6. How can you use a test point to check your shading?</p>
+<p>7. How can two-variable linear inequalities be used to model and solve real-world problems?</p>
+<p>8. How can you interpret the solution set of a two-variable linear inequality in a real-world context?</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 1 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.01a &middot; Graphing Linear Inequalities</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>
