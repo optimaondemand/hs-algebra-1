@@ -1,0 +1,2557 @@
+{
+ "module": "Algebra 1",
+ "note": "Semester 1 Sparkle lessons (1.01a to 5.03a). Per lesson: a title sign, the finished figure of each worked example, each teaching figure, and plain-text example questions.",
+ "look": {
+  "accent": "#1E5AA0",
+  "paper": "#F7F9F5",
+  "ink": "#0E1C42",
+  "muted": "#55606E"
+ },
+ "lessons": [
+  {
+   "page": "1-01a-simplifying-a-numerical-radical.html",
+   "heading": "Lesson 1.01a",
+   "title": "Simplifying a Numerical Radical",
+   "folder": "1.01a - Simplifying a Numerical Radical",
+   "activities": [
+    {
+     "name": "Roots Undo Powers",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Simplifying a Numerical Radical"
+      },
+      {
+       "type": "picture",
+       "label": "The Parts of a Radical",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Simplify a Square Root",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Cube Roots and Fourth Roots",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-01b-adding-and-subtracting-radicals-with-the-same-radicand.html",
+   "heading": "Lesson 1.01b",
+   "title": "Adding and Subtracting Radicals with the Same Radicand",
+   "folder": "1.01b - Adding and Subtracting Radicals with the",
+   "activities": [
+    {
+     "name": "Like Radicals",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Adding and Subtracting Radicals with the Same Radicand"
+      },
+      {
+       "type": "picture",
+       "label": "The Parts of a Radical Term",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Add Like Radicals",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Subtract and Simplify",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-01c-add-and-subtract-radicals-with-different-radicands.html",
+   "heading": "Lesson 1.01c",
+   "title": "Add and Subtract Radicals with Different Radicands",
+   "folder": "1.01c - Add and Subtract Radicals with Different",
+   "activities": [
+    {
+     "name": "Simplify, Then Combine",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Add and Subtract Radicals with Different Radicands"
+      }
+     ]
+    },
+    {
+     "name": "Cube Roots",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Subtract and Check",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-01d-multiply-and-divide-radicals.html",
+   "heading": "Lesson 1.01d",
+   "title": "Multiply and Divide Radicals",
+   "folder": "1.01d - Multiply and Divide Radicals",
+   "activities": [
+    {
+     "name": "Multiply Radicals",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Multiply and Divide Radicals"
+      },
+      {
+       "type": "picture",
+       "label": "Same Index Is Enough",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Simplify the Product",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Divide Radicals",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-02a-laws-of-exponents-with-integer-exponents.html",
+   "heading": "Lesson 1.02a",
+   "title": "Laws of Exponents with Integer Exponents",
+   "folder": "1.02a - Laws of Exponents with Integer Exponents",
+   "activities": [
+    {
+     "name": "Same Base",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Laws of Exponents with Integer Exponents"
+      }
+     ]
+    },
+    {
+     "name": "Powers of Powers",
+     "cards": []
+    },
+    {
+     "name": "Zero and Negatives",
+     "cards": []
+    },
+    {
+     "name": "Combine the Laws",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "page": "1-02b-defining-a-rational-exponent.html",
+   "heading": "Lesson 1.02b",
+   "title": "Defining a Rational Exponent",
+   "folder": "1.02b - Defining a Rational Exponent",
+   "activities": [
+    {
+     "name": "The Rational Exponent",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining a Rational Exponent"
+      },
+      {
+       "type": "picture",
+       "label": "From Integers to Fractions",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "The Rational Exponent Law",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Radical to Exponent",
+     "cards": []
+    },
+    {
+     "name": "Exponent to Radical",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "page": "1-02c-evaluating-expressions-with-rational-exponents.html",
+   "heading": "Lesson 1.02c",
+   "title": "Evaluating Expressions with Rational Exponents",
+   "folder": "1.02c - Evaluating Expressions with Rational Exp",
+   "activities": [
+    {
+     "name": "The Laws of Exponents",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Evaluating Expressions with Rational Exponents"
+      },
+      {
+       "type": "picture",
+       "label": "Powers and Their Parts",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Root, Then Power",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Laws First",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-02d-generating-equivalent-expressions-with-rational-exponents.html",
+   "heading": "Lesson 1.02d",
+   "title": "Generating Equivalent Expressions with Rational Exponents",
+   "folder": "1.02d - Generating Equivalent Expressions with R",
+   "activities": [
+    {
+     "name": "Same Value, New Form",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Generating Equivalent Expressions with Rational Exponents"
+      }
+     ]
+    },
+    {
+     "name": "The Laws of Exponents",
+     "cards": []
+    },
+    {
+     "name": "Condense Step by Step",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "page": "1-03a-generating-equivalent-algebraic-expressions-with-exponents.html",
+   "heading": "Lesson 1.03a",
+   "title": "Generating Equivalent Algebraic Expressions with Exponents",
+   "folder": "1.03a - Generating Equivalent Algebraic Expressi",
+   "activities": [
+    {
+     "name": "The Laws",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Generating Equivalent Algebraic Expressions with Exponents"
+      }
+     ]
+    },
+    {
+     "name": "Combine the Laws",
+     "cards": []
+    },
+    {
+     "name": "Negative Exponents",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "page": "2-01a-solving-equations-with-variables-on-both-sides.html",
+   "heading": "Lesson 2.01a",
+   "title": "Solving Equations with Variables on Both Sides",
+   "folder": "2.01a - Solving Equations with Variables on Both",
+   "activities": [
+    {
+     "name": "Keep It Balanced",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Equations with Variables on Both Sides"
+      },
+      {
+       "type": "picture",
+       "label": "A Tile Model",
+       "img": "fig1"
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation 3x + 5 = 2x + 9.",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Simplify First",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve the equation 96 − 4.5y − 3.2y = 5.6y + 42.80.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "How Many Solutions?",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve the equation 3(2x + 5) = 2(3x − 8) + 9.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation −10 + 6x + 8 = 4x − 2 + 2x.",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-01b-writing-and-solving-linear-equations-in-one-variable-modeling-real-world-situations.html",
+   "heading": "Lesson 2.01b",
+   "title": "Writing and Solving Linear Equations in One Variable Modeling Real-World Situations",
+   "folder": "2.01b - Writing and Solving Linear Equations in",
+   "activities": [
+    {
+     "name": "Words to an Equation",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing and Solving Linear Equations in One Variable"
+      },
+      {
+       "type": "moment",
+       "text": "A guitar costs $480. You have saved $90, and you plan to save $30 each week. In how many weeks can you buy the guitar? (made-up numbers)",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "A Change Partway Through",
+     "cards": []
+    },
+    {
+     "name": "When Two Amounts Are Equal",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "page": "2-02a-defining-simple-interest.html",
+   "heading": "Lesson 2.02a",
+   "title": "Defining Simple Interest",
+   "folder": "2.02a - Defining Simple Interest",
+   "activities": [
+    {
+     "name": "Finding the Interest",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining Simple Interest"
+      }
+     ]
+    },
+    {
+     "name": "Finding the Total",
+     "cards": []
+    },
+    {
+     "name": "Equal Steps, Straight Line",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Why the Graph Is a Line",
+       "img": "fig1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-02b-solving-simple-interest-problems.html",
+   "heading": "Lesson 2.02b",
+   "title": "Solving Simple Interest Problems",
+   "folder": "2.02b - Solving Simple Interest Problems",
+   "activities": [
+    {
+     "name": "The Interest Formula",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Simple Interest Problems"
+      }
+     ]
+    },
+    {
+     "name": "Find a Missing Value",
+     "cards": []
+    },
+    {
+     "name": "The Total Amount",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A loan of $1,500 has an annual simple interest rate of 6% (made-up numbers). The total amount paid back is $1,950. How long was the loan?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-03a-solving-two-step-linear-inequalities.html",
+   "heading": "Lesson 2.03a",
+   "title": "Solving Two-Step Linear Inequalities",
+   "folder": "2.03a - Solving Two-Step Linear Inequalities",
+   "activities": [
+    {
+     "name": "Two Steps",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Two-Step Linear Inequalities"
+      },
+      {
+       "type": "moment",
+       "text": "Solve the linear inequality 7x − 16 ≥ 47.",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Graph the Solution",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Circles and Shading",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1, continued",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Flip the Sign",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-03b-solving-multi-step-linear-inequalities.html",
+   "heading": "Lesson 2.03b",
+   "title": "Solving Multi-Step Linear Inequalities",
+   "folder": "2.03b - Solving Multi-Step Linear Inequalities",
+   "activities": [
+    {
+     "name": "Solve It",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Multi-Step Linear Inequalities"
+      },
+      {
+       "type": "moment",
+       "text": "Solve the inequality −3x + 11 ≥ −5x + 7.",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Graph It",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Circles and Shading",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Simplify First",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Test a Number on Each Side",
+       "img": "fig4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-03c-interpreting-compound-inequalities-and-their-graphs.html",
+   "heading": "Lesson 2.03c",
+   "title": "Interpreting Compound Inequalities and Their Graphs",
+   "folder": "2.03c - Interpreting Compound Inequalities and T",
+   "activities": [
+    {
+     "name": "And, Or",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Interpreting Compound Inequalities and Their Graphs"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "And: The Overlap",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig4"
+      }
+     ]
+    },
+    {
+     "name": "Or: Two Regions",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-03d-solving-compound-linear-inequalities.html",
+   "heading": "Lesson 2.03d",
+   "title": "Solving Compound Linear Inequalities",
+   "folder": "2.03d - Solving Compound Linear Inequalities",
+   "activities": [
+    {
+     "name": "And or Or",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Compound Linear Inequalities"
+      }
+     ]
+    },
+    {
+     "name": "Solve an And",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Solve an Or",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-04a-solutions-of-an-absolute-value.html",
+   "heading": "Lesson 2.04a",
+   "title": "Solutions of an Absolute Value",
+   "folder": "2.04a - Solutions of an Absolute Value",
+   "activities": [
+    {
+     "name": "Distance from Zero",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solutions of an Absolute Value"
+      },
+      {
+       "type": "picture",
+       "label": "One Positive, One Negative",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Three Units Each Way",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Solution Sets",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig4"
+      }
+     ]
+    },
+    {
+     "name": "Two, One, or None",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Two Locations",
+       "img": "fig5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-04b-solving-one-step-absolute-value-equations.html",
+   "heading": "Lesson 2.04b",
+   "title": "Solving One-Step Absolute Value Equations",
+   "folder": "2.04b - Solving One-Step Absolute Value Equation",
+   "activities": [
+    {
+     "name": "Multiply or Divide",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving One-Step Absolute Value Equations"
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation |5x| = 1.25.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation 7|x| = 35.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Add or Subtract",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve the equation |8.5 + x| = 1.25.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation |x − 11| = 8.",
+       "short": "Example 5",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation 7 + |x| = 18.",
+       "short": "Example 6",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "No Solution?",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve the equation |x| − 15 = −9.",
+       "short": "Example 7",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation |x − 15| = −9.",
+       "short": "Example 8",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Absolute Value in the Real World",
+       "img": "fig1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-04c-solving-two-step-absolute-value-equations.html",
+   "heading": "Lesson 2.04c",
+   "title": "Solving Two-Step Absolute Value Equations",
+   "folder": "2.04c - Solving Two-Step Absolute Value Equation",
+   "activities": [
+    {
+     "name": "Split Into Two",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Two-Step Absolute Value Equations"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Isolate First",
+     "cards": []
+    },
+    {
+     "name": "Two, One, or None",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve the equation 3|x − 4| + 7 = 7.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation 2|x + 1| + 9 = 3.",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-04d-solving-absolute-value-inequalities.html",
+   "heading": "Lesson 2.04d",
+   "title": "Solving Absolute Value Inequalities",
+   "folder": "2.04d - Solving Absolute Value Inequalities",
+   "activities": [
+    {
+     "name": "Distance and Sets",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Absolute Value Inequalities"
+      },
+      {
+       "type": "picture",
+       "label": "Absolute Value Is a Distance",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Greater Than: Or",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Less Than: And",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-05a-rearranging-formulas-and-equations.html",
+   "heading": "Lesson 2.05a",
+   "title": "Rearranging Formulas and Equations",
+   "folder": "2.05a - Rearranging Formulas and Equations",
+   "activities": [
+    {
+     "name": "Same Moves, New Letters",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Rearranging Formulas and Equations"
+      },
+      {
+       "type": "moment",
+       "text": "Isolate the variable m in the equation y = mx + b.",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Undo a Square",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Subtract, Then Take the Root",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Crowded Formulas",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "page": "3-01a-determining-key-features-of-a-linear-relationship.html",
+   "heading": "Lesson 3.01a",
+   "title": "Determining Key Features of a Linear Relationship",
+   "folder": "3.01a - Determining Key Features of a Linear Rel",
+   "activities": [
+    {
+     "name": "Key Features",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Determining Key Features of a Linear Relationship"
+      },
+      {
+       "type": "picture",
+       "label": "Slope",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Slope",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Slope",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Slope-Intercept Form",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig4"
+      }
+     ]
+    },
+    {
+     "name": "Point-Slope and Standard Form",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Horizontal and Vertical Lines",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the key features of the linear equation y = 2, shown in the graph. Write the domain and range in set-builder notation.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the key features of the linear equation x = −3, shown in the graph. Write the domain and range in set-builder notation.",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-01b-graphing-linear-relationships-from-tables-and-written-descriptions.html",
+   "heading": "Lesson 3.01b",
+   "title": "Graphing Linear Relationships from Tables and Written Descriptions",
+   "folder": "3.01b - Graphing Linear Relationships from Table",
+   "activities": [
+    {
+     "name": "Graph from a Table",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Graphing Linear Relationships from Tables and Written Descriptions"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Find the Key Features",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Identify the key features of the linear relationship you graphed in Example 1.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Graph from a Description",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "When There Is No Table",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "When There Is No Table",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "When There Is No Table",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-01c-graphing-linear-relationships-from-equations-and-written-descriptions.html",
+   "heading": "Lesson 3.01c",
+   "title": "Graphing Linear Relationships from Equations and Written Descriptions",
+   "folder": "3.01c - Graphing Linear Relationships from Equat",
+   "activities": [
+    {
+     "name": "Slope-Intercept Form",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Graphing Linear Relationships from Equations and Written Descriptions"
+      },
+      {
+       "type": "picture",
+       "label": "Points from a Table of Values",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Point-Slope Form",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Standard Form",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig4"
+      }
+     ]
+    },
+    {
+     "name": "Written Descriptions",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Example 6",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Example 7",
+       "img": "fig8"
+      },
+      {
+       "type": "picture",
+       "label": "When the Words Tell a Story",
+       "img": "fig9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-02a-writing-equations-from-a-graph.html",
+   "heading": "Lesson 3.02a",
+   "title": "Writing Equations from a Graph",
+   "folder": "3.02a - Writing Equations from a Graph",
+   "activities": [
+    {
+     "name": "Slope-Intercept Form",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing Equations from a Graph"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "When the Graph Tells a Story",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Point-Slope Form",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Standard Form",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "page": "3-02b-writing-equations-from-a-table-of-values.html",
+   "heading": "Lesson 3.02b",
+   "title": "Writing Equations from a Table of Values",
+   "folder": "3.02b - Writing Equations from a Table of Values",
+   "activities": [
+    {
+     "name": "Slope from a Table",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing Equations from a Table of Values"
+      }
+     ]
+    },
+    {
+     "name": "Slope-Intercept Form",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Point-Slope Form",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Real Situations",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-02c-writing-equations-from-a-written-description.html",
+   "heading": "Lesson 3.02c",
+   "title": "Writing Equations from a Written Description",
+   "folder": "3.02c - Writing Equations from a Written Descrip",
+   "activities": [
+    {
+     "name": "Slope and y-Intercept",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing Equations from a Written Description"
+      }
+     ]
+    },
+    {
+     "name": "Slope and a Point",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A linear relationship has a slope of −7 and passes through the point (5.2, −1). Write an equation to represent this linear relationship.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Two Points",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The graph of a linear relationship passes through the two points (2, −2.4) and (−8, −7). Write an equation to represent the linear relationship.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Real Situations",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A pottery studio charges an $18 initial fee plus $7 for each hour at the wheel (made-up numbers). Write an equation for the total cost, y, after x hours.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-02d-solving-linear-functions.html",
+   "heading": "Lesson 3.02d",
+   "title": "Solving Linear Functions",
+   "folder": "3.02d - Solving Linear Functions",
+   "activities": [
+    {
+     "name": "Write the Equation",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Linear Functions"
+      },
+      {
+       "type": "moment",
+       "text": "Write an equation in two variables for the water in the pool.",
+       "short": "Example 1, Part A",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Write a linear equation for Jacob’s monthly earnings.",
+       "short": "Example 2, Part A",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Solve for x or y",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1, Part B",
+       "img": "fig1"
+      },
+      {
+       "type": "moment",
+       "text": "If Jacob sells 30 items in a month, how much will he earn in total?",
+       "short": "Example 2, Part B",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "What is the minimum number of items Jacob needs to sell to earn at least $3,700 in a month?",
+       "short": "Example 2, Part C",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Domain and Range",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the domain and range of the pool relationship in terms of the context.",
+       "short": "Example 1, Part C",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Example 2, Part D",
+       "img": "fig2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-03a-explore-parallel-lines-equations-and-graphs.html",
+   "heading": "Lesson 3.03a",
+   "title": "Explore Parallel Lines' Equations and Graphs",
+   "folder": "3.03a - Explore Parallel Lines' Equations and Gr",
+   "activities": [
+    {
+     "name": "What Makes Lines Parallel",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Explore Parallel Lines' Equations and Graphs"
+      },
+      {
+       "type": "picture",
+       "label": "Two Things to Check",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Two Things to Check",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Two Things to Check",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "From Equations",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Infinitely Many Parallel Lines",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "From a Graph",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-03b-writing-equations-of-parallel-lines.html",
+   "heading": "Lesson 3.03b",
+   "title": "Writing Equations of Parallel Lines",
+   "folder": "3.03b - Writing Equations of Parallel Lines",
+   "activities": [
+    {
+     "name": "Same Slope",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing Equations of Parallel Lines"
+      }
+     ]
+    },
+    {
+     "name": "Through a Point",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "From a Graph",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Flat and Vertical Lines",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Flat and Vertical Lines",
+       "img": "fig4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-03c-explore-perpendicular-lines-equations-and-graphs.html",
+   "heading": "Lesson 3.03c",
+   "title": "Explore Perpendicular Lines' Equations and Graphs",
+   "folder": "3.03c - Explore Perpendicular Lines' Equations a",
+   "activities": [
+    {
+     "name": "Opposite Reciprocals",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Explore Perpendicular Lines' Equations and Graphs"
+      }
+     ]
+    },
+    {
+     "name": "Compare the Equations",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Perpendicular, Parallel or Neither?",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Perpendicular, Parallel or Neither?",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Perpendicular, Parallel or Neither?",
+       "img": "fig4"
+      },
+      {
+       "type": "moment",
+       "text": "Decide whether each pair of lines is perpendicular, parallel or neither. Justify your answer by comparing the slopes.",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Slope from a Graph",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-03d-writing-equations-of-perpendicular-lines.html",
+   "heading": "Lesson 3.03d",
+   "title": "Writing Equations of Perpendicular Lines",
+   "folder": "3.03d - Writing Equations of Perpendicular Lines",
+   "activities": [
+    {
+     "name": "The Process",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing Equations of Perpendicular Lines"
+      }
+     ]
+    },
+    {
+     "name": "Given an Equation",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      },
+      {
+       "type": "moment",
+       "text": "Write an equation of the line that is perpendicular to y = 2x − 5 and passes through the point (4, 3). Give your answer in both point-slope form and slope-intercept form.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Given a Graph",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-04a-fitting-a-linear-function-to-a-scatter-plot.html",
+   "heading": "Lesson 3.04a",
+   "title": "Fitting a Linear Function to a Scatter Plot",
+   "folder": "3.04a - Fitting a Linear Function to a Scatter P",
+   "activities": [
+    {
+     "name": "Lines of Fit",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Fitting a Linear Function to a Scatter Plot"
+      },
+      {
+       "type": "picture",
+       "label": "Data That Follows a Line",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Data That Follows a Line",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Data That Follows a Line",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "From Line to Equation",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Using the Model",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig6"
+      }
+     ]
+    },
+    {
+     "name": "Line of Best Fit",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-04b-interpreting-key-features-for-lines-of-fit.html",
+   "heading": "Lesson 3.04b",
+   "title": "Interpreting Key Features for Lines of Fit",
+   "folder": "3.04b - Interpreting Key Features for Lines of F",
+   "activities": [
+    {
+     "name": "Data and Its Model",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Interpreting Key Features for Lines of Fit"
+      },
+      {
+       "type": "picture",
+       "label": "Does the Data Follow a Line?",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Does the Data Follow a Line?",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Does the Data Follow a Line?",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Thirty Years of Flights",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "The Line of Fit Is a Model",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Slope and Initial Value",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig6"
+      },
+      {
+       "type": "moment",
+       "text": "Find the initial value of the flight model f(x) = 39,630x + 682,001. Explain what it means, and compare it with the actual data.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Domain and Range",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-04c-making-predictions-for-scatter-plots.html",
+   "heading": "Lesson 3.04c",
+   "title": "Making Predictions for Scatter Plots",
+   "folder": "3.04c - Making Predictions for Scatter Plots",
+   "activities": [
+    {
+     "name": "A Model That Predicts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Making Predictions for Scatter Plots"
+      }
+     ]
+    },
+    {
+     "name": "Predict an Output",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Thirty Years of Departures",
+       "img": "fig1"
+      },
+      {
+       "type": "moment",
+       "text": "Use the linear model f(x) = 39,630x + 682,001, where x is the number of years after 1990, to predict the number of commercial departures in 2020.",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "What Really Happened in 2020",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Predict an Input",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Use the model f(x) = 39,630x + 682,001 to predict the year when the total number of commercial departures will be approximately 2,465,351.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-04d-residuals-and-strength.html",
+   "heading": "Lesson 3.04d",
+   "title": "Residuals and Strength",
+   "folder": "3.04d - Residuals and Strength",
+   "activities": [
+    {
+     "name": "What a Residual Is",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Residuals and Strength"
+      }
+     ]
+    },
+    {
+     "name": "Residual Plots",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "A Graph of the Misses",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Four Things to Look For",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Four Things to Look For",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Four Things to Look For",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Four Things to Look For",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Four Things to Look For",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig7"
+      }
+     ]
+    },
+    {
+     "name": "Judging a Model",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Thirty Years of Departures",
+       "img": "fig8"
+      },
+      {
+       "type": "moment",
+       "text": "Use the model f(x) = 39,630x + 682,001 and the table to find the residuals for 2005 and for 2009. What do they mean?",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "The Residual Plot for the Departures Model",
+       "img": "fig9"
+      },
+      {
+       "type": "picture",
+       "label": "Two Ways to Read It",
+       "img": "fig10"
+      }
+     ]
+    },
+    {
+     "name": "Strength and Direction",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Two Questions About a Correlation",
+       "img": "fig11"
+      },
+      {
+       "type": "picture",
+       "label": "Two Questions About a Correlation",
+       "img": "fig12"
+      },
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-04e-plotting-and-analyzing-residuals.html",
+   "heading": "Lesson 3.04e",
+   "title": "Plotting and Analyzing Residuals",
+   "folder": "3.04e - Plotting and Analyzing Residuals",
+   "activities": [
+    {
+     "name": "The Regression Line",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Plotting and Analyzing Residuals"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Residuals",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Use the regression line y = 9.90x + 53.68 to calculate the residual for each of the eight students.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "The Residual Plot",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Four Things to Look For",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Four Things to Look For",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Four Things to Look For",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Four Things to Look For",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "An Outlier Shows Up Twice",
+       "img": "fig8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-01a-graphing-linear-inequalities.html",
+   "heading": "Lesson 4.01a",
+   "title": "Graphing Linear Inequalities",
+   "folder": "4.01a - Graphing Linear Inequalities",
+   "activities": [
+    {
+     "name": "Line and Region",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Graphing Linear Inequalities"
+      },
+      {
+       "type": "picture",
+       "label": "An Inequality at the Snack Table",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Three Steps to a Graph",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Horizontal and Vertical",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-02a-writing-linear-inequalities-from-a-graph.html",
+   "heading": "Lesson 4.02a",
+   "title": "Writing Linear Inequalities from a Graph",
+   "folder": "4.02a - Writing Linear Inequalities from a Graph",
+   "activities": [
+    {
+     "name": "Line and Shading",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing Linear Inequalities from a Graph"
+      }
+     ]
+    },
+    {
+     "name": "Slope-Intercept Form",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Write a linear inequality for the relationship shown in the graph.",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Point-Slope Form",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Write a linear inequality to represent the graph shown.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Real Situations and Checks",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Horizontal and Vertical Boundary Lines",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Horizontal and Vertical Boundary Lines",
+       "img": "fig2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-02b-writing-linear-inequalities-from-a-written-description.html",
+   "heading": "Lesson 4.02b",
+   "title": "Writing Linear Inequalities from a Written Description",
+   "folder": "4.02b - Writing Linear Inequalities from a Writt",
+   "activities": [
+    {
+     "name": "From Words to Symbols",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing Linear Inequalities from a Written Description"
+      }
+     ]
+    },
+    {
+     "name": "A Rate and a Start",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Two Amounts, One Total",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-03a-determining-key-features.html",
+   "heading": "Lesson 4.03a",
+   "title": "Determining Key Features",
+   "folder": "4.03a - Determining Key Features",
+   "activities": [
+    {
+     "name": "Features of a V",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Determining Key Features"
+      },
+      {
+       "type": "picture",
+       "label": "How Many x-Intercepts?",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "How Many x-Intercepts?",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "How Many x-Intercepts?",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Reading the Graph",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig4"
+      },
+      {
+       "type": "moment",
+       "text": "Determine the key features of the absolute value function y = −2|x − 6|, shown in the graph.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Using the Equation",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Determine the key features of the absolute value function y = −5|x − 4| + 3, shown in the graph.",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-03b-graphing-absolute-value-functions-from-equations.html",
+   "heading": "Lesson 4.03b",
+   "title": "Graphing Absolute Value Functions from Equations",
+   "folder": "4.03b - Graphing Absolute Value Functions from E",
+   "activities": [
+    {
+     "name": "The V and Its Parts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Graphing Absolute Value Functions from Equations"
+      },
+      {
+       "type": "picture",
+       "label": "Two, One or No x-Intercepts",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Two, One or No x-Intercepts",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Two, One or No x-Intercepts",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Two, One or No x-Intercepts",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Two, One or No x-Intercepts",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Two, One or No x-Intercepts",
+       "img": "fig6"
+      }
+     ]
+    },
+    {
+     "name": "Tables and Slopes",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig8"
+      }
+     ]
+    },
+    {
+     "name": "Using Intercepts",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig9"
+      },
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig10"
+      },
+      {
+       "type": "picture",
+       "label": "A V in the Real World",
+       "img": "fig11"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-03c-graphing-absolute-value-functions-from-tables-and-written-descriptions.html",
+   "heading": "Lesson 4.03c",
+   "title": "Graphing Absolute Value Functions from Tables and Written Descriptions",
+   "folder": "4.03c - Graphing Absolute Value Functions from T",
+   "activities": [
+    {
+     "name": "From a Table",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Graphing Absolute Value Functions from Tables and Written Descriptions"
+      },
+      {
+       "type": "picture",
+       "label": "The Shape of an Absolute Value Function",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "The Shape of an Absolute Value Function",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "From a Description",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Reading the Graph",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-01a-solving-systems-graphically.html",
+   "heading": "Lesson 5.01a",
+   "title": "Solving Systems Graphically",
+   "folder": "5.01a - Solving Systems Graphically",
+   "activities": [
+    {
+     "name": "Solve by Graphing",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Systems Graphically"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Classify a System",
+     "cards": []
+    },
+    {
+     "name": "Systems in Real Life",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-01b-solving-systems-by-substitution.html",
+   "heading": "Lesson 5.01b",
+   "title": "Solving Systems by Substitution",
+   "folder": "5.01b - Solving Systems by Substitution",
+   "activities": [
+    {
+     "name": "The Method",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Systems by Substitution"
+      },
+      {
+       "type": "picture",
+       "label": "How Many Solutions?",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "How Many Solutions?",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "How Many Solutions?",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig4"
+      }
+     ]
+    },
+    {
+     "name": "Decimals and Word Problems",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "When the Variable Vanishes",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve the system.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the system.",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-01c-solving-systems-by-elimination.html",
+   "heading": "Lesson 5.01c",
+   "title": "Solving Systems by Elimination",
+   "folder": "5.01c - Solving Systems by Elimination",
+   "activities": [
+    {
+     "name": "The Idea",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Systems by Elimination"
+      }
+     ]
+    },
+    {
+     "name": "Multiply, Then Add",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve the system 2x + 3y = 10 and 4x − 5y = 8.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the system 3x + 4y = 10 and 5x − 6y = 4.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Real Situations",
+     "cards": []
+    },
+    {
+     "name": "None or Infinitely Many",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-02a-graphing-systems-of-linear-inequalities.html",
+   "heading": "Lesson 5.02a",
+   "title": "Graphing Systems of Linear Inequalities",
+   "folder": "5.02a - Graphing Systems of Linear Inequalities",
+   "activities": [
+    {
+     "name": "One Inequality",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Graphing Systems of Linear Inequalities"
+      },
+      {
+       "type": "picture",
+       "label": "Graph One Inequality",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Graph One Inequality",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Where They Overlap",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "A System Means “And”",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Flat and Vertical Boundaries",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Real Constraints",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-03a-systems-of-constraints.html",
+   "heading": "Lesson 5.03a",
+   "title": "Systems of Constraints",
+   "folder": "5.03a - Systems of Constraints",
+   "activities": [
+    {
+     "name": "Constraints",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Systems of Constraints"
+      }
+     ]
+    },
+    {
+     "name": "Three at Once",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Words to a System",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Answers That Fit",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "In the bracelet problem, you decide to make 2 silver bracelets. How many gold bracelets can you make?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

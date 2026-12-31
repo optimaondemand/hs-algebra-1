@@ -1,0 +1,2541 @@
+{
+ "version": 1,
+ "module": "Algebra 1",
+ "made": "2026-12-31",
+ "lessons": [
+  {
+   "page": "1-01a-simplifying-a-numerical-radical.html",
+   "heading": "Lesson 1.01a",
+   "title": "Simplifying a Numerical Radical",
+   "folder": "1.01a - Simplifying a Numerical Radical",
+   "combined": {
+    "path": "1.01a - Simplifying a Numerical Radical/Lesson 1.01a - all cards.pdf",
+    "bytes": 151014
+   },
+   "files": [
+    {
+     "path": "1.01a - Simplifying a Numerical Radical/Roots Undo Powers/01 - Sign - Simplifying a Numerical Radical.pdf",
+     "thumb": "thumbs/1.01a - Simplifying a Numerical Radical/Roots Undo Powers/01 - Sign - Simplifying a Numerical Radical.jpg",
+     "activity": "Roots Undo Powers",
+     "label": "Simplifying a Numerical Radical",
+     "bytes": 19241
+    },
+    {
+     "path": "1.01a - Simplifying a Numerical Radical/Roots Undo Powers/02 - The Parts of a Radical.pdf",
+     "thumb": "thumbs/1.01a - Simplifying a Numerical Radical/Roots Undo Powers/02 - The Parts of a Radical.jpg",
+     "activity": "Roots Undo Powers",
+     "label": "The Parts of a Radical",
+     "bytes": 34849
+    },
+    {
+     "path": "1.01a - Simplifying a Numerical Radical/Simplify a Square Root/01 - Example 1.pdf",
+     "thumb": "thumbs/1.01a - Simplifying a Numerical Radical/Simplify a Square Root/01 - Example 1.jpg",
+     "activity": "Simplify a Square Root",
+     "label": "Example 1",
+     "bytes": 42895
+    },
+    {
+     "path": "1.01a - Simplifying a Numerical Radical/Simplify a Square Root/02 - Example 2.pdf",
+     "thumb": "thumbs/1.01a - Simplifying a Numerical Radical/Simplify a Square Root/02 - Example 2.jpg",
+     "activity": "Simplify a Square Root",
+     "label": "Example 2",
+     "bytes": 58856
+    },
+    {
+     "path": "1.01a - Simplifying a Numerical Radical/Cube Roots and Fourth Roots/01 - Example 3.pdf",
+     "thumb": "thumbs/1.01a - Simplifying a Numerical Radical/Cube Roots and Fourth Roots/01 - Example 3.jpg",
+     "activity": "Cube Roots and Fourth Roots",
+     "label": "Example 3",
+     "bytes": 38375
+    },
+    {
+     "path": "1.01a - Simplifying a Numerical Radical/Cube Roots and Fourth Roots/02 - Example 4.pdf",
+     "thumb": "thumbs/1.01a - Simplifying a Numerical Radical/Cube Roots and Fourth Roots/02 - Example 4.jpg",
+     "activity": "Cube Roots and Fourth Roots",
+     "label": "Example 4",
+     "bytes": 42070
+    }
+   ]
+  },
+  {
+   "page": "1-01b-adding-and-subtracting-radicals-with-the-same-radicand.html",
+   "heading": "Lesson 1.01b",
+   "title": "Adding and Subtracting Radicals with the Same Radicand",
+   "folder": "1.01b - Adding and Subtracting Radicals with the",
+   "combined": {
+    "path": "1.01b - Adding and Subtracting Radicals with the/Lesson 1.01b - all cards.pdf",
+    "bytes": 87769
+   },
+   "files": [
+    {
+     "path": "1.01b - Adding and Subtracting Radicals with the/Like Radicals/01 - Sign - Adding and Subtracting Radicals with the Same Radicand.pdf",
+     "thumb": "thumbs/1.01b - Adding and Subtracting Radicals with the/Like Radicals/01 - Sign - Adding and Subtracting Radicals with the Same Radicand.jpg",
+     "activity": "Like Radicals",
+     "label": "Adding and Subtracting Radicals with the Same Radicand",
+     "bytes": 18062
+    },
+    {
+     "path": "1.01b - Adding and Subtracting Radicals with the/Like Radicals/02 - The Parts of a Radical Term.pdf",
+     "thumb": "thumbs/1.01b - Adding and Subtracting Radicals with the/Like Radicals/02 - The Parts of a Radical Term.jpg",
+     "activity": "Like Radicals",
+     "label": "The Parts of a Radical Term",
+     "bytes": 32538
+    },
+    {
+     "path": "1.01b - Adding and Subtracting Radicals with the/Add Like Radicals/01 - Example 1.pdf",
+     "thumb": "thumbs/1.01b - Adding and Subtracting Radicals with the/Add Like Radicals/01 - Example 1.jpg",
+     "activity": "Add Like Radicals",
+     "label": "Example 1",
+     "bytes": 41202
+    },
+    {
+     "path": "1.01b - Adding and Subtracting Radicals with the/Subtract and Simplify/01 - Example 2.pdf",
+     "thumb": "thumbs/1.01b - Adding and Subtracting Radicals with the/Subtract and Simplify/01 - Example 2.jpg",
+     "activity": "Subtract and Simplify",
+     "label": "Example 2",
+     "bytes": 44153
+    }
+   ]
+  },
+  {
+   "page": "1-01c-add-and-subtract-radicals-with-different-radicands.html",
+   "heading": "Lesson 1.01c",
+   "title": "Add and Subtract Radicals with Different Radicands",
+   "folder": "1.01c - Add and Subtract Radicals with Different",
+   "combined": {
+    "path": "1.01c - Add and Subtract Radicals with Different/Lesson 1.01c - all cards.pdf",
+    "bytes": 60140
+   },
+   "files": [
+    {
+     "path": "1.01c - Add and Subtract Radicals with Different/Simplify, Then Combine/01 - Sign - Add and Subtract Radicals with Different Radicands.pdf",
+     "thumb": "thumbs/1.01c - Add and Subtract Radicals with Different/Simplify, Then Combine/01 - Sign - Add and Subtract Radicals with Different Radicands.jpg",
+     "activity": "Simplify, Then Combine",
+     "label": "Add and Subtract Radicals with Different Radicands",
+     "bytes": 20602
+    },
+    {
+     "path": "1.01c - Add and Subtract Radicals with Different/Cube Roots/01 - Example 2.pdf",
+     "thumb": "thumbs/1.01c - Add and Subtract Radicals with Different/Cube Roots/01 - Example 2.jpg",
+     "activity": "Cube Roots",
+     "label": "Example 2",
+     "bytes": 39941
+    },
+    {
+     "path": "1.01c - Add and Subtract Radicals with Different/Subtract and Check/01 - Example 3.pdf",
+     "thumb": "thumbs/1.01c - Add and Subtract Radicals with Different/Subtract and Check/01 - Example 3.jpg",
+     "activity": "Subtract and Check",
+     "label": "Example 3",
+     "bytes": 32189
+    }
+   ]
+  },
+  {
+   "page": "1-01d-multiply-and-divide-radicals.html",
+   "heading": "Lesson 1.01d",
+   "title": "Multiply and Divide Radicals",
+   "folder": "1.01d - Multiply and Divide Radicals",
+   "combined": {
+    "path": "1.01d - Multiply and Divide Radicals/Lesson 1.01d - all cards.pdf",
+    "bytes": 66656
+   },
+   "files": [
+    {
+     "path": "1.01d - Multiply and Divide Radicals/Multiply Radicals/01 - Sign - Multiply and Divide Radicals.pdf",
+     "thumb": "thumbs/1.01d - Multiply and Divide Radicals/Multiply Radicals/01 - Sign - Multiply and Divide Radicals.jpg",
+     "activity": "Multiply Radicals",
+     "label": "Multiply and Divide Radicals",
+     "bytes": 18796
+    },
+    {
+     "path": "1.01d - Multiply and Divide Radicals/Multiply Radicals/02 - Same Index Is Enough.pdf",
+     "thumb": "thumbs/1.01d - Multiply and Divide Radicals/Multiply Radicals/02 - Same Index Is Enough.jpg",
+     "activity": "Multiply Radicals",
+     "label": "Same Index Is Enough",
+     "bytes": 34609
+    },
+    {
+     "path": "1.01d - Multiply and Divide Radicals/Simplify the Product/01 - Example 1.pdf",
+     "thumb": "thumbs/1.01d - Multiply and Divide Radicals/Simplify the Product/01 - Example 1.jpg",
+     "activity": "Simplify the Product",
+     "label": "Example 1",
+     "bytes": 32820
+    },
+    {
+     "path": "1.01d - Multiply and Divide Radicals/Divide Radicals/01 - Example 5.pdf",
+     "thumb": "thumbs/1.01d - Multiply and Divide Radicals/Divide Radicals/01 - Example 5.jpg",
+     "activity": "Divide Radicals",
+     "label": "Example 5",
+     "bytes": 30922
+    }
+   ]
+  },
+  {
+   "page": "1-02a-laws-of-exponents-with-integer-exponents.html",
+   "heading": "Lesson 1.02a",
+   "title": "Laws of Exponents with Integer Exponents",
+   "folder": "1.02a - Laws of Exponents with Integer Exponents",
+   "combined": {
+    "path": "1.02a - Laws of Exponents with Integer Exponents/Lesson 1.02a - all cards.pdf",
+    "bytes": 17420
+   },
+   "files": [
+    {
+     "path": "1.02a - Laws of Exponents with Integer Exponents/Same Base/01 - Sign - Laws of Exponents with Integer Exponents.pdf",
+     "thumb": "thumbs/1.02a - Laws of Exponents with Integer Exponents/Same Base/01 - Sign - Laws of Exponents with Integer Exponents.jpg",
+     "activity": "Same Base",
+     "label": "Laws of Exponents with Integer Exponents",
+     "bytes": 17420
+    }
+   ]
+  },
+  {
+   "page": "1-02b-defining-a-rational-exponent.html",
+   "heading": "Lesson 1.02b",
+   "title": "Defining a Rational Exponent",
+   "folder": "1.02b - Defining a Rational Exponent",
+   "combined": {
+    "path": "1.02b - Defining a Rational Exponent/Lesson 1.02b - all cards.pdf",
+    "bytes": 55043
+   },
+   "files": [
+    {
+     "path": "1.02b - Defining a Rational Exponent/The Rational Exponent/01 - Sign - Defining a Rational Exponent.pdf",
+     "thumb": "thumbs/1.02b - Defining a Rational Exponent/The Rational Exponent/01 - Sign - Defining a Rational Exponent.jpg",
+     "activity": "The Rational Exponent",
+     "label": "Defining a Rational Exponent",
+     "bytes": 18061
+    },
+    {
+     "path": "1.02b - Defining a Rational Exponent/The Rational Exponent/02 - From Integers to Fractions.pdf",
+     "thumb": "thumbs/1.02b - Defining a Rational Exponent/The Rational Exponent/02 - From Integers to Fractions.jpg",
+     "activity": "The Rational Exponent",
+     "label": "From Integers to Fractions",
+     "bytes": 30467
+    },
+    {
+     "path": "1.02b - Defining a Rational Exponent/The Rational Exponent/03 - The Rational Exponent Law.pdf",
+     "thumb": "thumbs/1.02b - Defining a Rational Exponent/The Rational Exponent/03 - The Rational Exponent Law.jpg",
+     "activity": "The Rational Exponent",
+     "label": "The Rational Exponent Law",
+     "bytes": 39357
+    }
+   ]
+  },
+  {
+   "page": "1-02c-evaluating-expressions-with-rational-exponents.html",
+   "heading": "Lesson 1.02c",
+   "title": "Evaluating Expressions with Rational Exponents",
+   "folder": "1.02c - Evaluating Expressions with Rational Exp",
+   "combined": {
+    "path": "1.02c - Evaluating Expressions with Rational Exp/Lesson 1.02c - all cards.pdf",
+    "bytes": 74818
+   },
+   "files": [
+    {
+     "path": "1.02c - Evaluating Expressions with Rational Exp/The Laws of Exponents/01 - Sign - Evaluating Expressions with Rational Exponents.pdf",
+     "thumb": "thumbs/1.02c - Evaluating Expressions with Rational Exp/The Laws of Exponents/01 - Sign - Evaluating Expressions with Rational Exponents.jpg",
+     "activity": "The Laws of Exponents",
+     "label": "Evaluating Expressions with Rational Exponents",
+     "bytes": 20187
+    },
+    {
+     "path": "1.02c - Evaluating Expressions with Rational Exp/The Laws of Exponents/02 - Powers and Their Parts.pdf",
+     "thumb": "thumbs/1.02c - Evaluating Expressions with Rational Exp/The Laws of Exponents/02 - Powers and Their Parts.jpg",
+     "activity": "The Laws of Exponents",
+     "label": "Powers and Their Parts",
+     "bytes": 39411
+    },
+    {
+     "path": "1.02c - Evaluating Expressions with Rational Exp/Root, Then Power/01 - Example 1.pdf",
+     "thumb": "thumbs/1.02c - Evaluating Expressions with Rational Exp/Root, Then Power/01 - Example 1.jpg",
+     "activity": "Root, Then Power",
+     "label": "Example 1",
+     "bytes": 26314
+    },
+    {
+     "path": "1.02c - Evaluating Expressions with Rational Exp/Laws First/01 - Example 2.pdf",
+     "thumb": "thumbs/1.02c - Evaluating Expressions with Rational Exp/Laws First/01 - Example 2.jpg",
+     "activity": "Laws First",
+     "label": "Example 2",
+     "bytes": 27837
+    },
+    {
+     "path": "1.02c - Evaluating Expressions with Rational Exp/Laws First/02 - Example 3.pdf",
+     "thumb": "thumbs/1.02c - Evaluating Expressions with Rational Exp/Laws First/02 - Example 3.jpg",
+     "activity": "Laws First",
+     "label": "Example 3",
+     "bytes": 28864
+    }
+   ]
+  },
+  {
+   "page": "1-02d-generating-equivalent-expressions-with-rational-exponents.html",
+   "heading": "Lesson 1.02d",
+   "title": "Generating Equivalent Expressions with Rational Exponents",
+   "folder": "1.02d - Generating Equivalent Expressions with R",
+   "combined": {
+    "path": "1.02d - Generating Equivalent Expressions with R/Lesson 1.02d - all cards.pdf",
+    "bytes": 20892
+   },
+   "files": [
+    {
+     "path": "1.02d - Generating Equivalent Expressions with R/Same Value, New Form/01 - Sign - Generating Equivalent Expressions with Rational Exponents.pdf",
+     "thumb": "thumbs/1.02d - Generating Equivalent Expressions with R/Same Value, New Form/01 - Sign - Generating Equivalent Expressions with Rational Exponents.jpg",
+     "activity": "Same Value, New Form",
+     "label": "Generating Equivalent Expressions with Rational Exponents",
+     "bytes": 20892
+    }
+   ]
+  },
+  {
+   "page": "1-03a-generating-equivalent-algebraic-expressions-with-exponents.html",
+   "heading": "Lesson 1.03a",
+   "title": "Generating Equivalent Algebraic Expressions with Exponents",
+   "folder": "1.03a - Generating Equivalent Algebraic Expressi",
+   "combined": {
+    "path": "1.03a - Generating Equivalent Algebraic Expressi/Lesson 1.03a - all cards.pdf",
+    "bytes": 19051
+   },
+   "files": [
+    {
+     "path": "1.03a - Generating Equivalent Algebraic Expressi/The Laws/01 - Sign - Generating Equivalent Algebraic Expressions with Exponents.pdf",
+     "thumb": "thumbs/1.03a - Generating Equivalent Algebraic Expressi/The Laws/01 - Sign - Generating Equivalent Algebraic Expressions with Exponents.jpg",
+     "activity": "The Laws",
+     "label": "Generating Equivalent Algebraic Expressions with Exponents",
+     "bytes": 19051
+    }
+   ]
+  },
+  {
+   "page": "2-01a-solving-equations-with-variables-on-both-sides.html",
+   "heading": "Lesson 2.01a",
+   "title": "Solving Equations with Variables on Both Sides",
+   "folder": "2.01a - Solving Equations with Variables on Both",
+   "combined": {
+    "path": "2.01a - Solving Equations with Variables on Both/Lesson 2.01a - all cards.pdf",
+    "bytes": 37733
+   },
+   "files": [
+    {
+     "path": "2.01a - Solving Equations with Variables on Both/Keep It Balanced/01 - Sign - Solving Equations with Variables on Both Sides.pdf",
+     "thumb": "thumbs/2.01a - Solving Equations with Variables on Both/Keep It Balanced/01 - Sign - Solving Equations with Variables on Both Sides.jpg",
+     "activity": "Keep It Balanced",
+     "label": "Solving Equations with Variables on Both Sides",
+     "bytes": 19587
+    },
+    {
+     "path": "2.01a - Solving Equations with Variables on Both/Keep It Balanced/02 - A Tile Model.pdf",
+     "thumb": "thumbs/2.01a - Solving Equations with Variables on Both/Keep It Balanced/02 - A Tile Model.jpg",
+     "activity": "Keep It Balanced",
+     "label": "A Tile Model",
+     "bytes": 26905
+    },
+    {
+     "path": "2.01a - Solving Equations with Variables on Both/Keep It Balanced/03 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.01a - Solving Equations with Variables on Both/Keep It Balanced/03 - Moment 1 - Example 1.jpg",
+     "activity": "Keep It Balanced",
+     "label": "Solve the equation 3x + 5 = 2x + 9.",
+     "bytes": 19296
+    },
+    {
+     "path": "2.01a - Solving Equations with Variables on Both/Simplify First/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/2.01a - Solving Equations with Variables on Both/Simplify First/01 - Moment 1 - Example 2.jpg",
+     "activity": "Simplify First",
+     "label": "Solve the equation 96 − 4.5y − 3.2y = 5.6y + 42.80.",
+     "bytes": 20256
+    },
+    {
+     "path": "2.01a - Solving Equations with Variables on Both/How Many Solutions/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/2.01a - Solving Equations with Variables on Both/How Many Solutions/01 - Moment 1 - Example 4.jpg",
+     "activity": "How Many Solutions?",
+     "label": "Solve the equation 3(2x + 5) = 2(3x − 8) + 9.",
+     "bytes": 20172
+    },
+    {
+     "path": "2.01a - Solving Equations with Variables on Both/How Many Solutions/02 - Moment 2 - Example 5.pdf",
+     "thumb": "thumbs/2.01a - Solving Equations with Variables on Both/How Many Solutions/02 - Moment 2 - Example 5.jpg",
+     "activity": "How Many Solutions?",
+     "label": "Solve the equation −10 + 6x + 8 = 4x − 2 + 2x.",
+     "bytes": 19283
+    }
+   ]
+  },
+  {
+   "page": "2-01b-writing-and-solving-linear-equations-in-one-variable-modeling-real-world-situations.html",
+   "heading": "Lesson 2.01b",
+   "title": "Writing and Solving Linear Equations in One Variable Modeling Real-World Situations",
+   "folder": "2.01b - Writing and Solving Linear Equations in",
+   "combined": {
+    "path": "2.01b - Writing and Solving Linear Equations in/Lesson 2.01b - all cards.pdf",
+    "bytes": 26392
+   },
+   "files": [
+    {
+     "path": "2.01b - Writing and Solving Linear Equations in/Words to an Equation/01 - Sign - Writing and Solving Linear Equations in One Variable.pdf",
+     "thumb": "thumbs/2.01b - Writing and Solving Linear Equations in/Words to an Equation/01 - Sign - Writing and Solving Linear Equations in One Variable.jpg",
+     "activity": "Words to an Equation",
+     "label": "Writing and Solving Linear Equations in One Variable",
+     "bytes": 19156
+    },
+    {
+     "path": "2.01b - Writing and Solving Linear Equations in/Words to an Equation/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.01b - Writing and Solving Linear Equations in/Words to an Equation/02 - Moment 1 - Example 1.jpg",
+     "activity": "Words to an Equation",
+     "label": "A guitar costs $480. You have saved $90, and you plan to save $30 each week. In how many weeks can you buy the guitar? (made-up numbers)",
+     "bytes": 22848
+    }
+   ]
+  },
+  {
+   "page": "2-02a-defining-simple-interest.html",
+   "heading": "Lesson 2.02a",
+   "title": "Defining Simple Interest",
+   "folder": "2.02a - Defining Simple Interest",
+   "combined": {
+    "path": "2.02a - Defining Simple Interest/Lesson 2.02a - all cards.pdf",
+    "bytes": 69666
+   },
+   "files": [
+    {
+     "path": "2.02a - Defining Simple Interest/Finding the Interest/01 - Sign - Defining Simple Interest.pdf",
+     "thumb": "thumbs/2.02a - Defining Simple Interest/Finding the Interest/01 - Sign - Defining Simple Interest.jpg",
+     "activity": "Finding the Interest",
+     "label": "Defining Simple Interest",
+     "bytes": 18035
+    },
+    {
+     "path": "2.02a - Defining Simple Interest/Equal Steps, Straight Line/01 - Why the Graph Is a Line.pdf",
+     "thumb": "thumbs/2.02a - Defining Simple Interest/Equal Steps, Straight Line/01 - Why the Graph Is a Line.jpg",
+     "activity": "Equal Steps, Straight Line",
+     "label": "Why the Graph Is a Line",
+     "bytes": 67521
+    }
+   ]
+  },
+  {
+   "page": "2-02b-solving-simple-interest-problems.html",
+   "heading": "Lesson 2.02b",
+   "title": "Solving Simple Interest Problems",
+   "folder": "2.02b - Solving Simple Interest Problems",
+   "combined": {
+    "path": "2.02b - Solving Simple Interest Problems/Lesson 2.02b - all cards.pdf",
+    "bytes": 24754
+   },
+   "files": [
+    {
+     "path": "2.02b - Solving Simple Interest Problems/The Interest Formula/01 - Sign - Solving Simple Interest Problems.pdf",
+     "thumb": "thumbs/2.02b - Solving Simple Interest Problems/The Interest Formula/01 - Sign - Solving Simple Interest Problems.jpg",
+     "activity": "The Interest Formula",
+     "label": "Solving Simple Interest Problems",
+     "bytes": 18670
+    },
+    {
+     "path": "2.02b - Solving Simple Interest Problems/The Total Amount/01 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/2.02b - Solving Simple Interest Problems/The Total Amount/01 - Moment 1 - Example 3.jpg",
+     "activity": "The Total Amount",
+     "label": "A loan of $1,500 has an annual simple interest rate of 6% (made-up numbers). The total amount paid back is $1,950. How long was the loan?",
+     "bytes": 22110
+    }
+   ]
+  },
+  {
+   "page": "2-03a-solving-two-step-linear-inequalities.html",
+   "heading": "Lesson 2.03a",
+   "title": "Solving Two-Step Linear Inequalities",
+   "folder": "2.03a - Solving Two-Step Linear Inequalities",
+   "combined": {
+    "path": "2.03a - Solving Two-Step Linear Inequalities/Lesson 2.03a - all cards.pdf",
+    "bytes": 64325
+   },
+   "files": [
+    {
+     "path": "2.03a - Solving Two-Step Linear Inequalities/Two Steps/01 - Sign - Solving Two-Step Linear Inequalities.pdf",
+     "thumb": "thumbs/2.03a - Solving Two-Step Linear Inequalities/Two Steps/01 - Sign - Solving Two-Step Linear Inequalities.jpg",
+     "activity": "Two Steps",
+     "label": "Solving Two-Step Linear Inequalities",
+     "bytes": 18430
+    },
+    {
+     "path": "2.03a - Solving Two-Step Linear Inequalities/Two Steps/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.03a - Solving Two-Step Linear Inequalities/Two Steps/02 - Moment 1 - Example 1.jpg",
+     "activity": "Two Steps",
+     "label": "Solve the linear inequality 7x − 16 ≥ 47.",
+     "bytes": 19808
+    },
+    {
+     "path": "2.03a - Solving Two-Step Linear Inequalities/Graph the Solution/01 - Circles and Shading.pdf",
+     "thumb": "thumbs/2.03a - Solving Two-Step Linear Inequalities/Graph the Solution/01 - Circles and Shading.jpg",
+     "activity": "Graph the Solution",
+     "label": "Circles and Shading",
+     "bytes": 26831
+    },
+    {
+     "path": "2.03a - Solving Two-Step Linear Inequalities/Graph the Solution/02 - Example 1, continued.pdf",
+     "thumb": "thumbs/2.03a - Solving Two-Step Linear Inequalities/Graph the Solution/02 - Example 1, continued.jpg",
+     "activity": "Graph the Solution",
+     "label": "Example 1, continued",
+     "bytes": 29882
+    },
+    {
+     "path": "2.03a - Solving Two-Step Linear Inequalities/Flip the Sign/01 - Example 2.pdf",
+     "thumb": "thumbs/2.03a - Solving Two-Step Linear Inequalities/Flip the Sign/01 - Example 2.jpg",
+     "activity": "Flip the Sign",
+     "label": "Example 2",
+     "bytes": 27391
+    },
+    {
+     "path": "2.03a - Solving Two-Step Linear Inequalities/Flip the Sign/02 - Example 3.pdf",
+     "thumb": "thumbs/2.03a - Solving Two-Step Linear Inequalities/Flip the Sign/02 - Example 3.jpg",
+     "activity": "Flip the Sign",
+     "label": "Example 3",
+     "bytes": 27340
+    }
+   ]
+  },
+  {
+   "page": "2-03b-solving-multi-step-linear-inequalities.html",
+   "heading": "Lesson 2.03b",
+   "title": "Solving Multi-Step Linear Inequalities",
+   "folder": "2.03b - Solving Multi-Step Linear Inequalities",
+   "combined": {
+    "path": "2.03b - Solving Multi-Step Linear Inequalities/Lesson 2.03b - all cards.pdf",
+    "bytes": 64545
+   },
+   "files": [
+    {
+     "path": "2.03b - Solving Multi-Step Linear Inequalities/Solve It/01 - Sign - Solving Multi-Step Linear Inequalities.pdf",
+     "thumb": "thumbs/2.03b - Solving Multi-Step Linear Inequalities/Solve It/01 - Sign - Solving Multi-Step Linear Inequalities.jpg",
+     "activity": "Solve It",
+     "label": "Solving Multi-Step Linear Inequalities",
+     "bytes": 17922
+    },
+    {
+     "path": "2.03b - Solving Multi-Step Linear Inequalities/Solve It/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.03b - Solving Multi-Step Linear Inequalities/Solve It/02 - Moment 1 - Example 1.jpg",
+     "activity": "Solve It",
+     "label": "Solve the inequality −3x + 11 ≥ −5x + 7.",
+     "bytes": 19823
+    },
+    {
+     "path": "2.03b - Solving Multi-Step Linear Inequalities/Graph It/01 - Circles and Shading.pdf",
+     "thumb": "thumbs/2.03b - Solving Multi-Step Linear Inequalities/Graph It/01 - Circles and Shading.jpg",
+     "activity": "Graph It",
+     "label": "Circles and Shading",
+     "bytes": 25066
+    },
+    {
+     "path": "2.03b - Solving Multi-Step Linear Inequalities/Graph It/02 - Example 2.pdf",
+     "thumb": "thumbs/2.03b - Solving Multi-Step Linear Inequalities/Graph It/02 - Example 2.jpg",
+     "activity": "Graph It",
+     "label": "Example 2",
+     "bytes": 24901
+    },
+    {
+     "path": "2.03b - Solving Multi-Step Linear Inequalities/Simplify First/01 - Example 3.pdf",
+     "thumb": "thumbs/2.03b - Solving Multi-Step Linear Inequalities/Simplify First/01 - Example 3.jpg",
+     "activity": "Simplify First",
+     "label": "Example 3",
+     "bytes": 26804
+    },
+    {
+     "path": "2.03b - Solving Multi-Step Linear Inequalities/Simplify First/02 - Test a Number on Each Side.pdf",
+     "thumb": "thumbs/2.03b - Solving Multi-Step Linear Inequalities/Simplify First/02 - Test a Number on Each Side.jpg",
+     "activity": "Simplify First",
+     "label": "Test a Number on Each Side",
+     "bytes": 32779
+    }
+   ]
+  },
+  {
+   "page": "2-03c-interpreting-compound-inequalities-and-their-graphs.html",
+   "heading": "Lesson 2.03c",
+   "title": "Interpreting Compound Inequalities and Their Graphs",
+   "folder": "2.03c - Interpreting Compound Inequalities and T",
+   "combined": {
+    "path": "2.03c - Interpreting Compound Inequalities and T/Lesson 2.03c - all cards.pdf",
+    "bytes": 84821
+   },
+   "files": [
+    {
+     "path": "2.03c - Interpreting Compound Inequalities and T/And, Or/01 - Sign - Interpreting Compound Inequalities and Their Graphs.pdf",
+     "thumb": "thumbs/2.03c - Interpreting Compound Inequalities and T/And, Or/01 - Sign - Interpreting Compound Inequalities and Their Graphs.jpg",
+     "activity": "And, Or",
+     "label": "Interpreting Compound Inequalities and Their Graphs",
+     "bytes": 19176
+    },
+    {
+     "path": "2.03c - Interpreting Compound Inequalities and T/And, Or/02 - Example 1.pdf",
+     "thumb": "thumbs/2.03c - Interpreting Compound Inequalities and T/And, Or/02 - Example 1.jpg",
+     "activity": "And, Or",
+     "label": "Example 1",
+     "bytes": 29844
+    },
+    {
+     "path": "2.03c - Interpreting Compound Inequalities and T/And, Or/03 - Example 2.pdf",
+     "thumb": "thumbs/2.03c - Interpreting Compound Inequalities and T/And, Or/03 - Example 2.jpg",
+     "activity": "And, Or",
+     "label": "Example 2",
+     "bytes": 29484
+    },
+    {
+     "path": "2.03c - Interpreting Compound Inequalities and T/And The Overlap/01 - Example 3.pdf",
+     "thumb": "thumbs/2.03c - Interpreting Compound Inequalities and T/And The Overlap/01 - Example 3.jpg",
+     "activity": "And: The Overlap",
+     "label": "Example 3",
+     "bytes": 29655
+    },
+    {
+     "path": "2.03c - Interpreting Compound Inequalities and T/And The Overlap/02 - Example 4.pdf",
+     "thumb": "thumbs/2.03c - Interpreting Compound Inequalities and T/And The Overlap/02 - Example 4.jpg",
+     "activity": "And: The Overlap",
+     "label": "Example 4",
+     "bytes": 29670
+    },
+    {
+     "path": "2.03c - Interpreting Compound Inequalities and T/Or Two Regions/01 - Example 5.pdf",
+     "thumb": "thumbs/2.03c - Interpreting Compound Inequalities and T/Or Two Regions/01 - Example 5.jpg",
+     "activity": "Or: Two Regions",
+     "label": "Example 5",
+     "bytes": 31032
+    }
+   ]
+  },
+  {
+   "page": "2-03d-solving-compound-linear-inequalities.html",
+   "heading": "Lesson 2.03d",
+   "title": "Solving Compound Linear Inequalities",
+   "folder": "2.03d - Solving Compound Linear Inequalities",
+   "combined": {
+    "path": "2.03d - Solving Compound Linear Inequalities/Lesson 2.03d - all cards.pdf",
+    "bytes": 76048
+   },
+   "files": [
+    {
+     "path": "2.03d - Solving Compound Linear Inequalities/And or Or/01 - Sign - Solving Compound Linear Inequalities.pdf",
+     "thumb": "thumbs/2.03d - Solving Compound Linear Inequalities/And or Or/01 - Sign - Solving Compound Linear Inequalities.jpg",
+     "activity": "And or Or",
+     "label": "Solving Compound Linear Inequalities",
+     "bytes": 18531
+    },
+    {
+     "path": "2.03d - Solving Compound Linear Inequalities/Solve an And/01 - Example 1.pdf",
+     "thumb": "thumbs/2.03d - Solving Compound Linear Inequalities/Solve an And/01 - Example 1.jpg",
+     "activity": "Solve an And",
+     "label": "Example 1",
+     "bytes": 27921
+    },
+    {
+     "path": "2.03d - Solving Compound Linear Inequalities/Solve an And/02 - Example 2.pdf",
+     "thumb": "thumbs/2.03d - Solving Compound Linear Inequalities/Solve an And/02 - Example 2.jpg",
+     "activity": "Solve an And",
+     "label": "Example 2",
+     "bytes": 27591
+    },
+    {
+     "path": "2.03d - Solving Compound Linear Inequalities/Solve an And/03 - Example 3.pdf",
+     "thumb": "thumbs/2.03d - Solving Compound Linear Inequalities/Solve an And/03 - Example 3.jpg",
+     "activity": "Solve an And",
+     "label": "Example 3",
+     "bytes": 26883
+    },
+    {
+     "path": "2.03d - Solving Compound Linear Inequalities/Solve an Or/01 - Example 4.pdf",
+     "thumb": "thumbs/2.03d - Solving Compound Linear Inequalities/Solve an Or/01 - Example 4.jpg",
+     "activity": "Solve an Or",
+     "label": "Example 4",
+     "bytes": 29264
+    },
+    {
+     "path": "2.03d - Solving Compound Linear Inequalities/Solve an Or/02 - Example 5.pdf",
+     "thumb": "thumbs/2.03d - Solving Compound Linear Inequalities/Solve an Or/02 - Example 5.jpg",
+     "activity": "Solve an Or",
+     "label": "Example 5",
+     "bytes": 29415
+    }
+   ]
+  },
+  {
+   "page": "2-04a-solutions-of-an-absolute-value.html",
+   "heading": "Lesson 2.04a",
+   "title": "Solutions of an Absolute Value",
+   "folder": "2.04a - Solutions of an Absolute Value",
+   "combined": {
+    "path": "2.04a - Solutions of an Absolute Value/Lesson 2.04a - all cards.pdf",
+    "bytes": 109669
+   },
+   "files": [
+    {
+     "path": "2.04a - Solutions of an Absolute Value/Distance from Zero/01 - Sign - Solutions of an Absolute Value.pdf",
+     "thumb": "thumbs/2.04a - Solutions of an Absolute Value/Distance from Zero/01 - Sign - Solutions of an Absolute Value.jpg",
+     "activity": "Distance from Zero",
+     "label": "Solutions of an Absolute Value",
+     "bytes": 18823
+    },
+    {
+     "path": "2.04a - Solutions of an Absolute Value/Distance from Zero/02 - One Positive, One Negative.pdf",
+     "thumb": "thumbs/2.04a - Solutions of an Absolute Value/Distance from Zero/02 - One Positive, One Negative.jpg",
+     "activity": "Distance from Zero",
+     "label": "One Positive, One Negative",
+     "bytes": 32734
+    },
+    {
+     "path": "2.04a - Solutions of an Absolute Value/Distance from Zero/03 - Three Units Each Way.pdf",
+     "thumb": "thumbs/2.04a - Solutions of an Absolute Value/Distance from Zero/03 - Three Units Each Way.jpg",
+     "activity": "Distance from Zero",
+     "label": "Three Units Each Way",
+     "bytes": 35853
+    },
+    {
+     "path": "2.04a - Solutions of an Absolute Value/Solution Sets/01 - Example 1.pdf",
+     "thumb": "thumbs/2.04a - Solutions of an Absolute Value/Solution Sets/01 - Example 1.jpg",
+     "activity": "Solution Sets",
+     "label": "Example 1",
+     "bytes": 31580
+    },
+    {
+     "path": "2.04a - Solutions of an Absolute Value/Solution Sets/02 - Example 2.pdf",
+     "thumb": "thumbs/2.04a - Solutions of an Absolute Value/Solution Sets/02 - Example 2.jpg",
+     "activity": "Solution Sets",
+     "label": "Example 2",
+     "bytes": 36773
+    },
+    {
+     "path": "2.04a - Solutions of an Absolute Value/Two, One, or None/01 - Two Locations.pdf",
+     "thumb": "thumbs/2.04a - Solutions of an Absolute Value/Two, One, or None/01 - Two Locations.jpg",
+     "activity": "Two, One, or None",
+     "label": "Two Locations",
+     "bytes": 36642
+    }
+   ]
+  },
+  {
+   "page": "2-04b-solving-one-step-absolute-value-equations.html",
+   "heading": "Lesson 2.04b",
+   "title": "Solving One-Step Absolute Value Equations",
+   "folder": "2.04b - Solving One-Step Absolute Value Equation",
+   "combined": {
+    "path": "2.04b - Solving One-Step Absolute Value Equation/Lesson 2.04b - all cards.pdf",
+    "bytes": 42121
+   },
+   "files": [
+    {
+     "path": "2.04b - Solving One-Step Absolute Value Equation/Multiply or Divide/01 - Sign - Solving One-Step Absolute Value Equations.pdf",
+     "thumb": "thumbs/2.04b - Solving One-Step Absolute Value Equation/Multiply or Divide/01 - Sign - Solving One-Step Absolute Value Equations.jpg",
+     "activity": "Multiply or Divide",
+     "label": "Solving One-Step Absolute Value Equations",
+     "bytes": 19443
+    },
+    {
+     "path": "2.04b - Solving One-Step Absolute Value Equation/Multiply or Divide/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.04b - Solving One-Step Absolute Value Equation/Multiply or Divide/02 - Moment 1 - Example 1.jpg",
+     "activity": "Multiply or Divide",
+     "label": "Solve the equation |5x| = 1.25.",
+     "bytes": 18734
+    },
+    {
+     "path": "2.04b - Solving One-Step Absolute Value Equation/Multiply or Divide/03 - Moment 2 - Example 3.pdf",
+     "thumb": "thumbs/2.04b - Solving One-Step Absolute Value Equation/Multiply or Divide/03 - Moment 2 - Example 3.jpg",
+     "activity": "Multiply or Divide",
+     "label": "Solve the equation 7|x| = 35.",
+     "bytes": 19376
+    },
+    {
+     "path": "2.04b - Solving One-Step Absolute Value Equation/Add or Subtract/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/2.04b - Solving One-Step Absolute Value Equation/Add or Subtract/01 - Moment 1 - Example 4.jpg",
+     "activity": "Add or Subtract",
+     "label": "Solve the equation |8.5 + x| = 1.25.",
+     "bytes": 19715
+    },
+    {
+     "path": "2.04b - Solving One-Step Absolute Value Equation/Add or Subtract/02 - Moment 2 - Example 5.pdf",
+     "thumb": "thumbs/2.04b - Solving One-Step Absolute Value Equation/Add or Subtract/02 - Moment 2 - Example 5.jpg",
+     "activity": "Add or Subtract",
+     "label": "Solve the equation |x − 11| = 8.",
+     "bytes": 19311
+    },
+    {
+     "path": "2.04b - Solving One-Step Absolute Value Equation/Add or Subtract/03 - Moment 3 - Example 6.pdf",
+     "thumb": "thumbs/2.04b - Solving One-Step Absolute Value Equation/Add or Subtract/03 - Moment 3 - Example 6.jpg",
+     "activity": "Add or Subtract",
+     "label": "Solve the equation 7 + |x| = 18.",
+     "bytes": 19543
+    },
+    {
+     "path": "2.04b - Solving One-Step Absolute Value Equation/No Solution/01 - Moment 1 - Example 7.pdf",
+     "thumb": "thumbs/2.04b - Solving One-Step Absolute Value Equation/No Solution/01 - Moment 1 - Example 7.jpg",
+     "activity": "No Solution?",
+     "label": "Solve the equation |x| − 15 = −9.",
+     "bytes": 19214
+    },
+    {
+     "path": "2.04b - Solving One-Step Absolute Value Equation/No Solution/02 - Moment 2 - Example 8.pdf",
+     "thumb": "thumbs/2.04b - Solving One-Step Absolute Value Equation/No Solution/02 - Moment 2 - Example 8.jpg",
+     "activity": "No Solution?",
+     "label": "Solve the equation |x − 15| = −9.",
+     "bytes": 19215
+    },
+    {
+     "path": "2.04b - Solving One-Step Absolute Value Equation/No Solution/03 - Absolute Value in the Real World.pdf",
+     "thumb": "thumbs/2.04b - Solving One-Step Absolute Value Equation/No Solution/03 - Absolute Value in the Real World.jpg",
+     "activity": "No Solution?",
+     "label": "Absolute Value in the Real World",
+     "bytes": 30068
+    }
+   ]
+  },
+  {
+   "page": "2-04c-solving-two-step-absolute-value-equations.html",
+   "heading": "Lesson 2.04c",
+   "title": "Solving Two-Step Absolute Value Equations",
+   "folder": "2.04c - Solving Two-Step Absolute Value Equation",
+   "combined": {
+    "path": "2.04c - Solving Two-Step Absolute Value Equation/Lesson 2.04c - all cards.pdf",
+    "bytes": 32803
+   },
+   "files": [
+    {
+     "path": "2.04c - Solving Two-Step Absolute Value Equation/Split Into Two/01 - Sign - Solving Two-Step Absolute Value Equations.pdf",
+     "thumb": "thumbs/2.04c - Solving Two-Step Absolute Value Equation/Split Into Two/01 - Sign - Solving Two-Step Absolute Value Equations.jpg",
+     "activity": "Split Into Two",
+     "label": "Solving Two-Step Absolute Value Equations",
+     "bytes": 19169
+    },
+    {
+     "path": "2.04c - Solving Two-Step Absolute Value Equation/Split Into Two/02 - Example 1.pdf",
+     "thumb": "thumbs/2.04c - Solving Two-Step Absolute Value Equation/Split Into Two/02 - Example 1.jpg",
+     "activity": "Split Into Two",
+     "label": "Example 1",
+     "bytes": 25708
+    },
+    {
+     "path": "2.04c - Solving Two-Step Absolute Value Equation/Two, One, or None/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/2.04c - Solving Two-Step Absolute Value Equation/Two, One, or None/01 - Moment 1 - Example 4.jpg",
+     "activity": "Two, One, or None",
+     "label": "Solve the equation 3|x − 4| + 7 = 7.",
+     "bytes": 19548
+    },
+    {
+     "path": "2.04c - Solving Two-Step Absolute Value Equation/Two, One, or None/02 - Moment 2 - Example 5.pdf",
+     "thumb": "thumbs/2.04c - Solving Two-Step Absolute Value Equation/Two, One, or None/02 - Moment 2 - Example 5.jpg",
+     "activity": "Two, One, or None",
+     "label": "Solve the equation 2|x + 1| + 9 = 3.",
+     "bytes": 19503
+    }
+   ]
+  },
+  {
+   "page": "2-04d-solving-absolute-value-inequalities.html",
+   "heading": "Lesson 2.04d",
+   "title": "Solving Absolute Value Inequalities",
+   "folder": "2.04d - Solving Absolute Value Inequalities",
+   "combined": {
+    "path": "2.04d - Solving Absolute Value Inequalities/Lesson 2.04d - all cards.pdf",
+    "bytes": 88069
+   },
+   "files": [
+    {
+     "path": "2.04d - Solving Absolute Value Inequalities/Distance and Sets/01 - Sign - Solving Absolute Value Inequalities.pdf",
+     "thumb": "thumbs/2.04d - Solving Absolute Value Inequalities/Distance and Sets/01 - Sign - Solving Absolute Value Inequalities.jpg",
+     "activity": "Distance and Sets",
+     "label": "Solving Absolute Value Inequalities",
+     "bytes": 17968
+    },
+    {
+     "path": "2.04d - Solving Absolute Value Inequalities/Distance and Sets/02 - Absolute Value Is a Distance.pdf",
+     "thumb": "thumbs/2.04d - Solving Absolute Value Inequalities/Distance and Sets/02 - Absolute Value Is a Distance.jpg",
+     "activity": "Distance and Sets",
+     "label": "Absolute Value Is a Distance",
+     "bytes": 43684
+    },
+    {
+     "path": "2.04d - Solving Absolute Value Inequalities/Greater Than Or/01 - Example 1.pdf",
+     "thumb": "thumbs/2.04d - Solving Absolute Value Inequalities/Greater Than Or/01 - Example 1.jpg",
+     "activity": "Greater Than: Or",
+     "label": "Example 1",
+     "bytes": 27194
+    },
+    {
+     "path": "2.04d - Solving Absolute Value Inequalities/Greater Than Or/02 - Example 2.pdf",
+     "thumb": "thumbs/2.04d - Solving Absolute Value Inequalities/Greater Than Or/02 - Example 2.jpg",
+     "activity": "Greater Than: Or",
+     "label": "Example 2",
+     "bytes": 27620
+    },
+    {
+     "path": "2.04d - Solving Absolute Value Inequalities/Less Than And/01 - Example 3.pdf",
+     "thumb": "thumbs/2.04d - Solving Absolute Value Inequalities/Less Than And/01 - Example 3.jpg",
+     "activity": "Less Than: And",
+     "label": "Example 3",
+     "bytes": 27576
+    },
+    {
+     "path": "2.04d - Solving Absolute Value Inequalities/Less Than And/02 - Example 4.pdf",
+     "thumb": "thumbs/2.04d - Solving Absolute Value Inequalities/Less Than And/02 - Example 4.jpg",
+     "activity": "Less Than: And",
+     "label": "Example 4",
+     "bytes": 26186
+    }
+   ]
+  },
+  {
+   "page": "2-05a-rearranging-formulas-and-equations.html",
+   "heading": "Lesson 2.05a",
+   "title": "Rearranging Formulas and Equations",
+   "folder": "2.05a - Rearranging Formulas and Equations",
+   "combined": {
+    "path": "2.05a - Rearranging Formulas and Equations/Lesson 2.05a - all cards.pdf",
+    "bytes": 30312
+   },
+   "files": [
+    {
+     "path": "2.05a - Rearranging Formulas and Equations/Same Moves, New Letters/01 - Sign - Rearranging Formulas and Equations.pdf",
+     "thumb": "thumbs/2.05a - Rearranging Formulas and Equations/Same Moves, New Letters/01 - Sign - Rearranging Formulas and Equations.jpg",
+     "activity": "Same Moves, New Letters",
+     "label": "Rearranging Formulas and Equations",
+     "bytes": 19369
+    },
+    {
+     "path": "2.05a - Rearranging Formulas and Equations/Same Moves, New Letters/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.05a - Rearranging Formulas and Equations/Same Moves, New Letters/02 - Moment 1 - Example 1.jpg",
+     "activity": "Same Moves, New Letters",
+     "label": "Isolate the variable m in the equation y = mx + b.",
+     "bytes": 19206
+    },
+    {
+     "path": "2.05a - Rearranging Formulas and Equations/Undo a Square/01 - Subtract, Then Take the Root.pdf",
+     "thumb": "thumbs/2.05a - Rearranging Formulas and Equations/Undo a Square/01 - Subtract, Then Take the Root.jpg",
+     "activity": "Undo a Square",
+     "label": "Subtract, Then Take the Root",
+     "bytes": 24136
+    }
+   ]
+  },
+  {
+   "page": "3-01a-determining-key-features-of-a-linear-relationship.html",
+   "heading": "Lesson 3.01a",
+   "title": "Determining Key Features of a Linear Relationship",
+   "folder": "3.01a - Determining Key Features of a Linear Rel",
+   "combined": {
+    "path": "3.01a - Determining Key Features of a Linear Rel/Lesson 3.01a - all cards.pdf",
+    "bytes": 118627
+   },
+   "files": [
+    {
+     "path": "3.01a - Determining Key Features of a Linear Rel/Key Features/01 - Sign - Determining Key Features of a Linear Relationship.pdf",
+     "thumb": "thumbs/3.01a - Determining Key Features of a Linear Rel/Key Features/01 - Sign - Determining Key Features of a Linear Relationship.jpg",
+     "activity": "Key Features",
+     "label": "Determining Key Features of a Linear Relationship",
+     "bytes": 19233
+    },
+    {
+     "path": "3.01a - Determining Key Features of a Linear Rel/Key Features/02 - Slope.pdf",
+     "thumb": "thumbs/3.01a - Determining Key Features of a Linear Rel/Key Features/02 - Slope.jpg",
+     "activity": "Key Features",
+     "label": "Slope",
+     "bytes": 20979
+    },
+    {
+     "path": "3.01a - Determining Key Features of a Linear Rel/Key Features/03 - Slope.pdf",
+     "thumb": "thumbs/3.01a - Determining Key Features of a Linear Rel/Key Features/03 - Slope.jpg",
+     "activity": "Key Features",
+     "label": "Slope",
+     "bytes": 20932
+    },
+    {
+     "path": "3.01a - Determining Key Features of a Linear Rel/Key Features/04 - Slope.pdf",
+     "thumb": "thumbs/3.01a - Determining Key Features of a Linear Rel/Key Features/04 - Slope.jpg",
+     "activity": "Key Features",
+     "label": "Slope",
+     "bytes": 19545
+    },
+    {
+     "path": "3.01a - Determining Key Features of a Linear Rel/Slope-Intercept Form/01 - Example 1.pdf",
+     "thumb": "thumbs/3.01a - Determining Key Features of a Linear Rel/Slope-Intercept Form/01 - Example 1.jpg",
+     "activity": "Slope-Intercept Form",
+     "label": "Example 1",
+     "bytes": 59290
+    },
+    {
+     "path": "3.01a - Determining Key Features of a Linear Rel/Point-Slope and Standard Form/01 - Example 3.pdf",
+     "thumb": "thumbs/3.01a - Determining Key Features of a Linear Rel/Point-Slope and Standard Form/01 - Example 3.jpg",
+     "activity": "Point-Slope and Standard Form",
+     "label": "Example 3",
+     "bytes": 55936
+    },
+    {
+     "path": "3.01a - Determining Key Features of a Linear Rel/Horizontal and Vertical Lines/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/3.01a - Determining Key Features of a Linear Rel/Horizontal and Vertical Lines/01 - Moment 1 - Example 4.jpg",
+     "activity": "Horizontal and Vertical Lines",
+     "label": "Find the key features of the linear equation y = 2, shown in the graph. Write the domain and range in set-builder notation.",
+     "bytes": 20912
+    },
+    {
+     "path": "3.01a - Determining Key Features of a Linear Rel/Horizontal and Vertical Lines/02 - Moment 2 - Example 5.pdf",
+     "thumb": "thumbs/3.01a - Determining Key Features of a Linear Rel/Horizontal and Vertical Lines/02 - Moment 2 - Example 5.jpg",
+     "activity": "Horizontal and Vertical Lines",
+     "label": "Find the key features of the linear equation x = −3, shown in the graph. Write the domain and range in set-builder notation.",
+     "bytes": 21502
+    }
+   ]
+  },
+  {
+   "page": "3-01b-graphing-linear-relationships-from-tables-and-written-descriptions.html",
+   "heading": "Lesson 3.01b",
+   "title": "Graphing Linear Relationships from Tables and Written Descriptions",
+   "folder": "3.01b - Graphing Linear Relationships from Table",
+   "combined": {
+    "path": "3.01b - Graphing Linear Relationships from Table/Lesson 3.01b - all cards.pdf",
+    "bytes": 212172
+   },
+   "files": [
+    {
+     "path": "3.01b - Graphing Linear Relationships from Table/Graph from a Table/01 - Sign - Graphing Linear Relationships from Tables and Written Descriptions.pdf",
+     "thumb": "thumbs/3.01b - Graphing Linear Relationships from Table/Graph from a Table/01 - Sign - Graphing Linear Relationships from Tables and Written Descriptions.jpg",
+     "activity": "Graph from a Table",
+     "label": "Graphing Linear Relationships from Tables and Written Descriptions",
+     "bytes": 20074
+    },
+    {
+     "path": "3.01b - Graphing Linear Relationships from Table/Graph from a Table/02 - Example 1.pdf",
+     "thumb": "thumbs/3.01b - Graphing Linear Relationships from Table/Graph from a Table/02 - Example 1.jpg",
+     "activity": "Graph from a Table",
+     "label": "Example 1",
+     "bytes": 71124
+    },
+    {
+     "path": "3.01b - Graphing Linear Relationships from Table/Find the Key Features/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/3.01b - Graphing Linear Relationships from Table/Find the Key Features/01 - Moment 1 - Example 2.jpg",
+     "activity": "Find the Key Features",
+     "label": "Identify the key features of the linear relationship you graphed in Example 1.",
+     "bytes": 19543
+    },
+    {
+     "path": "3.01b - Graphing Linear Relationships from Table/Graph from a Description/01 - When There Is No Table.pdf",
+     "thumb": "thumbs/3.01b - Graphing Linear Relationships from Table/Graph from a Description/01 - When There Is No Table.jpg",
+     "activity": "Graph from a Description",
+     "label": "When There Is No Table",
+     "bytes": 44096
+    },
+    {
+     "path": "3.01b - Graphing Linear Relationships from Table/Graph from a Description/02 - When There Is No Table.pdf",
+     "thumb": "thumbs/3.01b - Graphing Linear Relationships from Table/Graph from a Description/02 - When There Is No Table.jpg",
+     "activity": "Graph from a Description",
+     "label": "When There Is No Table",
+     "bytes": 44108
+    },
+    {
+     "path": "3.01b - Graphing Linear Relationships from Table/Graph from a Description/03 - When There Is No Table.pdf",
+     "thumb": "thumbs/3.01b - Graphing Linear Relationships from Table/Graph from a Description/03 - When There Is No Table.jpg",
+     "activity": "Graph from a Description",
+     "label": "When There Is No Table",
+     "bytes": 41338
+    },
+    {
+     "path": "3.01b - Graphing Linear Relationships from Table/Graph from a Description/04 - Example 3.pdf",
+     "thumb": "thumbs/3.01b - Graphing Linear Relationships from Table/Graph from a Description/04 - Example 3.jpg",
+     "activity": "Graph from a Description",
+     "label": "Example 3",
+     "bytes": 48210
+    },
+    {
+     "path": "3.01b - Graphing Linear Relationships from Table/Graph from a Description/05 - Example 4.pdf",
+     "thumb": "thumbs/3.01b - Graphing Linear Relationships from Table/Graph from a Description/05 - Example 4.jpg",
+     "activity": "Graph from a Description",
+     "label": "Example 4",
+     "bytes": 48860
+    }
+   ]
+  },
+  {
+   "page": "3-01c-graphing-linear-relationships-from-equations-and-written-descriptions.html",
+   "heading": "Lesson 3.01c",
+   "title": "Graphing Linear Relationships from Equations and Written Descriptions",
+   "folder": "3.01c - Graphing Linear Relationships from Equat",
+   "combined": {
+    "path": "3.01c - Graphing Linear Relationships from Equat/Lesson 3.01c - all cards.pdf",
+    "bytes": 304983
+   },
+   "files": [
+    {
+     "path": "3.01c - Graphing Linear Relationships from Equat/Slope-Intercept Form/01 - Sign - Graphing Linear Relationships from Equations and Written Descriptions.pdf",
+     "thumb": "thumbs/3.01c - Graphing Linear Relationships from Equat/Slope-Intercept Form/01 - Sign - Graphing Linear Relationships from Equations and Written Descriptions.jpg",
+     "activity": "Slope-Intercept Form",
+     "label": "Graphing Linear Relationships from Equations and Written Descriptions",
+     "bytes": 21476
+    },
+    {
+     "path": "3.01c - Graphing Linear Relationships from Equat/Slope-Intercept Form/02 - Points from a Table of Values.pdf",
+     "thumb": "thumbs/3.01c - Graphing Linear Relationships from Equat/Slope-Intercept Form/02 - Points from a Table of Values.jpg",
+     "activity": "Slope-Intercept Form",
+     "label": "Points from a Table of Values",
+     "bytes": 55287
+    },
+    {
+     "path": "3.01c - Graphing Linear Relationships from Equat/Slope-Intercept Form/03 - Example 1.pdf",
+     "thumb": "thumbs/3.01c - Graphing Linear Relationships from Equat/Slope-Intercept Form/03 - Example 1.jpg",
+     "activity": "Slope-Intercept Form",
+     "label": "Example 1",
+     "bytes": 47853
+    },
+    {
+     "path": "3.01c - Graphing Linear Relationships from Equat/Point-Slope Form/01 - Example 2.pdf",
+     "thumb": "thumbs/3.01c - Graphing Linear Relationships from Equat/Point-Slope Form/01 - Example 2.jpg",
+     "activity": "Point-Slope Form",
+     "label": "Example 2",
+     "bytes": 59512
+    },
+    {
+     "path": "3.01c - Graphing Linear Relationships from Equat/Standard Form/01 - Example 3.pdf",
+     "thumb": "thumbs/3.01c - Graphing Linear Relationships from Equat/Standard Form/01 - Example 3.jpg",
+     "activity": "Standard Form",
+     "label": "Example 3",
+     "bytes": 50702
+    },
+    {
+     "path": "3.01c - Graphing Linear Relationships from Equat/Written Descriptions/01 - Example 4.pdf",
+     "thumb": "thumbs/3.01c - Graphing Linear Relationships from Equat/Written Descriptions/01 - Example 4.jpg",
+     "activity": "Written Descriptions",
+     "label": "Example 4",
+     "bytes": 44898
+    },
+    {
+     "path": "3.01c - Graphing Linear Relationships from Equat/Written Descriptions/02 - Example 5.pdf",
+     "thumb": "thumbs/3.01c - Graphing Linear Relationships from Equat/Written Descriptions/02 - Example 5.jpg",
+     "activity": "Written Descriptions",
+     "label": "Example 5",
+     "bytes": 45518
+    },
+    {
+     "path": "3.01c - Graphing Linear Relationships from Equat/Written Descriptions/03 - Example 6.pdf",
+     "thumb": "thumbs/3.01c - Graphing Linear Relationships from Equat/Written Descriptions/03 - Example 6.jpg",
+     "activity": "Written Descriptions",
+     "label": "Example 6",
+     "bytes": 44284
+    },
+    {
+     "path": "3.01c - Graphing Linear Relationships from Equat/Written Descriptions/04 - Example 7.pdf",
+     "thumb": "thumbs/3.01c - Graphing Linear Relationships from Equat/Written Descriptions/04 - Example 7.jpg",
+     "activity": "Written Descriptions",
+     "label": "Example 7",
+     "bytes": 50649
+    },
+    {
+     "path": "3.01c - Graphing Linear Relationships from Equat/Written Descriptions/05 - When the Words Tell a Story.pdf",
+     "thumb": "thumbs/3.01c - Graphing Linear Relationships from Equat/Written Descriptions/05 - When the Words Tell a Story.jpg",
+     "activity": "Written Descriptions",
+     "label": "When the Words Tell a Story",
+     "bytes": 46995
+    }
+   ]
+  },
+  {
+   "page": "3-02a-writing-equations-from-a-graph.html",
+   "heading": "Lesson 3.02a",
+   "title": "Writing Equations from a Graph",
+   "folder": "3.02a - Writing Equations from a Graph",
+   "combined": {
+    "path": "3.02a - Writing Equations from a Graph/Lesson 3.02a - all cards.pdf",
+    "bytes": 161477
+   },
+   "files": [
+    {
+     "path": "3.02a - Writing Equations from a Graph/Slope-Intercept Form/01 - Sign - Writing Equations from a Graph.pdf",
+     "thumb": "thumbs/3.02a - Writing Equations from a Graph/Slope-Intercept Form/01 - Sign - Writing Equations from a Graph.jpg",
+     "activity": "Slope-Intercept Form",
+     "label": "Writing Equations from a Graph",
+     "bytes": 20766
+    },
+    {
+     "path": "3.02a - Writing Equations from a Graph/Slope-Intercept Form/02 - Example 1.pdf",
+     "thumb": "thumbs/3.02a - Writing Equations from a Graph/Slope-Intercept Form/02 - Example 1.jpg",
+     "activity": "Slope-Intercept Form",
+     "label": "Example 1",
+     "bytes": 55376
+    },
+    {
+     "path": "3.02a - Writing Equations from a Graph/Slope-Intercept Form/03 - When the Graph Tells a Story.pdf",
+     "thumb": "thumbs/3.02a - Writing Equations from a Graph/Slope-Intercept Form/03 - When the Graph Tells a Story.jpg",
+     "activity": "Slope-Intercept Form",
+     "label": "When the Graph Tells a Story",
+     "bytes": 83541
+    },
+    {
+     "path": "3.02a - Writing Equations from a Graph/Point-Slope Form/01 - Example 2.pdf",
+     "thumb": "thumbs/3.02a - Writing Equations from a Graph/Point-Slope Form/01 - Example 2.jpg",
+     "activity": "Point-Slope Form",
+     "label": "Example 2",
+     "bytes": 55540
+    }
+   ]
+  },
+  {
+   "page": "3-02b-writing-equations-from-a-table-of-values.html",
+   "heading": "Lesson 3.02b",
+   "title": "Writing Equations from a Table of Values",
+   "folder": "3.02b - Writing Equations from a Table of Values",
+   "combined": {
+    "path": "3.02b - Writing Equations from a Table of Values/Lesson 3.02b - all cards.pdf",
+    "bytes": 201685
+   },
+   "files": [
+    {
+     "path": "3.02b - Writing Equations from a Table of Values/Slope from a Table/01 - Sign - Writing Equations from a Table of Values.pdf",
+     "thumb": "thumbs/3.02b - Writing Equations from a Table of Values/Slope from a Table/01 - Sign - Writing Equations from a Table of Values.jpg",
+     "activity": "Slope from a Table",
+     "label": "Writing Equations from a Table of Values",
+     "bytes": 19483
+    },
+    {
+     "path": "3.02b - Writing Equations from a Table of Values/Slope-Intercept Form/01 - Example 1.pdf",
+     "thumb": "thumbs/3.02b - Writing Equations from a Table of Values/Slope-Intercept Form/01 - Example 1.jpg",
+     "activity": "Slope-Intercept Form",
+     "label": "Example 1",
+     "bytes": 71511
+    },
+    {
+     "path": "3.02b - Writing Equations from a Table of Values/Point-Slope Form/01 - Example 2.pdf",
+     "thumb": "thumbs/3.02b - Writing Equations from a Table of Values/Point-Slope Form/01 - Example 2.jpg",
+     "activity": "Point-Slope Form",
+     "label": "Example 2",
+     "bytes": 87043
+    },
+    {
+     "path": "3.02b - Writing Equations from a Table of Values/Real Situations/01 - Example 3.pdf",
+     "thumb": "thumbs/3.02b - Writing Equations from a Table of Values/Real Situations/01 - Example 3.jpg",
+     "activity": "Real Situations",
+     "label": "Example 3",
+     "bytes": 74303
+    }
+   ]
+  },
+  {
+   "page": "3-02c-writing-equations-from-a-written-description.html",
+   "heading": "Lesson 3.02c",
+   "title": "Writing Equations from a Written Description",
+   "folder": "3.02c - Writing Equations from a Written Descrip",
+   "combined": {
+    "path": "3.02c - Writing Equations from a Written Descrip/Lesson 3.02c - all cards.pdf",
+    "bytes": 70546
+   },
+   "files": [
+    {
+     "path": "3.02c - Writing Equations from a Written Descrip/Slope and y-Intercept/01 - Sign - Writing Equations from a Written Description.pdf",
+     "thumb": "thumbs/3.02c - Writing Equations from a Written Descrip/Slope and y-Intercept/01 - Sign - Writing Equations from a Written Description.jpg",
+     "activity": "Slope and y-Intercept",
+     "label": "Writing Equations from a Written Description",
+     "bytes": 20460
+    },
+    {
+     "path": "3.02c - Writing Equations from a Written Descrip/Slope and a Point/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/3.02c - Writing Equations from a Written Descrip/Slope and a Point/01 - Moment 1 - Example 2.jpg",
+     "activity": "Slope and a Point",
+     "label": "A linear relationship has a slope of −7 and passes through the point (5.2, −1). Write an equation to represent this linear relationship.",
+     "bytes": 20211
+    },
+    {
+     "path": "3.02c - Writing Equations from a Written Descrip/Two Points/01 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/3.02c - Writing Equations from a Written Descrip/Two Points/01 - Moment 1 - Example 3.jpg",
+     "activity": "Two Points",
+     "label": "The graph of a linear relationship passes through the two points (2, −2.4) and (−8, −7). Write an equation to represent the linear relationship.",
+     "bytes": 20980
+    },
+    {
+     "path": "3.02c - Writing Equations from a Written Descrip/Real Situations/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/3.02c - Writing Equations from a Written Descrip/Real Situations/01 - Moment 1 - Example 4.jpg",
+     "activity": "Real Situations",
+     "label": "A pottery studio charges an $18 initial fee plus $7 for each hour at the wheel (made-up numbers). Write an equation for the total cost, y, after x hours.",
+     "bytes": 22532
+    },
+    {
+     "path": "3.02c - Writing Equations from a Written Descrip/Real Situations/02 - Example 5.pdf",
+     "thumb": "thumbs/3.02c - Writing Equations from a Written Descrip/Real Situations/02 - Example 5.jpg",
+     "activity": "Real Situations",
+     "label": "Example 5",
+     "bytes": 59697
+    }
+   ]
+  },
+  {
+   "page": "3-02d-solving-linear-functions.html",
+   "heading": "Lesson 3.02d",
+   "title": "Solving Linear Functions",
+   "folder": "3.02d - Solving Linear Functions",
+   "combined": {
+    "path": "3.02d - Solving Linear Functions/Lesson 3.02d - all cards.pdf",
+    "bytes": 126150
+   },
+   "files": [
+    {
+     "path": "3.02d - Solving Linear Functions/Write the Equation/01 - Sign - Solving Linear Functions.pdf",
+     "thumb": "thumbs/3.02d - Solving Linear Functions/Write the Equation/01 - Sign - Solving Linear Functions.jpg",
+     "activity": "Write the Equation",
+     "label": "Solving Linear Functions",
+     "bytes": 19383
+    },
+    {
+     "path": "3.02d - Solving Linear Functions/Write the Equation/02 - Moment 1 - Example 1, Part A.pdf",
+     "thumb": "thumbs/3.02d - Solving Linear Functions/Write the Equation/02 - Moment 1 - Example 1, Part A.jpg",
+     "activity": "Write the Equation",
+     "label": "Write an equation in two variables for the water in the pool.",
+     "bytes": 19377
+    },
+    {
+     "path": "3.02d - Solving Linear Functions/Write the Equation/03 - Moment 2 - Example 2, Part A.pdf",
+     "thumb": "thumbs/3.02d - Solving Linear Functions/Write the Equation/03 - Moment 2 - Example 2, Part A.jpg",
+     "activity": "Write the Equation",
+     "label": "Write a linear equation for Jacob’s monthly earnings.",
+     "bytes": 19874
+    },
+    {
+     "path": "3.02d - Solving Linear Functions/Solve for x or y/01 - Example 1, Part B.pdf",
+     "thumb": "thumbs/3.02d - Solving Linear Functions/Solve for x or y/01 - Example 1, Part B.jpg",
+     "activity": "Solve for x or y",
+     "label": "Example 1, Part B",
+     "bytes": 67547
+    },
+    {
+     "path": "3.02d - Solving Linear Functions/Solve for x or y/02 - Moment 1 - Example 2, Part B.pdf",
+     "thumb": "thumbs/3.02d - Solving Linear Functions/Solve for x or y/02 - Moment 1 - Example 2, Part B.jpg",
+     "activity": "Solve for x or y",
+     "label": "If Jacob sells 30 items in a month, how much will he earn in total?",
+     "bytes": 19560
+    },
+    {
+     "path": "3.02d - Solving Linear Functions/Solve for x or y/03 - Moment 2 - Example 2, Part C.pdf",
+     "thumb": "thumbs/3.02d - Solving Linear Functions/Solve for x or y/03 - Moment 2 - Example 2, Part C.jpg",
+     "activity": "Solve for x or y",
+     "label": "What is the minimum number of items Jacob needs to sell to earn at least $3,700 in a month?",
+     "bytes": 20091
+    },
+    {
+     "path": "3.02d - Solving Linear Functions/Domain and Range/01 - Moment 1 - Example 1, Part C.pdf",
+     "thumb": "thumbs/3.02d - Solving Linear Functions/Domain and Range/01 - Moment 1 - Example 1, Part C.jpg",
+     "activity": "Domain and Range",
+     "label": "Find the domain and range of the pool relationship in terms of the context.",
+     "bytes": 18575
+    },
+    {
+     "path": "3.02d - Solving Linear Functions/Domain and Range/02 - Example 2, Part D.pdf",
+     "thumb": "thumbs/3.02d - Solving Linear Functions/Domain and Range/02 - Example 2, Part D.jpg",
+     "activity": "Domain and Range",
+     "label": "Example 2, Part D",
+     "bytes": 64593
+    }
+   ]
+  },
+  {
+   "page": "3-03a-explore-parallel-lines-equations-and-graphs.html",
+   "heading": "Lesson 3.03a",
+   "title": "Explore Parallel Lines' Equations and Graphs",
+   "folder": "3.03a - Explore Parallel Lines' Equations and Gr",
+   "combined": {
+    "path": "3.03a - Explore Parallel Lines' Equations and Gr/Lesson 3.03a - all cards.pdf",
+    "bytes": 168308
+   },
+   "files": [
+    {
+     "path": "3.03a - Explore Parallel Lines' Equations and Gr/What Makes Lines Parallel/01 - Sign - Explore Parallel Lines' Equations and Graphs.pdf",
+     "thumb": "thumbs/3.03a - Explore Parallel Lines' Equations and Gr/What Makes Lines Parallel/01 - Sign - Explore Parallel Lines' Equations and Graphs.jpg",
+     "activity": "What Makes Lines Parallel",
+     "label": "Explore Parallel Lines' Equations and Graphs",
+     "bytes": 20489
+    },
+    {
+     "path": "3.03a - Explore Parallel Lines' Equations and Gr/What Makes Lines Parallel/02 - Two Things to Check.pdf",
+     "thumb": "thumbs/3.03a - Explore Parallel Lines' Equations and Gr/What Makes Lines Parallel/02 - Two Things to Check.jpg",
+     "activity": "What Makes Lines Parallel",
+     "label": "Two Things to Check",
+     "bytes": 25908
+    },
+    {
+     "path": "3.03a - Explore Parallel Lines' Equations and Gr/What Makes Lines Parallel/03 - Two Things to Check.pdf",
+     "thumb": "thumbs/3.03a - Explore Parallel Lines' Equations and Gr/What Makes Lines Parallel/03 - Two Things to Check.jpg",
+     "activity": "What Makes Lines Parallel",
+     "label": "Two Things to Check",
+     "bytes": 25783
+    },
+    {
+     "path": "3.03a - Explore Parallel Lines' Equations and Gr/What Makes Lines Parallel/04 - Two Things to Check.pdf",
+     "thumb": "thumbs/3.03a - Explore Parallel Lines' Equations and Gr/What Makes Lines Parallel/04 - Two Things to Check.jpg",
+     "activity": "What Makes Lines Parallel",
+     "label": "Two Things to Check",
+     "bytes": 24938
+    },
+    {
+     "path": "3.03a - Explore Parallel Lines' Equations and Gr/From Equations/01 - Example 1.pdf",
+     "thumb": "thumbs/3.03a - Explore Parallel Lines' Equations and Gr/From Equations/01 - Example 1.jpg",
+     "activity": "From Equations",
+     "label": "Example 1",
+     "bytes": 75324
+    },
+    {
+     "path": "3.03a - Explore Parallel Lines' Equations and Gr/From Equations/02 - Infinitely Many Parallel Lines.pdf",
+     "thumb": "thumbs/3.03a - Explore Parallel Lines' Equations and Gr/From Equations/02 - Infinitely Many Parallel Lines.jpg",
+     "activity": "From Equations",
+     "label": "Infinitely Many Parallel Lines",
+     "bytes": 47660
+    },
+    {
+     "path": "3.03a - Explore Parallel Lines' Equations and Gr/From a Graph/01 - Example 2.pdf",
+     "thumb": "thumbs/3.03a - Explore Parallel Lines' Equations and Gr/From a Graph/01 - Example 2.jpg",
+     "activity": "From a Graph",
+     "label": "Example 2",
+     "bytes": 54174
+    }
+   ]
+  },
+  {
+   "page": "3-03b-writing-equations-of-parallel-lines.html",
+   "heading": "Lesson 3.03b",
+   "title": "Writing Equations of Parallel Lines",
+   "folder": "3.03b - Writing Equations of Parallel Lines",
+   "combined": {
+    "path": "3.03b - Writing Equations of Parallel Lines/Lesson 3.03b - all cards.pdf",
+    "bytes": 179343
+   },
+   "files": [
+    {
+     "path": "3.03b - Writing Equations of Parallel Lines/Same Slope/01 - Sign - Writing Equations of Parallel Lines.pdf",
+     "thumb": "thumbs/3.03b - Writing Equations of Parallel Lines/Same Slope/01 - Sign - Writing Equations of Parallel Lines.jpg",
+     "activity": "Same Slope",
+     "label": "Writing Equations of Parallel Lines",
+     "bytes": 17117
+    },
+    {
+     "path": "3.03b - Writing Equations of Parallel Lines/Through a Point/01 - Example 1.pdf",
+     "thumb": "thumbs/3.03b - Writing Equations of Parallel Lines/Through a Point/01 - Example 1.jpg",
+     "activity": "Through a Point",
+     "label": "Example 1",
+     "bytes": 68122
+    },
+    {
+     "path": "3.03b - Writing Equations of Parallel Lines/From a Graph/01 - Example 2.pdf",
+     "thumb": "thumbs/3.03b - Writing Equations of Parallel Lines/From a Graph/01 - Example 2.jpg",
+     "activity": "From a Graph",
+     "label": "Example 2",
+     "bytes": 59188
+    },
+    {
+     "path": "3.03b - Writing Equations of Parallel Lines/From a Graph/02 - Flat and Vertical Lines.pdf",
+     "thumb": "thumbs/3.03b - Writing Equations of Parallel Lines/From a Graph/02 - Flat and Vertical Lines.jpg",
+     "activity": "From a Graph",
+     "label": "Flat and Vertical Lines",
+     "bytes": 50550
+    },
+    {
+     "path": "3.03b - Writing Equations of Parallel Lines/From a Graph/03 - Flat and Vertical Lines.pdf",
+     "thumb": "thumbs/3.03b - Writing Equations of Parallel Lines/From a Graph/03 - Flat and Vertical Lines.jpg",
+     "activity": "From a Graph",
+     "label": "Flat and Vertical Lines",
+     "bytes": 47113
+    }
+   ]
+  },
+  {
+   "page": "3-03c-explore-perpendicular-lines-equations-and-graphs.html",
+   "heading": "Lesson 3.03c",
+   "title": "Explore Perpendicular Lines' Equations and Graphs",
+   "folder": "3.03c - Explore Perpendicular Lines' Equations a",
+   "combined": {
+    "path": "3.03c - Explore Perpendicular Lines' Equations a/Lesson 3.03c - all cards.pdf",
+    "bytes": 150928
+   },
+   "files": [
+    {
+     "path": "3.03c - Explore Perpendicular Lines' Equations a/Opposite Reciprocals/01 - Sign - Explore Perpendicular Lines' Equations and Graphs.pdf",
+     "thumb": "thumbs/3.03c - Explore Perpendicular Lines' Equations a/Opposite Reciprocals/01 - Sign - Explore Perpendicular Lines' Equations and Graphs.jpg",
+     "activity": "Opposite Reciprocals",
+     "label": "Explore Perpendicular Lines' Equations and Graphs",
+     "bytes": 19390
+    },
+    {
+     "path": "3.03c - Explore Perpendicular Lines' Equations a/Compare the Equations/01 - Example 2.pdf",
+     "thumb": "thumbs/3.03c - Explore Perpendicular Lines' Equations a/Compare the Equations/01 - Example 2.jpg",
+     "activity": "Compare the Equations",
+     "label": "Example 2",
+     "bytes": 72447
+    },
+    {
+     "path": "3.03c - Explore Perpendicular Lines' Equations a/Compare the Equations/02 - Perpendicular, Parallel or Neither.pdf",
+     "thumb": "thumbs/3.03c - Explore Perpendicular Lines' Equations a/Compare the Equations/02 - Perpendicular, Parallel or Neither.jpg",
+     "activity": "Compare the Equations",
+     "label": "Perpendicular, Parallel or Neither?",
+     "bytes": 27589
+    },
+    {
+     "path": "3.03c - Explore Perpendicular Lines' Equations a/Compare the Equations/03 - Perpendicular, Parallel or Neither.pdf",
+     "thumb": "thumbs/3.03c - Explore Perpendicular Lines' Equations a/Compare the Equations/03 - Perpendicular, Parallel or Neither.jpg",
+     "activity": "Compare the Equations",
+     "label": "Perpendicular, Parallel or Neither?",
+     "bytes": 28083
+    },
+    {
+     "path": "3.03c - Explore Perpendicular Lines' Equations a/Compare the Equations/04 - Perpendicular, Parallel or Neither.pdf",
+     "thumb": "thumbs/3.03c - Explore Perpendicular Lines' Equations a/Compare the Equations/04 - Perpendicular, Parallel or Neither.jpg",
+     "activity": "Compare the Equations",
+     "label": "Perpendicular, Parallel or Neither?",
+     "bytes": 27933
+    },
+    {
+     "path": "3.03c - Explore Perpendicular Lines' Equations a/Compare the Equations/05 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/3.03c - Explore Perpendicular Lines' Equations a/Compare the Equations/05 - Moment 1 - Example 4.jpg",
+     "activity": "Compare the Equations",
+     "label": "Decide whether each pair of lines is perpendicular, parallel or neither. Justify your answer by comparing the slopes.",
+     "bytes": 19940
+    },
+    {
+     "path": "3.03c - Explore Perpendicular Lines' Equations a/Slope from a Graph/01 - Example 5.pdf",
+     "thumb": "thumbs/3.03c - Explore Perpendicular Lines' Equations a/Slope from a Graph/01 - Example 5.jpg",
+     "activity": "Slope from a Graph",
+     "label": "Example 5",
+     "bytes": 65185
+    }
+   ]
+  },
+  {
+   "page": "3-03d-writing-equations-of-perpendicular-lines.html",
+   "heading": "Lesson 3.03d",
+   "title": "Writing Equations of Perpendicular Lines",
+   "folder": "3.03d - Writing Equations of Perpendicular Lines",
+   "combined": {
+    "path": "3.03d - Writing Equations of Perpendicular Lines/Lesson 3.03d - all cards.pdf",
+    "bytes": 130405
+   },
+   "files": [
+    {
+     "path": "3.03d - Writing Equations of Perpendicular Lines/The Process/01 - Sign - Writing Equations of Perpendicular Lines.pdf",
+     "thumb": "thumbs/3.03d - Writing Equations of Perpendicular Lines/The Process/01 - Sign - Writing Equations of Perpendicular Lines.jpg",
+     "activity": "The Process",
+     "label": "Writing Equations of Perpendicular Lines",
+     "bytes": 18973
+    },
+    {
+     "path": "3.03d - Writing Equations of Perpendicular Lines/Given an Equation/01 - Example 1.pdf",
+     "thumb": "thumbs/3.03d - Writing Equations of Perpendicular Lines/Given an Equation/01 - Example 1.jpg",
+     "activity": "Given an Equation",
+     "label": "Example 1",
+     "bytes": 53489
+    },
+    {
+     "path": "3.03d - Writing Equations of Perpendicular Lines/Given an Equation/02 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/3.03d - Writing Equations of Perpendicular Lines/Given an Equation/02 - Moment 1 - Example 2.jpg",
+     "activity": "Given an Equation",
+     "label": "Write an equation of the line that is perpendicular to y = 2x − 5 and passes through the point (4, 3). Give your answer in both point-slope form and slope-intercept form.",
+     "bytes": 22910
+    },
+    {
+     "path": "3.03d - Writing Equations of Perpendicular Lines/Given a Graph/01 - Example 4.pdf",
+     "thumb": "thumbs/3.03d - Writing Equations of Perpendicular Lines/Given a Graph/01 - Example 4.jpg",
+     "activity": "Given a Graph",
+     "label": "Example 4",
+     "bytes": 50577
+    },
+    {
+     "path": "3.03d - Writing Equations of Perpendicular Lines/Given a Graph/02 - Example 5.pdf",
+     "thumb": "thumbs/3.03d - Writing Equations of Perpendicular Lines/Given a Graph/02 - Example 5.jpg",
+     "activity": "Given a Graph",
+     "label": "Example 5",
+     "bytes": 52413
+    }
+   ]
+  },
+  {
+   "page": "3-04a-fitting-a-linear-function-to-a-scatter-plot.html",
+   "heading": "Lesson 3.04a",
+   "title": "Fitting a Linear Function to a Scatter Plot",
+   "folder": "3.04a - Fitting a Linear Function to a Scatter P",
+   "combined": {
+    "path": "3.04a - Fitting a Linear Function to a Scatter P/Lesson 3.04a - all cards.pdf",
+    "bytes": 236778
+   },
+   "files": [
+    {
+     "path": "3.04a - Fitting a Linear Function to a Scatter P/Lines of Fit/01 - Sign - Fitting a Linear Function to a Scatter Plot.pdf",
+     "thumb": "thumbs/3.04a - Fitting a Linear Function to a Scatter P/Lines of Fit/01 - Sign - Fitting a Linear Function to a Scatter Plot.jpg",
+     "activity": "Lines of Fit",
+     "label": "Fitting a Linear Function to a Scatter Plot",
+     "bytes": 17141
+    },
+    {
+     "path": "3.04a - Fitting a Linear Function to a Scatter P/Lines of Fit/02 - Data That Follows a Line.pdf",
+     "thumb": "thumbs/3.04a - Fitting a Linear Function to a Scatter P/Lines of Fit/02 - Data That Follows a Line.jpg",
+     "activity": "Lines of Fit",
+     "label": "Data That Follows a Line",
+     "bytes": 23102
+    },
+    {
+     "path": "3.04a - Fitting a Linear Function to a Scatter P/Lines of Fit/03 - Data That Follows a Line.pdf",
+     "thumb": "thumbs/3.04a - Fitting a Linear Function to a Scatter P/Lines of Fit/03 - Data That Follows a Line.jpg",
+     "activity": "Lines of Fit",
+     "label": "Data That Follows a Line",
+     "bytes": 22999
+    },
+    {
+     "path": "3.04a - Fitting a Linear Function to a Scatter P/Lines of Fit/04 - Data That Follows a Line.pdf",
+     "thumb": "thumbs/3.04a - Fitting a Linear Function to a Scatter P/Lines of Fit/04 - Data That Follows a Line.jpg",
+     "activity": "Lines of Fit",
+     "label": "Data That Follows a Line",
+     "bytes": 23067
+    },
+    {
+     "path": "3.04a - Fitting a Linear Function to a Scatter P/From Line to Equation/01 - Example 1.pdf",
+     "thumb": "thumbs/3.04a - Fitting a Linear Function to a Scatter P/From Line to Equation/01 - Example 1.jpg",
+     "activity": "From Line to Equation",
+     "label": "Example 1",
+     "bytes": 72678
+    },
+    {
+     "path": "3.04a - Fitting a Linear Function to a Scatter P/From Line to Equation/02 - Example 2.pdf",
+     "thumb": "thumbs/3.04a - Fitting a Linear Function to a Scatter P/From Line to Equation/02 - Example 2.jpg",
+     "activity": "From Line to Equation",
+     "label": "Example 2",
+     "bytes": 62502
+    },
+    {
+     "path": "3.04a - Fitting a Linear Function to a Scatter P/Using the Model/01 - Example 3.pdf",
+     "thumb": "thumbs/3.04a - Fitting a Linear Function to a Scatter P/Using the Model/01 - Example 3.jpg",
+     "activity": "Using the Model",
+     "label": "Example 3",
+     "bytes": 63555
+    },
+    {
+     "path": "3.04a - Fitting a Linear Function to a Scatter P/Line of Best Fit/01 - Example 4.pdf",
+     "thumb": "thumbs/3.04a - Fitting a Linear Function to a Scatter P/Line of Best Fit/01 - Example 4.jpg",
+     "activity": "Line of Best Fit",
+     "label": "Example 4",
+     "bytes": 68442
+    }
+   ]
+  },
+  {
+   "page": "3-04b-interpreting-key-features-for-lines-of-fit.html",
+   "heading": "Lesson 3.04b",
+   "title": "Interpreting Key Features for Lines of Fit",
+   "folder": "3.04b - Interpreting Key Features for Lines of F",
+   "combined": {
+    "path": "3.04b - Interpreting Key Features for Lines of F/Lesson 3.04b - all cards.pdf",
+    "bytes": 365407
+   },
+   "files": [
+    {
+     "path": "3.04b - Interpreting Key Features for Lines of F/Data and Its Model/01 - Sign - Interpreting Key Features for Lines of Fit.pdf",
+     "thumb": "thumbs/3.04b - Interpreting Key Features for Lines of F/Data and Its Model/01 - Sign - Interpreting Key Features for Lines of Fit.jpg",
+     "activity": "Data and Its Model",
+     "label": "Interpreting Key Features for Lines of Fit",
+     "bytes": 18868
+    },
+    {
+     "path": "3.04b - Interpreting Key Features for Lines of F/Data and Its Model/02 - Does the Data Follow a Line.pdf",
+     "thumb": "thumbs/3.04b - Interpreting Key Features for Lines of F/Data and Its Model/02 - Does the Data Follow a Line.jpg",
+     "activity": "Data and Its Model",
+     "label": "Does the Data Follow a Line?",
+     "bytes": 27165
+    },
+    {
+     "path": "3.04b - Interpreting Key Features for Lines of F/Data and Its Model/03 - Does the Data Follow a Line.pdf",
+     "thumb": "thumbs/3.04b - Interpreting Key Features for Lines of F/Data and Its Model/03 - Does the Data Follow a Line.jpg",
+     "activity": "Data and Its Model",
+     "label": "Does the Data Follow a Line?",
+     "bytes": 27107
+    },
+    {
+     "path": "3.04b - Interpreting Key Features for Lines of F/Data and Its Model/04 - Does the Data Follow a Line.pdf",
+     "thumb": "thumbs/3.04b - Interpreting Key Features for Lines of F/Data and Its Model/04 - Does the Data Follow a Line.jpg",
+     "activity": "Data and Its Model",
+     "label": "Does the Data Follow a Line?",
+     "bytes": 23480
+    },
+    {
+     "path": "3.04b - Interpreting Key Features for Lines of F/Data and Its Model/05 - Thirty Years of Flights.pdf",
+     "thumb": "thumbs/3.04b - Interpreting Key Features for Lines of F/Data and Its Model/05 - Thirty Years of Flights.jpg",
+     "activity": "Data and Its Model",
+     "label": "Thirty Years of Flights",
+     "bytes": 82576
+    },
+    {
+     "path": "3.04b - Interpreting Key Features for Lines of F/Data and Its Model/06 - The Line of Fit Is a Model.pdf",
+     "thumb": "thumbs/3.04b - Interpreting Key Features for Lines of F/Data and Its Model/06 - The Line of Fit Is a Model.jpg",
+     "activity": "Data and Its Model",
+     "label": "The Line of Fit Is a Model",
+     "bytes": 95902
+    },
+    {
+     "path": "3.04b - Interpreting Key Features for Lines of F/Slope and Initial Value/01 - Example 1.pdf",
+     "thumb": "thumbs/3.04b - Interpreting Key Features for Lines of F/Slope and Initial Value/01 - Example 1.jpg",
+     "activity": "Slope and Initial Value",
+     "label": "Example 1",
+     "bytes": 108451
+    },
+    {
+     "path": "3.04b - Interpreting Key Features for Lines of F/Slope and Initial Value/02 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/3.04b - Interpreting Key Features for Lines of F/Slope and Initial Value/02 - Moment 1 - Example 2.jpg",
+     "activity": "Slope and Initial Value",
+     "label": "Find the initial value of the flight model f(x) = 39,630x + 682,001. Explain what it means, and compare it with the actual data.",
+     "bytes": 21865
+    },
+    {
+     "path": "3.04b - Interpreting Key Features for Lines of F/Domain and Range/01 - Example 3.pdf",
+     "thumb": "thumbs/3.04b - Interpreting Key Features for Lines of F/Domain and Range/01 - Example 3.jpg",
+     "activity": "Domain and Range",
+     "label": "Example 3",
+     "bytes": 97306
+    }
+   ]
+  },
+  {
+   "page": "3-04c-making-predictions-for-scatter-plots.html",
+   "heading": "Lesson 3.04c",
+   "title": "Making Predictions for Scatter Plots",
+   "folder": "3.04c - Making Predictions for Scatter Plots",
+   "combined": {
+    "path": "3.04c - Making Predictions for Scatter Plots/Lesson 3.04c - all cards.pdf",
+    "bytes": 168545
+   },
+   "files": [
+    {
+     "path": "3.04c - Making Predictions for Scatter Plots/A Model That Predicts/01 - Sign - Making Predictions for Scatter Plots.pdf",
+     "thumb": "thumbs/3.04c - Making Predictions for Scatter Plots/A Model That Predicts/01 - Sign - Making Predictions for Scatter Plots.jpg",
+     "activity": "A Model That Predicts",
+     "label": "Making Predictions for Scatter Plots",
+     "bytes": 18979
+    },
+    {
+     "path": "3.04c - Making Predictions for Scatter Plots/Predict an Output/01 - Thirty Years of Departures.pdf",
+     "thumb": "thumbs/3.04c - Making Predictions for Scatter Plots/Predict an Output/01 - Thirty Years of Departures.jpg",
+     "activity": "Predict an Output",
+     "label": "Thirty Years of Departures",
+     "bytes": 83073
+    },
+    {
+     "path": "3.04c - Making Predictions for Scatter Plots/Predict an Output/02 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/3.04c - Making Predictions for Scatter Plots/Predict an Output/02 - Moment 1 - Example 2.jpg",
+     "activity": "Predict an Output",
+     "label": "Use the linear model f(x) = 39,630x + 682,001, where x is the number of years after 1990, to predict the number of commercial departures in 2020.",
+     "bytes": 22360
+    },
+    {
+     "path": "3.04c - Making Predictions for Scatter Plots/Predict an Output/03 - What Really Happened in 2020.pdf",
+     "thumb": "thumbs/3.04c - Making Predictions for Scatter Plots/Predict an Output/03 - What Really Happened in 2020.jpg",
+     "activity": "Predict an Output",
+     "label": "What Really Happened in 2020",
+     "bytes": 96134
+    },
+    {
+     "path": "3.04c - Making Predictions for Scatter Plots/Predict an Input/01 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/3.04c - Making Predictions for Scatter Plots/Predict an Input/01 - Moment 1 - Example 3.jpg",
+     "activity": "Predict an Input",
+     "label": "Use the model f(x) = 39,630x + 682,001 to predict the year when the total number of commercial departures will be approximately 2,465,351.",
+     "bytes": 22713
+    }
+   ]
+  },
+  {
+   "page": "3-04d-residuals-and-strength.html",
+   "heading": "Lesson 3.04d",
+   "title": "Residuals and Strength",
+   "folder": "3.04d - Residuals and Strength",
+   "combined": {
+    "path": "3.04d - Residuals and Strength/Lesson 3.04d - all cards.pdf",
+    "bytes": 367284
+   },
+   "files": [
+    {
+     "path": "3.04d - Residuals and Strength/What a Residual Is/01 - Sign - Residuals and Strength.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/What a Residual Is/01 - Sign - Residuals and Strength.jpg",
+     "activity": "What a Residual Is",
+     "label": "Residuals and Strength",
+     "bytes": 18279
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Residual Plots/01 - A Graph of the Misses.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Residual Plots/01 - A Graph of the Misses.jpg",
+     "activity": "Residual Plots",
+     "label": "A Graph of the Misses",
+     "bytes": 46705
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Residual Plots/02 - Four Things to Look For.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Residual Plots/02 - Four Things to Look For.jpg",
+     "activity": "Residual Plots",
+     "label": "Four Things to Look For",
+     "bytes": 23987
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Residual Plots/03 - Four Things to Look For.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Residual Plots/03 - Four Things to Look For.jpg",
+     "activity": "Residual Plots",
+     "label": "Four Things to Look For",
+     "bytes": 23936
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Residual Plots/04 - Four Things to Look For.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Residual Plots/04 - Four Things to Look For.jpg",
+     "activity": "Residual Plots",
+     "label": "Four Things to Look For",
+     "bytes": 24218
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Residual Plots/05 - Four Things to Look For.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Residual Plots/05 - Four Things to Look For.jpg",
+     "activity": "Residual Plots",
+     "label": "Four Things to Look For",
+     "bytes": 23939
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Residual Plots/06 - Four Things to Look For.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Residual Plots/06 - Four Things to Look For.jpg",
+     "activity": "Residual Plots",
+     "label": "Four Things to Look For",
+     "bytes": 23924
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Residual Plots/07 - Example 2.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Residual Plots/07 - Example 2.jpg",
+     "activity": "Residual Plots",
+     "label": "Example 2",
+     "bytes": 67040
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Judging a Model/01 - Thirty Years of Departures.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Judging a Model/01 - Thirty Years of Departures.jpg",
+     "activity": "Judging a Model",
+     "label": "Thirty Years of Departures",
+     "bytes": 88249
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Judging a Model/02 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Judging a Model/02 - Moment 1 - Example 3.jpg",
+     "activity": "Judging a Model",
+     "label": "Use the model f(x) = 39,630x + 682,001 and the table to find the residuals for 2005 and for 2009. What do they mean?",
+     "bytes": 22335
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Judging a Model/03 - The Residual Plot for the Departures Model.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Judging a Model/03 - The Residual Plot for the Departures Model.jpg",
+     "activity": "Judging a Model",
+     "label": "The Residual Plot for the Departures Model",
+     "bytes": 65930
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Judging a Model/04 - Two Ways to Read It.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Judging a Model/04 - Two Ways to Read It.jpg",
+     "activity": "Judging a Model",
+     "label": "Two Ways to Read It",
+     "bytes": 65237
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Strength and Direction/01 - Two Questions About a Correlation.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Strength and Direction/01 - Two Questions About a Correlation.jpg",
+     "activity": "Strength and Direction",
+     "label": "Two Questions About a Correlation",
+     "bytes": 28482
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Strength and Direction/02 - Two Questions About a Correlation.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Strength and Direction/02 - Two Questions About a Correlation.jpg",
+     "activity": "Strength and Direction",
+     "label": "Two Questions About a Correlation",
+     "bytes": 29058
+    },
+    {
+     "path": "3.04d - Residuals and Strength/Strength and Direction/03 - Example 4.pdf",
+     "thumb": "thumbs/3.04d - Residuals and Strength/Strength and Direction/03 - Example 4.jpg",
+     "activity": "Strength and Direction",
+     "label": "Example 4",
+     "bytes": 70162
+    }
+   ]
+  },
+  {
+   "page": "3-04e-plotting-and-analyzing-residuals.html",
+   "heading": "Lesson 3.04e",
+   "title": "Plotting and Analyzing Residuals",
+   "folder": "3.04e - Plotting and Analyzing Residuals",
+   "combined": {
+    "path": "3.04e - Plotting and Analyzing Residuals/Lesson 3.04e - all cards.pdf",
+    "bytes": 195317
+   },
+   "files": [
+    {
+     "path": "3.04e - Plotting and Analyzing Residuals/The Regression Line/01 - Sign - Plotting and Analyzing Residuals.pdf",
+     "thumb": "thumbs/3.04e - Plotting and Analyzing Residuals/The Regression Line/01 - Sign - Plotting and Analyzing Residuals.jpg",
+     "activity": "The Regression Line",
+     "label": "Plotting and Analyzing Residuals",
+     "bytes": 18701
+    },
+    {
+     "path": "3.04e - Plotting and Analyzing Residuals/The Regression Line/02 - Example 1.pdf",
+     "thumb": "thumbs/3.04e - Plotting and Analyzing Residuals/The Regression Line/02 - Example 1.jpg",
+     "activity": "The Regression Line",
+     "label": "Example 1",
+     "bytes": 55848
+    },
+    {
+     "path": "3.04e - Plotting and Analyzing Residuals/Residuals/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/3.04e - Plotting and Analyzing Residuals/Residuals/01 - Moment 1 - Example 2.jpg",
+     "activity": "Residuals",
+     "label": "Use the regression line y = 9.90x + 53.68 to calculate the residual for each of the eight students.",
+     "bytes": 20649
+    },
+    {
+     "path": "3.04e - Plotting and Analyzing Residuals/The Residual Plot/01 - Four Things to Look For.pdf",
+     "thumb": "thumbs/3.04e - Plotting and Analyzing Residuals/The Residual Plot/01 - Four Things to Look For.jpg",
+     "activity": "The Residual Plot",
+     "label": "Four Things to Look For",
+     "bytes": 23558
+    },
+    {
+     "path": "3.04e - Plotting and Analyzing Residuals/The Residual Plot/02 - Four Things to Look For.pdf",
+     "thumb": "thumbs/3.04e - Plotting and Analyzing Residuals/The Residual Plot/02 - Four Things to Look For.jpg",
+     "activity": "The Residual Plot",
+     "label": "Four Things to Look For",
+     "bytes": 23599
+    },
+    {
+     "path": "3.04e - Plotting and Analyzing Residuals/The Residual Plot/03 - Four Things to Look For.pdf",
+     "thumb": "thumbs/3.04e - Plotting and Analyzing Residuals/The Residual Plot/03 - Four Things to Look For.jpg",
+     "activity": "The Residual Plot",
+     "label": "Four Things to Look For",
+     "bytes": 23669
+    },
+    {
+     "path": "3.04e - Plotting and Analyzing Residuals/The Residual Plot/04 - Four Things to Look For.pdf",
+     "thumb": "thumbs/3.04e - Plotting and Analyzing Residuals/The Residual Plot/04 - Four Things to Look For.jpg",
+     "activity": "The Residual Plot",
+     "label": "Four Things to Look For",
+     "bytes": 23437
+    },
+    {
+     "path": "3.04e - Plotting and Analyzing Residuals/The Residual Plot/05 - Example 3.pdf",
+     "thumb": "thumbs/3.04e - Plotting and Analyzing Residuals/The Residual Plot/05 - Example 3.jpg",
+     "activity": "The Residual Plot",
+     "label": "Example 3",
+     "bytes": 41097
+    },
+    {
+     "path": "3.04e - Plotting and Analyzing Residuals/The Residual Plot/06 - Example 4.pdf",
+     "thumb": "thumbs/3.04e - Plotting and Analyzing Residuals/The Residual Plot/06 - Example 4.jpg",
+     "activity": "The Residual Plot",
+     "label": "Example 4",
+     "bytes": 44760
+    },
+    {
+     "path": "3.04e - Plotting and Analyzing Residuals/The Residual Plot/07 - An Outlier Shows Up Twice.pdf",
+     "thumb": "thumbs/3.04e - Plotting and Analyzing Residuals/The Residual Plot/07 - An Outlier Shows Up Twice.jpg",
+     "activity": "The Residual Plot",
+     "label": "An Outlier Shows Up Twice",
+     "bytes": 77950
+    }
+   ]
+  },
+  {
+   "page": "4-01a-graphing-linear-inequalities.html",
+   "heading": "Lesson 4.01a",
+   "title": "Graphing Linear Inequalities",
+   "folder": "4.01a - Graphing Linear Inequalities",
+   "combined": {
+    "path": "4.01a - Graphing Linear Inequalities/Lesson 4.01a - all cards.pdf",
+    "bytes": 184425
+   },
+   "files": [
+    {
+     "path": "4.01a - Graphing Linear Inequalities/Line and Region/01 - Sign - Graphing Linear Inequalities.pdf",
+     "thumb": "thumbs/4.01a - Graphing Linear Inequalities/Line and Region/01 - Sign - Graphing Linear Inequalities.jpg",
+     "activity": "Line and Region",
+     "label": "Graphing Linear Inequalities",
+     "bytes": 17302
+    },
+    {
+     "path": "4.01a - Graphing Linear Inequalities/Line and Region/02 - An Inequality at the Snack Table.pdf",
+     "thumb": "thumbs/4.01a - Graphing Linear Inequalities/Line and Region/02 - An Inequality at the Snack Table.jpg",
+     "activity": "Line and Region",
+     "label": "An Inequality at the Snack Table",
+     "bytes": 64381
+    },
+    {
+     "path": "4.01a - Graphing Linear Inequalities/Three Steps to a Graph/01 - Example 1.pdf",
+     "thumb": "thumbs/4.01a - Graphing Linear Inequalities/Three Steps to a Graph/01 - Example 1.jpg",
+     "activity": "Three Steps to a Graph",
+     "label": "Example 1",
+     "bytes": 53479
+    },
+    {
+     "path": "4.01a - Graphing Linear Inequalities/Three Steps to a Graph/02 - Example 2.pdf",
+     "thumb": "thumbs/4.01a - Graphing Linear Inequalities/Three Steps to a Graph/02 - Example 2.jpg",
+     "activity": "Three Steps to a Graph",
+     "label": "Example 2",
+     "bytes": 43170
+    },
+    {
+     "path": "4.01a - Graphing Linear Inequalities/Horizontal and Vertical/01 - Example 3.pdf",
+     "thumb": "thumbs/4.01a - Graphing Linear Inequalities/Horizontal and Vertical/01 - Example 3.jpg",
+     "activity": "Horizontal and Vertical",
+     "label": "Example 3",
+     "bytes": 43417
+    },
+    {
+     "path": "4.01a - Graphing Linear Inequalities/Horizontal and Vertical/02 - Example 4.pdf",
+     "thumb": "thumbs/4.01a - Graphing Linear Inequalities/Horizontal and Vertical/02 - Example 4.jpg",
+     "activity": "Horizontal and Vertical",
+     "label": "Example 4",
+     "bytes": 45206
+    }
+   ]
+  },
+  {
+   "page": "4-02a-writing-linear-inequalities-from-a-graph.html",
+   "heading": "Lesson 4.02a",
+   "title": "Writing Linear Inequalities from a Graph",
+   "folder": "4.02a - Writing Linear Inequalities from a Graph",
+   "combined": {
+    "path": "4.02a - Writing Linear Inequalities from a Graph/Lesson 4.02a - all cards.pdf",
+    "bytes": 104187
+   },
+   "files": [
+    {
+     "path": "4.02a - Writing Linear Inequalities from a Graph/Line and Shading/01 - Sign - Writing Linear Inequalities from a Graph.pdf",
+     "thumb": "thumbs/4.02a - Writing Linear Inequalities from a Graph/Line and Shading/01 - Sign - Writing Linear Inequalities from a Graph.jpg",
+     "activity": "Line and Shading",
+     "label": "Writing Linear Inequalities from a Graph",
+     "bytes": 18978
+    },
+    {
+     "path": "4.02a - Writing Linear Inequalities from a Graph/Slope-Intercept Form/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.02a - Writing Linear Inequalities from a Graph/Slope-Intercept Form/01 - Moment 1 - Example 1.jpg",
+     "activity": "Slope-Intercept Form",
+     "label": "Write a linear inequality for the relationship shown in the graph.",
+     "bytes": 18996
+    },
+    {
+     "path": "4.02a - Writing Linear Inequalities from a Graph/Point-Slope Form/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/4.02a - Writing Linear Inequalities from a Graph/Point-Slope Form/01 - Moment 1 - Example 2.jpg",
+     "activity": "Point-Slope Form",
+     "label": "Write a linear inequality to represent the graph shown.",
+     "bytes": 18708
+    },
+    {
+     "path": "4.02a - Writing Linear Inequalities from a Graph/Real Situations and Checks/01 - Horizontal and Vertical Boundary Lines.pdf",
+     "thumb": "thumbs/4.02a - Writing Linear Inequalities from a Graph/Real Situations and Checks/01 - Horizontal and Vertical Boundary Lines.jpg",
+     "activity": "Real Situations and Checks",
+     "label": "Horizontal and Vertical Boundary Lines",
+     "bytes": 59024
+    },
+    {
+     "path": "4.02a - Writing Linear Inequalities from a Graph/Real Situations and Checks/02 - Horizontal and Vertical Boundary Lines.pdf",
+     "thumb": "thumbs/4.02a - Writing Linear Inequalities from a Graph/Real Situations and Checks/02 - Horizontal and Vertical Boundary Lines.jpg",
+     "activity": "Real Situations and Checks",
+     "label": "Horizontal and Vertical Boundary Lines",
+     "bytes": 59094
+    }
+   ]
+  },
+  {
+   "page": "4-02b-writing-linear-inequalities-from-a-written-description.html",
+   "heading": "Lesson 4.02b",
+   "title": "Writing Linear Inequalities from a Written Description",
+   "folder": "4.02b - Writing Linear Inequalities from a Writt",
+   "combined": {
+    "path": "4.02b - Writing Linear Inequalities from a Writt/Lesson 4.02b - all cards.pdf",
+    "bytes": 152997
+   },
+   "files": [
+    {
+     "path": "4.02b - Writing Linear Inequalities from a Writt/From Words to Symbols/01 - Sign - Writing Linear Inequalities from a Written Description.pdf",
+     "thumb": "thumbs/4.02b - Writing Linear Inequalities from a Writt/From Words to Symbols/01 - Sign - Writing Linear Inequalities from a Written Description.jpg",
+     "activity": "From Words to Symbols",
+     "label": "Writing Linear Inequalities from a Written Description",
+     "bytes": 20014
+    },
+    {
+     "path": "4.02b - Writing Linear Inequalities from a Writt/A Rate and a Start/01 - Example 1.pdf",
+     "thumb": "thumbs/4.02b - Writing Linear Inequalities from a Writt/A Rate and a Start/01 - Example 1.jpg",
+     "activity": "A Rate and a Start",
+     "label": "Example 1",
+     "bytes": 69176
+    },
+    {
+     "path": "4.02b - Writing Linear Inequalities from a Writt/A Rate and a Start/02 - Example 2.pdf",
+     "thumb": "thumbs/4.02b - Writing Linear Inequalities from a Writt/A Rate and a Start/02 - Example 2.jpg",
+     "activity": "A Rate and a Start",
+     "label": "Example 2",
+     "bytes": 47593
+    },
+    {
+     "path": "4.02b - Writing Linear Inequalities from a Writt/Two Amounts, One Total/01 - Example 3.pdf",
+     "thumb": "thumbs/4.02b - Writing Linear Inequalities from a Writt/Two Amounts, One Total/01 - Example 3.jpg",
+     "activity": "Two Amounts, One Total",
+     "label": "Example 3",
+     "bytes": 64635
+    }
+   ]
+  },
+  {
+   "page": "4-03a-determining-key-features.html",
+   "heading": "Lesson 4.03a",
+   "title": "Determining Key Features",
+   "folder": "4.03a - Determining Key Features",
+   "combined": {
+    "path": "4.03a - Determining Key Features/Lesson 4.03a - all cards.pdf",
+    "bytes": 124706
+   },
+   "files": [
+    {
+     "path": "4.03a - Determining Key Features/Features of a V/01 - Sign - Determining Key Features.pdf",
+     "thumb": "thumbs/4.03a - Determining Key Features/Features of a V/01 - Sign - Determining Key Features.jpg",
+     "activity": "Features of a V",
+     "label": "Determining Key Features",
+     "bytes": 18692
+    },
+    {
+     "path": "4.03a - Determining Key Features/Features of a V/02 - How Many x-Intercepts.pdf",
+     "thumb": "thumbs/4.03a - Determining Key Features/Features of a V/02 - How Many x-Intercepts.jpg",
+     "activity": "Features of a V",
+     "label": "How Many x-Intercepts?",
+     "bytes": 31370
+    },
+    {
+     "path": "4.03a - Determining Key Features/Features of a V/03 - How Many x-Intercepts.pdf",
+     "thumb": "thumbs/4.03a - Determining Key Features/Features of a V/03 - How Many x-Intercepts.jpg",
+     "activity": "Features of a V",
+     "label": "How Many x-Intercepts?",
+     "bytes": 31484
+    },
+    {
+     "path": "4.03a - Determining Key Features/Features of a V/04 - How Many x-Intercepts.pdf",
+     "thumb": "thumbs/4.03a - Determining Key Features/Features of a V/04 - How Many x-Intercepts.jpg",
+     "activity": "Features of a V",
+     "label": "How Many x-Intercepts?",
+     "bytes": 31470
+    },
+    {
+     "path": "4.03a - Determining Key Features/Reading the Graph/01 - Example 1.pdf",
+     "thumb": "thumbs/4.03a - Determining Key Features/Reading the Graph/01 - Example 1.jpg",
+     "activity": "Reading the Graph",
+     "label": "Example 1",
+     "bytes": 79012
+    },
+    {
+     "path": "4.03a - Determining Key Features/Reading the Graph/02 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/4.03a - Determining Key Features/Reading the Graph/02 - Moment 1 - Example 2.jpg",
+     "activity": "Reading the Graph",
+     "label": "Determine the key features of the absolute value function y = −2|x − 6|, shown in the graph.",
+     "bytes": 21697
+    },
+    {
+     "path": "4.03a - Determining Key Features/Using the Equation/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/4.03a - Determining Key Features/Using the Equation/01 - Moment 1 - Example 4.jpg",
+     "activity": "Using the Equation",
+     "label": "Determine the key features of the absolute value function y = −5|x − 4| + 3, shown in the graph.",
+     "bytes": 21684
+    }
+   ]
+  },
+  {
+   "page": "4-03b-graphing-absolute-value-functions-from-equations.html",
+   "heading": "Lesson 4.03b",
+   "title": "Graphing Absolute Value Functions from Equations",
+   "folder": "4.03b - Graphing Absolute Value Functions from E",
+   "combined": {
+    "path": "4.03b - Graphing Absolute Value Functions from E/Lesson 4.03b - all cards.pdf",
+    "bytes": 258417
+   },
+   "files": [
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/01 - Sign - Graphing Absolute Value Functions from Equations.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/01 - Sign - Graphing Absolute Value Functions from Equations.jpg",
+     "activity": "The V and Its Parts",
+     "label": "Graphing Absolute Value Functions from Equations",
+     "bytes": 20420
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/02 - Two, One or No x-Intercepts.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/02 - Two, One or No x-Intercepts.jpg",
+     "activity": "The V and Its Parts",
+     "label": "Two, One or No x-Intercepts",
+     "bytes": 24347
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/03 - Two, One or No x-Intercepts.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/03 - Two, One or No x-Intercepts.jpg",
+     "activity": "The V and Its Parts",
+     "label": "Two, One or No x-Intercepts",
+     "bytes": 24359
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/04 - Two, One or No x-Intercepts.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/04 - Two, One or No x-Intercepts.jpg",
+     "activity": "The V and Its Parts",
+     "label": "Two, One or No x-Intercepts",
+     "bytes": 24194
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/05 - Two, One or No x-Intercepts.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/05 - Two, One or No x-Intercepts.jpg",
+     "activity": "The V and Its Parts",
+     "label": "Two, One or No x-Intercepts",
+     "bytes": 24191
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/06 - Two, One or No x-Intercepts.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/06 - Two, One or No x-Intercepts.jpg",
+     "activity": "The V and Its Parts",
+     "label": "Two, One or No x-Intercepts",
+     "bytes": 23747
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/07 - Two, One or No x-Intercepts.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/The V and Its Parts/07 - Two, One or No x-Intercepts.jpg",
+     "activity": "The V and Its Parts",
+     "label": "Two, One or No x-Intercepts",
+     "bytes": 23775
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/Tables and Slopes/01 - Example 1.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/Tables and Slopes/01 - Example 1.jpg",
+     "activity": "Tables and Slopes",
+     "label": "Example 1",
+     "bytes": 47604
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/Tables and Slopes/02 - Example 2.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/Tables and Slopes/02 - Example 2.jpg",
+     "activity": "Tables and Slopes",
+     "label": "Example 2",
+     "bytes": 78525
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/Using Intercepts/01 - Example 3.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/Using Intercepts/01 - Example 3.jpg",
+     "activity": "Using Intercepts",
+     "label": "Example 3",
+     "bytes": 60071
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/Using Intercepts/02 - Example 4.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/Using Intercepts/02 - Example 4.jpg",
+     "activity": "Using Intercepts",
+     "label": "Example 4",
+     "bytes": 53145
+    },
+    {
+     "path": "4.03b - Graphing Absolute Value Functions from E/Using Intercepts/03 - A V in the Real World.pdf",
+     "thumb": "thumbs/4.03b - Graphing Absolute Value Functions from E/Using Intercepts/03 - A V in the Real World.jpg",
+     "activity": "Using Intercepts",
+     "label": "A V in the Real World",
+     "bytes": 51703
+    }
+   ]
+  },
+  {
+   "page": "4-03c-graphing-absolute-value-functions-from-tables-and-written-descriptions.html",
+   "heading": "Lesson 4.03c",
+   "title": "Graphing Absolute Value Functions from Tables and Written Descriptions",
+   "folder": "4.03c - Graphing Absolute Value Functions from T",
+   "combined": {
+    "path": "4.03c - Graphing Absolute Value Functions from T/Lesson 4.03c - all cards.pdf",
+    "bytes": 218601
+   },
+   "files": [
+    {
+     "path": "4.03c - Graphing Absolute Value Functions from T/From a Table/01 - Sign - Graphing Absolute Value Functions from Tables and Written Descriptions.pdf",
+     "thumb": "thumbs/4.03c - Graphing Absolute Value Functions from T/From a Table/01 - Sign - Graphing Absolute Value Functions from Tables and Written Descriptions.jpg",
+     "activity": "From a Table",
+     "label": "Graphing Absolute Value Functions from Tables and Written Descriptions",
+     "bytes": 20481
+    },
+    {
+     "path": "4.03c - Graphing Absolute Value Functions from T/From a Table/02 - The Shape of an Absolute Value Function.pdf",
+     "thumb": "thumbs/4.03c - Graphing Absolute Value Functions from T/From a Table/02 - The Shape of an Absolute Value Function.jpg",
+     "activity": "From a Table",
+     "label": "The Shape of an Absolute Value Function",
+     "bytes": 32455
+    },
+    {
+     "path": "4.03c - Graphing Absolute Value Functions from T/From a Table/03 - The Shape of an Absolute Value Function.pdf",
+     "thumb": "thumbs/4.03c - Graphing Absolute Value Functions from T/From a Table/03 - The Shape of an Absolute Value Function.jpg",
+     "activity": "From a Table",
+     "label": "The Shape of an Absolute Value Function",
+     "bytes": 32605
+    },
+    {
+     "path": "4.03c - Graphing Absolute Value Functions from T/From a Table/04 - Example 1.pdf",
+     "thumb": "thumbs/4.03c - Graphing Absolute Value Functions from T/From a Table/04 - Example 1.jpg",
+     "activity": "From a Table",
+     "label": "Example 1",
+     "bytes": 59994
+    },
+    {
+     "path": "4.03c - Graphing Absolute Value Functions from T/From a Description/01 - Example 2.pdf",
+     "thumb": "thumbs/4.03c - Graphing Absolute Value Functions from T/From a Description/01 - Example 2.jpg",
+     "activity": "From a Description",
+     "label": "Example 2",
+     "bytes": 65057
+    },
+    {
+     "path": "4.03c - Graphing Absolute Value Functions from T/From a Description/02 - Example 3.pdf",
+     "thumb": "thumbs/4.03c - Graphing Absolute Value Functions from T/From a Description/02 - Example 3.jpg",
+     "activity": "From a Description",
+     "label": "Example 3",
+     "bytes": 63990
+    },
+    {
+     "path": "4.03c - Graphing Absolute Value Functions from T/Reading the Graph/01 - Example 4.pdf",
+     "thumb": "thumbs/4.03c - Graphing Absolute Value Functions from T/Reading the Graph/01 - Example 4.jpg",
+     "activity": "Reading the Graph",
+     "label": "Example 4",
+     "bytes": 50586
+    }
+   ]
+  },
+  {
+   "page": "5-01a-solving-systems-graphically.html",
+   "heading": "Lesson 5.01a",
+   "title": "Solving Systems Graphically",
+   "folder": "5.01a - Solving Systems Graphically",
+   "combined": {
+    "path": "5.01a - Solving Systems Graphically/Lesson 5.01a - all cards.pdf",
+    "bytes": 95208
+   },
+   "files": [
+    {
+     "path": "5.01a - Solving Systems Graphically/Solve by Graphing/01 - Sign - Solving Systems Graphically.pdf",
+     "thumb": "thumbs/5.01a - Solving Systems Graphically/Solve by Graphing/01 - Sign - Solving Systems Graphically.jpg",
+     "activity": "Solve by Graphing",
+     "label": "Solving Systems Graphically",
+     "bytes": 19981
+    },
+    {
+     "path": "5.01a - Solving Systems Graphically/Solve by Graphing/02 - Example 1.pdf",
+     "thumb": "thumbs/5.01a - Solving Systems Graphically/Solve by Graphing/02 - Example 1.jpg",
+     "activity": "Solve by Graphing",
+     "label": "Example 1",
+     "bytes": 57514
+    },
+    {
+     "path": "5.01a - Solving Systems Graphically/Systems in Real Life/01 - Example 4.pdf",
+     "thumb": "thumbs/5.01a - Solving Systems Graphically/Systems in Real Life/01 - Example 4.jpg",
+     "activity": "Systems in Real Life",
+     "label": "Example 4",
+     "bytes": 51631
+    }
+   ]
+  },
+  {
+   "page": "5-01b-solving-systems-by-substitution.html",
+   "heading": "Lesson 5.01b",
+   "title": "Solving Systems by Substitution",
+   "folder": "5.01b - Solving Systems by Substitution",
+   "combined": {
+    "path": "5.01b - Solving Systems by Substitution/Lesson 5.01b - all cards.pdf",
+    "bytes": 165732
+   },
+   "files": [
+    {
+     "path": "5.01b - Solving Systems by Substitution/The Method/01 - Sign - Solving Systems by Substitution.pdf",
+     "thumb": "thumbs/5.01b - Solving Systems by Substitution/The Method/01 - Sign - Solving Systems by Substitution.jpg",
+     "activity": "The Method",
+     "label": "Solving Systems by Substitution",
+     "bytes": 17714
+    },
+    {
+     "path": "5.01b - Solving Systems by Substitution/The Method/02 - How Many Solutions.pdf",
+     "thumb": "thumbs/5.01b - Solving Systems by Substitution/The Method/02 - How Many Solutions.jpg",
+     "activity": "The Method",
+     "label": "How Many Solutions?",
+     "bytes": 24444
+    },
+    {
+     "path": "5.01b - Solving Systems by Substitution/The Method/03 - How Many Solutions.pdf",
+     "thumb": "thumbs/5.01b - Solving Systems by Substitution/The Method/03 - How Many Solutions.jpg",
+     "activity": "The Method",
+     "label": "How Many Solutions?",
+     "bytes": 23910
+    },
+    {
+     "path": "5.01b - Solving Systems by Substitution/The Method/04 - How Many Solutions.pdf",
+     "thumb": "thumbs/5.01b - Solving Systems by Substitution/The Method/04 - How Many Solutions.jpg",
+     "activity": "The Method",
+     "label": "How Many Solutions?",
+     "bytes": 24089
+    },
+    {
+     "path": "5.01b - Solving Systems by Substitution/The Method/05 - Example 1.pdf",
+     "thumb": "thumbs/5.01b - Solving Systems by Substitution/The Method/05 - Example 1.jpg",
+     "activity": "The Method",
+     "label": "Example 1",
+     "bytes": 86832
+    },
+    {
+     "path": "5.01b - Solving Systems by Substitution/Decimals and Word Problems/01 - Example 2.pdf",
+     "thumb": "thumbs/5.01b - Solving Systems by Substitution/Decimals and Word Problems/01 - Example 2.jpg",
+     "activity": "Decimals and Word Problems",
+     "label": "Example 2",
+     "bytes": 69540
+    },
+    {
+     "path": "5.01b - Solving Systems by Substitution/When the Variable Vanishes/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/5.01b - Solving Systems by Substitution/When the Variable Vanishes/01 - Moment 1 - Example 4.jpg",
+     "activity": "When the Variable Vanishes",
+     "label": "Solve the system.",
+     "bytes": 17614
+    },
+    {
+     "path": "5.01b - Solving Systems by Substitution/When the Variable Vanishes/02 - Moment 2 - Example 5.pdf",
+     "thumb": "thumbs/5.01b - Solving Systems by Substitution/When the Variable Vanishes/02 - Moment 2 - Example 5.jpg",
+     "activity": "When the Variable Vanishes",
+     "label": "Solve the system.",
+     "bytes": 17615
+    }
+   ]
+  },
+  {
+   "page": "5-01c-solving-systems-by-elimination.html",
+   "heading": "Lesson 5.01c",
+   "title": "Solving Systems by Elimination",
+   "folder": "5.01c - Solving Systems by Elimination",
+   "combined": {
+    "path": "5.01c - Solving Systems by Elimination/Lesson 5.01c - all cards.pdf",
+    "bytes": 73890
+   },
+   "files": [
+    {
+     "path": "5.01c - Solving Systems by Elimination/The Idea/01 - Sign - Solving Systems by Elimination.pdf",
+     "thumb": "thumbs/5.01c - Solving Systems by Elimination/The Idea/01 - Sign - Solving Systems by Elimination.jpg",
+     "activity": "The Idea",
+     "label": "Solving Systems by Elimination",
+     "bytes": 17147
+    },
+    {
+     "path": "5.01c - Solving Systems by Elimination/Multiply, Then Add/01 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.01c - Solving Systems by Elimination/Multiply, Then Add/01 - Moment 1 - Example 1.jpg",
+     "activity": "Multiply, Then Add",
+     "label": "Solve the system 2x + 3y = 10 and 4x − 5y = 8.",
+     "bytes": 20288
+    },
+    {
+     "path": "5.01c - Solving Systems by Elimination/Multiply, Then Add/02 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/5.01c - Solving Systems by Elimination/Multiply, Then Add/02 - Moment 2 - Example 2.jpg",
+     "activity": "Multiply, Then Add",
+     "label": "Solve the system 3x + 4y = 10 and 5x − 6y = 4.",
+     "bytes": 20178
+    },
+    {
+     "path": "5.01c - Solving Systems by Elimination/None or Infinitely Many/01 - Example 4.pdf",
+     "thumb": "thumbs/5.01c - Solving Systems by Elimination/None or Infinitely Many/01 - Example 4.jpg",
+     "activity": "None or Infinitely Many",
+     "label": "Example 4",
+     "bytes": 48627
+    },
+    {
+     "path": "5.01c - Solving Systems by Elimination/None or Infinitely Many/02 - Example 5.pdf",
+     "thumb": "thumbs/5.01c - Solving Systems by Elimination/None or Infinitely Many/02 - Example 5.jpg",
+     "activity": "None or Infinitely Many",
+     "label": "Example 5",
+     "bytes": 35833
+    }
+   ]
+  },
+  {
+   "page": "5-02a-graphing-systems-of-linear-inequalities.html",
+   "heading": "Lesson 5.02a",
+   "title": "Graphing Systems of Linear Inequalities",
+   "folder": "5.02a - Graphing Systems of Linear Inequalities",
+   "combined": {
+    "path": "5.02a - Graphing Systems of Linear Inequalities/Lesson 5.02a - all cards.pdf",
+    "bytes": 207419
+   },
+   "files": [
+    {
+     "path": "5.02a - Graphing Systems of Linear Inequalities/One Inequality/01 - Sign - Graphing Systems of Linear Inequalities.pdf",
+     "thumb": "thumbs/5.02a - Graphing Systems of Linear Inequalities/One Inequality/01 - Sign - Graphing Systems of Linear Inequalities.jpg",
+     "activity": "One Inequality",
+     "label": "Graphing Systems of Linear Inequalities",
+     "bytes": 19976
+    },
+    {
+     "path": "5.02a - Graphing Systems of Linear Inequalities/One Inequality/02 - Graph One Inequality.pdf",
+     "thumb": "thumbs/5.02a - Graphing Systems of Linear Inequalities/One Inequality/02 - Graph One Inequality.jpg",
+     "activity": "One Inequality",
+     "label": "Graph One Inequality",
+     "bytes": 53346
+    },
+    {
+     "path": "5.02a - Graphing Systems of Linear Inequalities/One Inequality/03 - Graph One Inequality.pdf",
+     "thumb": "thumbs/5.02a - Graphing Systems of Linear Inequalities/One Inequality/03 - Graph One Inequality.jpg",
+     "activity": "One Inequality",
+     "label": "Graph One Inequality",
+     "bytes": 51096
+    },
+    {
+     "path": "5.02a - Graphing Systems of Linear Inequalities/Where They Overlap/01 - A System Means And.pdf",
+     "thumb": "thumbs/5.02a - Graphing Systems of Linear Inequalities/Where They Overlap/01 - A System Means And.jpg",
+     "activity": "Where They Overlap",
+     "label": "A System Means “And”",
+     "bytes": 27709
+    },
+    {
+     "path": "5.02a - Graphing Systems of Linear Inequalities/Where They Overlap/02 - Example 1.pdf",
+     "thumb": "thumbs/5.02a - Graphing Systems of Linear Inequalities/Where They Overlap/02 - Example 1.jpg",
+     "activity": "Where They Overlap",
+     "label": "Example 1",
+     "bytes": 59807
+    },
+    {
+     "path": "5.02a - Graphing Systems of Linear Inequalities/Where They Overlap/03 - Flat and Vertical Boundaries.pdf",
+     "thumb": "thumbs/5.02a - Graphing Systems of Linear Inequalities/Where They Overlap/03 - Flat and Vertical Boundaries.jpg",
+     "activity": "Where They Overlap",
+     "label": "Flat and Vertical Boundaries",
+     "bytes": 52803
+    },
+    {
+     "path": "5.02a - Graphing Systems of Linear Inequalities/Real Constraints/01 - Example 2.pdf",
+     "thumb": "thumbs/5.02a - Graphing Systems of Linear Inequalities/Real Constraints/01 - Example 2.jpg",
+     "activity": "Real Constraints",
+     "label": "Example 2",
+     "bytes": 47062
+    }
+   ]
+  },
+  {
+   "page": "5-03a-systems-of-constraints.html",
+   "heading": "Lesson 5.03a",
+   "title": "Systems of Constraints",
+   "folder": "5.03a - Systems of Constraints",
+   "combined": {
+    "path": "5.03a - Systems of Constraints/Lesson 5.03a - all cards.pdf",
+    "bytes": 139211
+   },
+   "files": [
+    {
+     "path": "5.03a - Systems of Constraints/Constraints/01 - Sign - Systems of Constraints.pdf",
+     "thumb": "thumbs/5.03a - Systems of Constraints/Constraints/01 - Sign - Systems of Constraints.jpg",
+     "activity": "Constraints",
+     "label": "Systems of Constraints",
+     "bytes": 17575
+    },
+    {
+     "path": "5.03a - Systems of Constraints/Three at Once/01 - Example 1.pdf",
+     "thumb": "thumbs/5.03a - Systems of Constraints/Three at Once/01 - Example 1.jpg",
+     "activity": "Three at Once",
+     "label": "Example 1",
+     "bytes": 87818
+    },
+    {
+     "path": "5.03a - Systems of Constraints/Words to a System/01 - Example 2.pdf",
+     "thumb": "thumbs/5.03a - Systems of Constraints/Words to a System/01 - Example 2.jpg",
+     "activity": "Words to a System",
+     "label": "Example 2",
+     "bytes": 61399
+    },
+    {
+     "path": "5.03a - Systems of Constraints/Answers That Fit/01 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/5.03a - Systems of Constraints/Answers That Fit/01 - Moment 1 - Example 3.jpg",
+     "activity": "Answers That Fit",
+     "label": "In the bracelet problem, you decide to make 2 silver bracelets. How many gold bracelets can you make?",
+     "bytes": 21273
+    }
+   ]
+  }
+ ]
+}

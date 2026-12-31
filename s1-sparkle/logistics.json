@@ -1,0 +1,511 @@
+{
+ "schema": "optima-build-logistics/1",
+ "course": {
+  "code": "1200320",
+  "title": "Algebra 1 / Algebra 1 Honors",
+  "subject": "math"
+ },
+ "grading": {
+  "completion": 2,
+  "correct": 8,
+  "attempts": 3
+ },
+ "pad": {
+  "paper": "graph",
+  "save": false
+ },
+ "shared": "obl",
+ "lessons": [
+  {
+   "page": "1-01a-simplifying-a-numerical-radical.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "Lesson 1.01a Simplifying a Numerical Radical",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-01b-adding-and-subtracting-radicals-with-the-same-radicand.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "Lesson 1.01b Adding and Subtracting Radicals with the Same Radicand",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-01c-add-and-subtract-radicals-with-different-radicands.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "Lesson 1.01c Add and Subtract Radicals with Different Radicands",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-01d-multiply-and-divide-radicals.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Lesson 1.01d Multiply and Divide Radicals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-02a-laws-of-exponents-with-integer-exponents.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Lesson 1.02a Laws of Exponents with Integer Exponents",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-02b-defining-a-rational-exponent.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Lesson 1.02b Defining a Rational Exponent",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-02c-evaluating-expressions-with-rational-exponents.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "Lesson 1.02c Evaluating Expressions with Rational Exponents",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-02d-generating-equivalent-expressions-with-rational-exponents.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Lesson 1.02d Generating Equivalent Expressions with Rational Exponents",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-03a-generating-equivalent-algebraic-expressions-with-exponents.html",
+   "week": 2,
+   "lesson": 5,
+   "title": "Lesson 1.03a Generating Equivalent Algebraic Expressions with Exponents",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-01a-solving-equations-with-variables-on-both-sides.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Lesson 2.01a Solving Equations with Variables on Both Sides",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-01b-writing-and-solving-linear-equations-in-one-variable-modeling-real-world-situations.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Lesson 2.01b Writing and Solving Linear Equations in One Variable Modeling Real-World Situations",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-02a-defining-simple-interest.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "Lesson 2.02a Defining Simple Interest",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-02b-solving-simple-interest-problems.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Lesson 2.02b Solving Simple Interest Problems",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-03a-solving-two-step-linear-inequalities.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Lesson 2.03a Solving Two-Step Linear Inequalities",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-03b-solving-multi-step-linear-inequalities.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Lesson 2.03b Solving Multi-Step Linear Inequalities",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-03c-interpreting-compound-inequalities-and-their-graphs.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "Lesson 2.03c Interpreting Compound Inequalities and Their Graphs",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-03d-solving-compound-linear-inequalities.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Lesson 2.03d Solving Compound Linear Inequalities",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-04a-solutions-of-an-absolute-value.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "Lesson 2.04a Solutions of an Absolute Value",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-04b-solving-one-step-absolute-value-equations.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "Lesson 2.04b Solving One-Step Absolute Value Equations",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-04c-solving-two-step-absolute-value-equations.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "Lesson 2.04c Solving Two-Step Absolute Value Equations",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-04d-solving-absolute-value-inequalities.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Lesson 2.04d Solving Absolute Value Inequalities",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-05a-rearranging-formulas-and-equations.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "Lesson 2.05a Rearranging Formulas and Equations",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-01a-determining-key-features-of-a-linear-relationship.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "Lesson 3.01a Determining Key Features of a Linear Relationship",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-01b-graphing-linear-relationships-from-tables-and-written-descriptions.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Lesson 3.01b Graphing Linear Relationships from Tables and Written Descriptions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-01c-graphing-linear-relationships-from-equations-and-written-descriptions.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Lesson 3.01c Graphing Linear Relationships from Equations and Written Descriptions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-02a-writing-equations-from-a-graph.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "Lesson 3.02a Writing Equations from a Graph",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-02b-writing-equations-from-a-table-of-values.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "Lesson 3.02b Writing Equations from a Table of Values",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-02c-writing-equations-from-a-written-description.html",
+   "week": 7,
+   "lesson": 5,
+   "title": "Lesson 3.02c Writing Equations from a Written Description",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-02d-solving-linear-functions.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Lesson 3.02d Solving Linear Functions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-03a-explore-parallel-lines-equations-and-graphs.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "Lesson 3.03a Explore Parallel Lines' Equations and Graphs",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-03b-writing-equations-of-parallel-lines.html",
+   "week": 8,
+   "lesson": 3,
+   "title": "Lesson 3.03b Writing Equations of Parallel Lines",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-03c-explore-perpendicular-lines-equations-and-graphs.html",
+   "week": 8,
+   "lesson": 4,
+   "title": "Lesson 3.03c Explore Perpendicular Lines' Equations and Graphs",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-03d-writing-equations-of-perpendicular-lines.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Lesson 3.03d Writing Equations of Perpendicular Lines",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-04a-fitting-a-linear-function-to-a-scatter-plot.html",
+   "week": 9,
+   "lesson": 2,
+   "title": "Lesson 3.04a Fitting a Linear Function to a Scatter Plot",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-04b-interpreting-key-features-for-lines-of-fit.html",
+   "week": 9,
+   "lesson": 3,
+   "title": "Lesson 3.04b Interpreting Key Features for Lines of Fit",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-04c-making-predictions-for-scatter-plots.html",
+   "week": 9,
+   "lesson": 4,
+   "title": "Lesson 3.04c Making Predictions for Scatter Plots",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-04d-residuals-and-strength.html",
+   "week": 9,
+   "lesson": 5,
+   "title": "Lesson 3.04d Residuals and Strength",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-04e-plotting-and-analyzing-residuals.html",
+   "week": 10,
+   "lesson": 1,
+   "title": "Lesson 3.04e Plotting and Analyzing Residuals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-01a-graphing-linear-inequalities.html",
+   "week": 10,
+   "lesson": 2,
+   "title": "Lesson 4.01a Graphing Linear Inequalities",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-02a-writing-linear-inequalities-from-a-graph.html",
+   "week": 11,
+   "lesson": 1,
+   "title": "Lesson 4.02a Writing Linear Inequalities from a Graph",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-02b-writing-linear-inequalities-from-a-written-description.html",
+   "week": 11,
+   "lesson": 2,
+   "title": "Lesson 4.02b Writing Linear Inequalities from a Written Description",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-03a-determining-key-features.html",
+   "week": 11,
+   "lesson": 3,
+   "title": "Lesson 4.03a Determining Key Features",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-03b-graphing-absolute-value-functions-from-equations.html",
+   "week": 11,
+   "lesson": 4,
+   "title": "Lesson 4.03b Graphing Absolute Value Functions from Equations",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-03c-graphing-absolute-value-functions-from-tables-and-written-descriptions.html",
+   "week": 12,
+   "lesson": 1,
+   "title": "Lesson 4.03c Graphing Absolute Value Functions from Tables and Written Descriptions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-01a-solving-systems-graphically.html",
+   "week": 12,
+   "lesson": 2,
+   "title": "Lesson 5.01a Solving Systems Graphically",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-01b-solving-systems-by-substitution.html",
+   "week": 12,
+   "lesson": 3,
+   "title": "Lesson 5.01b Solving Systems by Substitution",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-01c-solving-systems-by-elimination.html",
+   "week": 13,
+   "lesson": 1,
+   "title": "Lesson 5.01c Solving Systems by Elimination",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-02a-graphing-systems-of-linear-inequalities.html",
+   "week": 13,
+   "lesson": 2,
+   "title": "Lesson 5.02a Graphing Systems of Linear Inequalities",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-03a-systems-of-constraints.html",
+   "week": 13,
+   "lesson": 3,
+   "title": "Lesson 5.03a Systems of Constraints",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  }
+ ],
+ "immersive": []
+}
